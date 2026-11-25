@@ -1,0 +1,35 @@
+[
+  {
+    "model": "catalog.subject",
+    "pk": 1,
+    "fields": {
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z",
+      "name": "Mathématiques",
+      "slug": "mathematiques",
+      "icon": "calculator"
+    }
+  },
+  {
+    "model": "catalog.subject",
+    "pk": 2,
+    "fields": {
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z",
+      "name": "Français",
+      "slug": "francais",
+      "icon": "book"
+    }
+  },
+  {
+    "model": "catalog.subject",
+    "pk": 3,
+    "fields": {
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z",
+      "name": "Sciences physiques",
+      "slug": "sciences-physiques",
+      "icon": "flask"
+    }
+  }
+]

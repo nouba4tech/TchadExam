@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block title %}Certificat — {{ SITE_NAME }}{% endblock %}
+{% block content %}<section class="section container empty-state"><span class="eyebrow">Félicitations</span><h1>Certificat de réussite</h1><p>Ce certificat confirme la réussite de la formation {{ certificate.enrollment.course.title }}.</p><strong>{{ certificate.certificate_number }}</strong></section>{% endblock %}

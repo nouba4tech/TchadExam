@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block title %}TchadExam — Réussir ensemble{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="eyebrow-dot"></span> L'éducation à portée de clic</span>
+      <h1>Chaque réussite commence par <span>une bonne préparation.</span></h1>
+      <p>Retrouve les annales, prépare les concours et développe tes compétences avec des formations pensées pour toi.</p>
+      <div class="hero-actions">
+        <a class="button" href="{% url 'exams:list' %}">Explorer les annales <span aria-hidden="true">→</span></a>
+        <a class="button button-white" href="{% url 'courses:list' %}">Découvrir les formations</a>
+      </div>
+      <div class="hero-proof"><span class="proof-icon">✓</span> Des ressources accessibles pour chaque étape de ton parcours</div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="art-glow"></div>
+      <div class="art-card art-card-main">
+        <div class="art-cap">🎓</div>
+        <div class="art-lines"><i></i><i></i><i></i></div>
+        <div class="art-success"><span>✓</span> Objectif réussite</div>
+      </div>
+      <div class="art-card art-card-note"><span class="note-icon">✦</span><strong>Ton avenir</strong><small>se construit ici</small></div>
+      <div class="art-sparkle sparkle-one">✦</div><div class="art-sparkle sparkle-two">✦</div>
+      <div class="art-dots"></div>
+    </div>
+  </div>
+</section>
+<section class="stats-strip">
+  <div class="container stats-grid">
+    <div><strong>{{ paper_count|default:"0" }}</strong><span>Sujets disponibles</span></div>
+    <div><strong>{{ exam_count|default:"0" }}</strong><span>Examens à réviser</span></div>
+    <div><strong>{{ course_count|default:"0" }}</strong><span>Formations en ligne</span></div>
+    <div><strong>100%</strong><span>Motivation pour réussir</span></div>
+  </div>
+</section>
+<section class="section container">
+  <div class="section-heading">
+    <div><span class="eyebrow">Révise intelligemment</span><h2>Les examens à explorer</h2></div>
+    <a class="text-link" href="{% url 'exams:list' %}">Toutes les annales <span>→</span></a>
+  </div>
+  {% if recent_exams %}
+    <div class="card-grid">
+      {% for exam in recent_exams %}
+      <article class="content-card">
+        <div class="card-icon">▤</div><span class="card-kicker">{{ exam.year }} · {{ exam.country.name }}</span>
+        <h3>{{ exam.title }}</h3><p>{{ exam.level.name }}{% if exam.series %} · Série {{ exam.series.name }}{% endif %}</p>
+        <a class="card-link" href="{% url 'exams:papers' %}?exam={{ exam.pk }}">Voir les sujets <span>→</span></a>
+      </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state"><div class="empty-icon">▤</div><h3>Les annales arrivent bientôt</h3><p>Les sujets publiés apparaîtront ici. En attendant, découvre les formations disponibles.</p><a class="button button-outline" href="{% url 'courses:list' %}">Voir les formations</a></div>
+  {% endif %}
+</section>
+<section class="section section-tint">
+  <div class="container">
+    <div class="section-heading">
+      <div><span class="eyebrow">Apprends à ton rythme</span><h2>Des formations pour avancer</h2></div>
+      <a class="text-link" href="{% url 'courses:list' %}">Toutes les formations <span>→</span></a>
+    </div>
+    {% if featured_courses %}
+    <div class="card-grid">
+      {% for course in featured_courses %}
+      <article class="content-card course-card">
+        {% if course.cover %}<img class="course-cover" src="{{ course.cover.url }}" alt="">{% else %}<div class="course-cover course-cover-placeholder">✦</div>{% endif %}
+        <span class="card-kicker">{{ course.category.name }}</span><h3>{{ course.title }}</h3>
+        <p>{{ course.summary }}</p><div class="course-meta"><span>{{ course.lesson_count }} leçons</span><strong>{% if course.price %}{{ course.price }} XAF{% else %}Gratuit{% endif %}</strong></div>
+        <a class="card-link" href="{{ course.get_absolute_url }}">Découvrir <span>→</span></a>
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state"><div class="empty-icon">✦</div><h3>De nouvelles formations se préparent</h3><p>Reviens bientôt pour découvrir nos premiers parcours d'apprentissage.</p></div>
+    {% endif %}
+  </div>
+</section>
+<section class="section container">
+  <div class="cta-panel">
+    <div><span class="eyebrow eyebrow-light">Prêt à commencer ?</span><h2>Fais de cette année ton année.</h2><p>Crée ton compte pour sauvegarder tes ressources et suivre ta progression.</p></div>
+    <a class="button button-white" href="{% if user.is_authenticated %}{% url 'learning:my_courses' %}{% else %}{% url 'accounts:register' %}{% endif %}">{% if user.is_authenticated %}Mon espace{% else %}Rejoindre TchadExam{% endif %} <span>→</span></a>
+    <div class="cta-orb" aria-hidden="true"></div>
+  </div>
+</section>
+{% endblock %}

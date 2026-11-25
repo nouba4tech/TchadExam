@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block title %}Mon compte — {{ SITE_NAME }}{% endblock %}
+{% block content %}<section class="section container"><span class="eyebrow">Mon espace</span><h1>Bonjour {{ user.first_name|default:user.username }} 👋</h1><p class="section-lead">Retrouve tes formations et tes ressources enregistrées.</p><div class="card-grid"><a class="content-card link-card" href="{% url 'learning:my_courses' %}"><div class="card-icon">▣</div><h3>Mes formations</h3><p>Reprends ton apprentissage là où tu l'as laissé.</p></a><a class="content-card link-card" href="{% url 'community:favorites' %}"><div class="card-icon">♡</div><h3>Mes favoris</h3><p>Retrouve les sujets que tu as sauvegardés.</p></a></div></section>{% endblock %}

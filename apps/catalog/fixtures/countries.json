@@ -1,0 +1,32 @@
+[
+  {
+    "model": "catalog.country",
+    "pk": 1,
+    "fields": {
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z",
+      "name": "Tchad",
+      "code": "TD"
+    }
+  },
+  {
+    "model": "catalog.country",
+    "pk": 2,
+    "fields": {
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z",
+      "name": "Cameroun",
+      "code": "CM"
+    }
+  },
+  {
+    "model": "catalog.country",
+    "pk": 3,
+    "fields": {
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z",
+      "name": "Niger",
+      "code": "NE"
+    }
+  }
+]
