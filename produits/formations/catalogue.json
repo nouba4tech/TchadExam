@@ -1,0 +1,1397 @@
+[
+  {
+    "titre": "L'IA au quotidien : travailler plus vite et mieux avec l'intelligence artificielle",
+    "slug": "ia-au-quotidien",
+    "categorie": "Intelligence artificielle",
+    "prix": 7500,
+    "resume": "Comprenez enfin l'intelligence artificielle et utilisez-la dès aujourd'hui pour écrire, apprendre, vendre et vous organiser. Méthodes concrètes, exemples adaptés à l'Afrique, zéro jargon.",
+    "description": "Une formation pratique pour les élèves, étudiants, entrepreneurs et salariés qui veulent utiliser l'IA sérieusement. Vous apprendrez comment fonctionnent les assistants comme ChatGPT, Claude ou Gemini, leurs limites (erreurs, inventions), et surtout des méthodes prêtes à l'emploi pour rédiger, résumer, réviser vos cours, créer du contenu et automatiser vos tâches répétitives. Chaque module se termine par un exercice.",
+    "lien_maketou": "",
+    "pdf": "produits/formations/dist/ia-au-quotidien.pdf",
+    "couverture": "produits/formations/dist/couvertures/ia-au-quotidien.png",
+    "mots": 1585,
+    "modules": [
+      {
+        "titre": "Comprendre l'IA sans jargon",
+        "lecons": [
+          {
+            "titre": "Ce qu'est (vraiment) une IA générative",
+            "duree_minutes": 6,
+            "apercu": "Les outils comme ChatGPT, Claude, Gemini ou Copilot sont des **modèles de langage**. Ils ont été entraînés sur d'énormes quantités de textes pour apprendre une chose : prédire la suite la plus plausible d'un texte. C'est tout — mais à grande échelle, ce mécanisme simple produit des résultats impressionnants : rédaction, traduction, résumé, raisonnement, code informatique.\n\nRetenez trois idées :\n\n- **L'IA ne « sait » pas comme un humain.** Elle produit ce qui est statistiquement probable. Quand elle ne sait pas, elle peut inventer avec aplomb : on appelle cela une *hallucination*.\n- **La qualité de la réponse dépend de la qualité de la demande.** Une question vague donne une réponse vague.\n- **L'IA est un assistant, pas un patron.** Vous gardez la responsabilité de ce que vous publiez, envoyez ou rendez."
+          },
+          {
+            "titre": "Les grandes familles d'outils",
+            "duree_minutes": 6,
+            "apercu": ""
+          },
+          {
+            "titre": "Les limites à connaître absolument",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Exercice du module 1",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "La méthode pour bien demander",
+        "lecons": [
+          {
+            "titre": "La formule RCTF : Rôle, Contexte, Tâche, Format",
+            "duree_minutes": 6,
+            "apercu": ""
+          },
+          {
+            "titre": "Itérer : la conversation est votre meilleur outil",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Donner des exemples",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Exercice du module 2",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "L'IA pour apprendre et réviser",
+        "lecons": [
+          {
+            "titre": "Transformer l'IA en professeur particulier",
+            "duree_minutes": 6,
+            "apercu": ""
+          },
+          {
+            "titre": "Les règles d'or de l'élève intelligent",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Exercice du module 3",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "L'IA pour travailler et entreprendre",
+        "lecons": [
+          {
+            "titre": "Écrire plus vite",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Vendre et communiquer",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Analyser et décider",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Exercice du module 4",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Créer du contenu avec l'IA",
+        "lecons": [
+          {
+            "titre": "Textes, images, vidéos",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Garder votre authenticité",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Droits et honnêteté",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Votre plan d'action sur 30 jours",
+        "lecons": [
+          {
+            "titre": "Semaine par semaine",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Votre bibliothèque de prompts",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Checklist finale",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titre": "Prompt Engineering : l'art de parler aux IA pour obtenir des résultats professionnels",
+    "slug": "prompt-engineering",
+    "categorie": "Intelligence artificielle",
+    "prix": 6500,
+    "resume": "Passez de « l'IA me donne des réponses moyennes » à « l'IA travaille exactement comme je veux ». Techniques avancées, modèles de prompts prêts à copier et méthode pour construire vos propres assistants.",
+    "description": "Le prompt engineering est la compétence qui sépare les utilisateurs occasionnels des professionnels de l'IA. Cette formation vous enseigne les techniques éprouvées (rôle, contexte, exemples, étapes de raisonnement, contraintes de format, auto-critique), la construction de prompts réutilisables et de « prompts système », ainsi que les méthodes pour réduire les erreurs. Vous repartez avec une bibliothèque de 25 modèles prêts à l'emploi pour l'étude, le business, le marketing et la création de contenu.",
+    "lien_maketou": "",
+    "pdf": "produits/formations/dist/prompt-engineering.pdf",
+    "couverture": "produits/formations/dist/couvertures/prompt-engineering.png",
+    "mots": 1433,
+    "modules": [
+      {
+        "titre": "Les principes fondamentaux",
+        "lecons": [
+          {
+            "titre": "Penser comme un brief à un collaborateur",
+            "duree_minutes": 6,
+            "apercu": "Imaginez que vous confiez la tâche à un assistant très compétent mais qui ne vous connaît pas et n'a aucun contexte. Que devez-vous lui dire ? Tout ce qu'un humain aurait besoin de savoir :\n\n- **L'objectif final** : à quoi servira le résultat, et pour qui.\n- **Le contexte** : votre activité, votre public, votre pays, vos contraintes.\n- **Les critères de réussite** : à quoi ressemble une excellente réponse.\n- **Le format** : longueur, structure, ton, langue.\n\nLa règle d'or : **si un humain intelligent serait perdu avec votre consigne, l'IA le sera aussi.**"
+          },
+          {
+            "titre": "Être explicite plutôt qu'implicite",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Dire quoi faire, pas seulement quoi éviter",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Les techniques avancées",
+        "lecons": [
+          {
+            "titre": "Donner des exemples (few-shot)",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Faire raisonner étape par étape",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Structurer avec des balises",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Imposer un format de sortie",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "L'auto-critique",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Fiabilité et réduction des erreurs",
+        "lecons": [
+          {
+            "titre": "Limiter les inventions",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Vérifier systématiquement",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Découper les grosses tâches",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Construire des prompts réutilisables",
+        "lecons": [
+          {
+            "titre": "Le modèle à trous",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le prompt système (ou instructions personnalisées)",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Tester et améliorer",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Bibliothèque de modèles prêts à l'emploi",
+        "lecons": [
+          {
+            "titre": "Étudier",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Business",
+            "duree_minutes": 6,
+            "apercu": ""
+          },
+          {
+            "titre": "Marketing",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Contenu et créativité",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Productivité",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Plan de progression",
+        "lecons": [
+          {
+            "titre": "Les erreurs des débutants",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Votre routine de pro",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titre": "Maîtriser Claude : le guide complet de l'assistant IA d'Anthropic",
+    "slug": "maitriser-claude",
+    "categorie": "Intelligence artificielle",
+    "prix": 5900,
+    "resume": "Apprenez à utiliser Claude, l'assistant IA d'Anthropic, comme un professionnel : bonnes pratiques, Projets, analyse de fichiers, Artifacts, recherche, et cas d'usage concrets pour étudier et entreprendre.",
+    "description": "Claude est reconnu pour la qualité de son écriture, sa capacité à analyser de longs documents et sa rigueur. Ce guide vous montre comment créer votre compte, choisir l'offre adaptée, rédiger des demandes efficaces, travailler sur vos PDF et tableaux, utiliser les Projets pour garder votre contexte, créer des documents et mini-outils avec les Artifacts, et appliquer tout cela à vos études et à votre activité. Formation indépendante, non affiliée à Anthropic.",
+    "lien_maketou": "",
+    "pdf": "produits/formations/dist/maitriser-claude.pdf",
+    "couverture": "produits/formations/dist/couvertures/maitriser-claude.png",
+    "mots": 1288,
+    "modules": [
+      {
+        "titre": "Bien démarrer",
+        "lecons": [
+          {
+            "titre": "Créer son compte en toute sécurité",
+            "duree_minutes": 6,
+            "apercu": "1. Rendez-vous sur **claude.ai** ou téléchargez l'application officielle depuis le Play Store ou l'App Store (éditeur : Anthropic).\n2. Inscrivez-vous avec votre adresse e-mail ou un compte Google.\n3. Activez une protection forte sur l'adresse e-mail associée (mot de passe unique, validation en deux étapes).\n\n**Attention aux arnaques** : des vendeurs proposent des « comptes Claude Pro » partagés ou à prix cassé. Ces pratiques violent les conditions d'utilisation : le compte peut être suspendu à tout moment, et la personne qui vous le vend peut lire vos conversations. Utilisez toujours votre propre compte."
+          },
+          {
+            "titre": "Gratuit ou payant ?",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les modèles Claude",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Bien demander à Claude",
+        "lecons": [
+          {
+            "titre": "Ce que Claude fait particulièrement bien",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les bonnes pratiques",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Modifier et relancer",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Travailler avec vos documents",
+        "lecons": [
+          {
+            "titre": "Joindre des fichiers",
+            "duree_minutes": 6,
+            "apercu": ""
+          },
+          {
+            "titre": "Analyse de données",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Confidentialité",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Projets, Artifacts et fonctions avancées",
+        "lecons": [
+          {
+            "titre": "Les Projets",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les Artifacts",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Recherche web et autres outils",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Pour aller plus loin : Claude pour les développeurs",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Cas d'usage concrets",
+        "lecons": [
+          {
+            "titre": "Pour l'élève et l'étudiant",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Pour l'entrepreneur",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Pour le salarié",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Exemple complet : lancer une offre en une heure",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Usage responsable et plan d'action",
+        "lecons": [
+          {
+            "titre": "Les règles à respecter",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Plan d'action sur 7 jours",
+            "duree_minutes": 6,
+            "apercu": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titre": "Art oratoire : parler en public avec confiance et impact",
+    "slug": "art-oratoire",
+    "categorie": "Développement personnel",
+    "prix": 5000,
+    "resume": "Une méthode complète pour prendre la parole sans trembler : gérer le trac, construire un discours clair, maîtriser voix et gestuelle, convaincre et improviser. Exercices quotidiens inclus.",
+    "description": "Exposé en classe, oral du Bac, soutenance, entretien d'embauche, réunion, mariage, pitch devant des investisseurs ou vidéo sur les réseaux : savoir parler est un avantage décisif. Cette formation vous donne une méthode concrète en six modules — préparation, structure, voix, corps, persuasion et improvisation — avec des exercices à pratiquer chaque jour pour progresser rapidement.",
+    "lien_maketou": "",
+    "pdf": "produits/formations/dist/art-oratoire.pdf",
+    "couverture": "produits/formations/dist/couvertures/art-oratoire.png",
+    "mots": 1127,
+    "modules": [
+      {
+        "titre": "Comprendre et apprivoiser le trac",
+        "lecons": [
+          {
+            "titre": "Le trac est normal",
+            "duree_minutes": 5,
+            "apercu": "Cœur qui bat, mains moites, voix qui tremble : c'est la réaction naturelle du corps face à un enjeu. Même les professionnels ont le trac. L'objectif n'est pas de le faire disparaître, mais de le **canaliser** : cette énergie peut rendre votre discours plus vivant."
+          },
+          {
+            "titre": "Les techniques qui marchent",
+            "duree_minutes": 6,
+            "apercu": ""
+          },
+          {
+            "titre": "Exercice du module 1",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Préparer et structurer son discours",
+        "lecons": [
+          {
+            "titre": "Partir du message clé",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Connaître son public",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Trois structures efficaces",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Réussir l'introduction",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Réussir la conclusion",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Préparer ses notes",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "La voix, votre instrument",
+        "lecons": [
+          {
+            "titre": "Les quatre réglages de la voix",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le pouvoir du silence",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Exercices vocaux",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Le langage du corps",
+        "lecons": [
+          {
+            "titre": "La posture",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le regard",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les gestes",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le sourire",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Convaincre et captiver",
+        "lecons": [
+          {
+            "titre": "Les trois piliers de la persuasion",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Raconter des histoires",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Répondre aux questions et aux objections",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Cas pratique : l'oral d'examen",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Improviser et progresser",
+        "lecons": [
+          {
+            "titre": "Improviser avec une structure",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le programme de 21 jours",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Grille d'auto-évaluation",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titre": "E-commerce en Afrique : lancer et développer une boutique en ligne rentable",
+    "slug": "ecommerce-afrique",
+    "categorie": "Business en ligne",
+    "prix": 9900,
+    "resume": "La méthode complète pour vendre en ligne au Tchad et en Afrique francophone : choix du produit, calcul de la marge, boutique, paiement Mobile Money, livraison, marketing et fidélisation.",
+    "description": "Le commerce en ligne africain a ses propres règles : paiement à la livraison, Mobile Money, WhatsApp comme premier canal de vente, confiance à construire, logistique à organiser. Cette formation vous guide de l'idée à la première vente puis à la croissance, avec des calculs concrets en FCFA, des modèles de messages et une checklist de lancement.",
+    "lien_maketou": "",
+    "pdf": "produits/formations/dist/ecommerce-afrique.pdf",
+    "couverture": "produits/formations/dist/couvertures/ecommerce-afrique.png",
+    "mots": 1028,
+    "modules": [
+      {
+        "titre": "Les bases d'un e-commerce rentable",
+        "lecons": [
+          {
+            "titre": "Les trois modèles possibles",
+            "duree_minutes": 5,
+            "apercu": "1. **Stock propre** : vous achetez la marchandise, la stockez et la livrez. Plus de contrôle, plus de capital nécessaire.\n2. **Dropshipping ou vente sans stock** : vous vendez, puis commandez chez le fournisseur qui livre. Peu de capital, moins de contrôle (voir la formation dédiée).\n3. **Produits numériques** : formations, guides, modèles. Pas de livraison physique, marge élevée, mais il faut une vraie expertise."
+          },
+          {
+            "titre": "La rentabilité avant tout",
+            "duree_minutes": 6,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Choisir le bon produit",
+        "lecons": [
+          {
+            "titre": "Les critères d'un bon produit",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Où trouver des idées",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Tester avant d'investir",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Créer sa vitrine en ligne",
+        "lecons": [
+          {
+            "titre": "WhatsApp Business : votre première boutique",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Facebook, Instagram et TikTok",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "La boutique en ligne",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Des photos qui vendent",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Paiement et livraison",
+        "lecons": [
+          {
+            "titre": "Encaisser",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Livrer",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le processus de commande",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Attirer des clients",
+        "lecons": [
+          {
+            "titre": "La confiance d'abord",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "La publicité payante",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le marketing gratuit",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Fidéliser et grandir",
+        "lecons": [
+          {
+            "titre": "Le client qui revient vaut de l'or",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les indicateurs à suivre chaque semaine",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Checklist de lancement",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titre": "Dropshipping depuis l'Afrique : la méthode réaliste pour vendre sans stock",
+    "slug": "dropshipping-afrique",
+    "categorie": "Business en ligne",
+    "prix": 9900,
+    "resume": "Le dropshipping expliqué sans faux rêves : comment il fonctionne vraiment depuis l'Afrique, les modèles qui marchent (local et international), trouver des fournisseurs fiables, calculer ses marges et lancer ses premières ventes.",
+    "description": "Le dropshipping consiste à vendre un produit avant de l'acheter, le fournisseur se chargeant du stock. C'est un excellent moyen de démarrer avec peu de capital, mais en Afrique les délais, la douane et le paiement à la livraison changent la donne. Cette formation présente les trois modèles adaptés au continent, la sélection de produits gagnants, la négociation avec les fournisseurs, la publicité, le service client et les pièges à éviter.",
+    "lien_maketou": "",
+    "pdf": "produits/formations/dist/dropshipping-afrique.pdf",
+    "couverture": "produits/formations/dist/couvertures/dropshipping-afrique.png",
+    "mots": 926,
+    "modules": [
+      {
+        "titre": "Comprendre le modèle",
+        "lecons": [
+          {
+            "titre": "Le principe",
+            "duree_minutes": 5,
+            "apercu": "1. Vous présentez un produit (sur WhatsApp, Facebook, TikTok, une boutique en ligne).\n2. Un client commande et paie (ou paiera à la livraison).\n3. Vous commandez le produit chez votre fournisseur.\n4. Le fournisseur livre le client, ou vous livre pour que vous livriez.\n\nVotre bénéfice = prix de vente − coût du produit − livraison − publicité − frais."
+          },
+          {
+            "titre": "Avantages et limites",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Ce qui est différent en Afrique",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Les trois modèles adaptés au continent",
+        "lecons": [
+          {
+            "titre": "Modèle 1 : le dropshipping local",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Modèle 2 : l'import groupé",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Modèle 3 : le dropshipping international",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Trouver des produits et des fournisseurs",
+        "lecons": [
+          {
+            "titre": "Les critères du produit gagnant",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Évaluer un fournisseur",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les signaux d'alerte",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Calculer et fixer ses prix",
+        "lecons": [
+          {
+            "titre": "Le calcul complet",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le seuil de rentabilité publicitaire",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Vendre : contenu, publicité, service client",
+        "lecons": [
+          {
+            "titre": "Le contenu qui vend",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "La publicité",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Réduire les refus à la livraison",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le service client",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Éthique, légalité et plan de lancement",
+        "lecons": [
+          {
+            "titre": "Rester honnête",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Plan de lancement en 4 semaines",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titre": "Growth Hacking : faire croître son business avec un petit budget",
+    "slug": "growth-hacking",
+    "categorie": "Marketing digital",
+    "prix": 7500,
+    "resume": "Apprenez la méthode de croissance utilisée par les start-ups : entonnoir AARRR, expérimentations rapides, parrainage, contenu viral, partenariats et indicateurs. Adaptée aux petits budgets et au marché africain.",
+    "description": "Le growth hacking n'est pas une astuce magique mais une méthode : identifier où votre business perd des clients, imaginer des expériences peu coûteuses pour progresser, les tester rapidement et garder ce qui marche. Cette formation vous apprend l'entonnoir AARRR, la priorisation des idées, 30 tactiques concrètes (WhatsApp, parrainage, contenu, partenariats) et la mise en place d'un tableau de bord simple.",
+    "lien_maketou": "",
+    "pdf": "produits/formations/dist/growth-hacking.pdf",
+    "couverture": "produits/formations/dist/couvertures/growth-hacking.png",
+    "mots": 932,
+    "modules": [
+      {
+        "titre": "L'état d'esprit croissance",
+        "lecons": [
+          {
+            "titre": "Les quatre principes",
+            "duree_minutes": 5,
+            "apercu": "1. **Les données plutôt que l'intuition** : on mesure avant de décider.\n2. **La vitesse** : beaucoup de petits tests valent mieux qu'un grand pari.\n3. **Le produit d'abord** : aucune tactique ne sauve un produit que les clients n'aiment pas.\n4. **Toute l'entreprise est concernée** : produit, service client, prix, livraison influencent la croissance autant que le marketing."
+          },
+          {
+            "titre": "Avant de chercher la croissance",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "L'entonnoir AARRR",
+        "lecons": [
+          {
+            "titre": "Les cinq étapes",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Trouver le goulot d'étranglement",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "La méthode d'expérimentation",
+        "lecons": [
+          {
+            "titre": "Le cycle en quatre temps",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "La fiche d'expérience",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "30 tactiques concrètes",
+        "lecons": [
+          {
+            "titre": "Acquisition",
+            "duree_minutes": 6,
+            "apercu": ""
+          },
+          {
+            "titre": "Activation",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Rétention",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Recommandation",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Revenu",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Mesurer avec un tableau de bord simple",
+        "lecons": [
+          {
+            "titre": "Les indicateurs essentiels",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "L'outil",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Votre sprint de croissance de 30 jours",
+        "lecons": [
+          {
+            "titre": "Le plan",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les erreurs à éviter",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titre": "Cybersécurité essentielle : protéger vos comptes, votre argent et votre business",
+    "slug": "cybersecurite-essentielle",
+    "categorie": "Informatique",
+    "prix": 4900,
+    "resume": "Les réflexes de sécurité indispensables pour protéger votre téléphone, vos comptes WhatsApp et Facebook, votre argent Mobile Money et les données de votre entreprise. Simple, concret, sans jargon.",
+    "description": "Les arnaques en ligne se multiplient : faux agents Mobile Money, codes WhatsApp volés, faux liens de concours, comptes Facebook piratés, fausses captures de paiement. Cette formation vous apprend à reconnaître ces attaques et à mettre en place les protections essentielles : mots de passe solides, validation en deux étapes, sauvegardes, sécurité du téléphone et bonnes pratiques pour votre activité. Une formation défensive, accessible à tous.",
+    "lien_maketou": "",
+    "pdf": "produits/formations/dist/cybersecurite-essentielle.pdf",
+    "couverture": "produits/formations/dist/couvertures/cybersecurite-essentielle.png",
+    "mots": 1088,
+    "modules": [
+      {
+        "titre": "Comprendre les menaces",
+        "lecons": [
+          {
+            "titre": "Les attaques les plus fréquentes",
+            "duree_minutes": 5,
+            "apercu": "- **L'hameçonnage (phishing)** : un faux message ou un faux site imite une banque, un opérateur, une plateforme pour voler vos identifiants.\n- **L'ingénierie sociale** : un escroc se fait passer pour un proche, un agent, un patron pour vous pousser à agir vite.\n- **Le vol de compte** : récupération de votre code de vérification WhatsApp ou de votre mot de passe.\n- **Les logiciels malveillants** : applications piratées ou fichiers piégés qui espionnent votre téléphone.\n- **Le vol ou la perte de téléphone**."
+          },
+          {
+            "titre": "Le triangle de la manipulation",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Mots de passe et validation en deux étapes",
+        "lecons": [
+          {
+            "titre": "Des mots de passe solides",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le gestionnaire de mots de passe",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "La validation en deux étapes",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Protéger votre argent Mobile Money",
+        "lecons": [
+          {
+            "titre": "Les arnaques courantes",
+            "duree_minutes": 6,
+            "apercu": ""
+          },
+          {
+            "titre": "Les règles d'or",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Sécuriser WhatsApp, Facebook et votre téléphone",
+        "lecons": [
+          {
+            "titre": "WhatsApp",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Facebook et Instagram",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le téléphone",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Reconnaître un message ou un lien piégé",
+        "lecons": [
+          {
+            "titre": "Les signaux d'alerte",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "La méthode de vérification",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Si vous avez cliqué ou donné une information",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Sécurité pour votre business",
+        "lecons": [
+          {
+            "titre": "Les bonnes pratiques",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Checklist de sécurité en 10 points",
+            "duree_minutes": 6,
+            "apercu": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titre": "Canva de zéro à pro : créer des visuels qui attirent et qui vendent",
+    "slug": "canva-zero-a-pro",
+    "categorie": "Design et création",
+    "prix": 3500,
+    "resume": "Maîtrisez Canva pour créer des visuels professionnels sans être graphiste : règles du design, couleurs, typographies, identité de marque, publications réseaux sociaux, affiches, présentations et fonctions IA.",
+    "description": "Canva permet à chacun de créer des visuels de qualité professionnelle, gratuitement ou presque, depuis un téléphone ou un ordinateur. Cette formation vous enseigne la prise en main de l'outil, les règles de design qui font la différence, la création d'une identité visuelle cohérente, les formats incontournables (réseaux sociaux, affiches, flyers, logos, cartes de visite, présentations) et l'utilisation des fonctions d'intelligence artificielle. Formation indépendante, non affiliée à Canva.",
+    "lien_maketou": "",
+    "pdf": "produits/formations/dist/canva-zero-a-pro.pdf",
+    "couverture": "produits/formations/dist/couvertures/canva-zero-a-pro.png",
+    "mots": 1024,
+    "modules": [
+      {
+        "titre": "Prendre en main Canva",
+        "lecons": [
+          {
+            "titre": "Créer son compte",
+            "duree_minutes": 5,
+            "apercu": "Rendez-vous sur canva.com ou installez l'application officielle. Inscrivez-vous avec votre e-mail ou votre compte Google. Protégez ce compte avec un mot de passe solide."
+          },
+          {
+            "titre": "L'interface",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les gestes essentiels",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Exercice du module 1",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Les règles du design qui changent tout",
+        "lecons": [
+          {
+            "titre": "1. La hiérarchie",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "2. L'espace vide",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "3. L'alignement",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "4. Le contraste",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "5. La cohérence",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les couleurs",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les polices",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Créer son identité de marque",
+        "lecons": [
+          {
+            "titre": "Le logo",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le kit de marque",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les modèles maison",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Les formats incontournables",
+        "lecons": [
+          {
+            "titre": "Réseaux sociaux",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Impression",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Documents professionnels",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Les fonctions avancées et l'IA",
+        "lecons": [
+          {
+            "titre": "Gagner du temps",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les fonctions d'IA",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Droits d'utilisation",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Projet final et plan de pratique",
+        "lecons": [
+          {
+            "titre": "Projet : la campagne de lancement",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Plan de pratique sur 14 jours",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Checklist avant de publier",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "titre": "CapCut : monter des vidéos courtes qui captivent sur TikTok, Reels et WhatsApp",
+    "slug": "capcut-montage-video",
+    "categorie": "Design et création",
+    "prix": 3500,
+    "resume": "Apprenez à filmer et monter des vidéos courtes professionnelles avec CapCut sur téléphone : tournage, découpe, sous-titres automatiques, musique, transitions, effets et stratégie de contenu pour vendre.",
+    "description": "La vidéo courte est le format le plus puissant pour attirer l'attention et vendre. Avec un simple téléphone et CapCut, vous pouvez produire des vidéos de qualité professionnelle. Cette formation couvre le tournage (lumière, son, cadrage), le montage pas à pas, les sous-titres automatiques, la musique, les effets, l'export et surtout la structure d'une vidéo qui retient l'attention et donne envie d'acheter. Formation indépendante, non affiliée à CapCut.",
+    "lien_maketou": "",
+    "pdf": "produits/formations/dist/capcut-montage-video.pdf",
+    "couverture": "produits/formations/dist/couvertures/capcut-montage-video.png",
+    "mots": 913,
+    "modules": [
+      {
+        "titre": "Bien filmer avec son téléphone",
+        "lecons": [
+          {
+            "titre": "La lumière",
+            "duree_minutes": 5,
+            "apercu": "- Filmez face à la lumière (une fenêtre, l'extérieur à l'ombre), jamais dos à elle.\n- Évitez le soleil de midi qui crée des ombres dures.\n- La nuit, une petite lampe LED face au visage change tout."
+          },
+          {
+            "titre": "Le son",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le cadrage",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Filmer pour le montage",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Le montage de base",
+        "lecons": [
+          {
+            "titre": "Créer un projet",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les outils essentiels",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "La règle du rythme",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Texte, sous-titres et musique",
+        "lecons": [
+          {
+            "titre": "Les sous-titres automatiques",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Le texte d'accroche",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "La musique",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "La voix off",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Effets, transitions et fonctions avancées",
+        "lecons": [
+          {
+            "titre": "Avec modération",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Fonctions utiles",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "L'export",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "La vidéo qui vend",
+        "lecons": [
+          {
+            "titre": "La structure en 5 temps",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Les formats qui marchent",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "La régularité",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      },
+      {
+        "titre": "Votre plan d'action",
+        "lecons": [
+          {
+            "titre": "Projet final",
+            "duree_minutes": 5,
+            "apercu": ""
+          },
+          {
+            "titre": "Checklist avant publication",
+            "duree_minutes": 5,
+            "apercu": ""
+          }
+        ]
+      }
+    ]
+  }
+]

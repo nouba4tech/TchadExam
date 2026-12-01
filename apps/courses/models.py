@@ -1,5 +1,6 @@
 from django.conf import settings
 from django.db import models
+from django.templatetags.static import static
 from django.urls import reverse
 
 from apps.core.models import TimeStampedModel
@@ -34,6 +35,11 @@ class Course(TimeStampedModel):
     description = models.TextField("description")
     cover = models.ImageField("image de couverture", upload_to="courses/covers/", blank=True)
     price = models.DecimalField("prix (XAF)", max_digits=10, decimal_places=0, default=0)
+    external_url = models.URLField(
+        "lien d'achat externe",
+        blank=True,
+        help_text="Page de vente du produit (ex. boutique Maketou). Affiche un bouton « Acheter ».",
+    )
     status = models.CharField("statut", max_length=12, choices=Status.choices, default=Status.DRAFT)
 
     class Meta:
@@ -44,6 +50,15 @@ class Course(TimeStampedModel):
 
     def get_absolute_url(self):
         return reverse("courses:detail", kwargs={"slug": self.slug})
+
+    @property
+    def cover_src(self):
+        """Couverture importée, sinon visuel statique des formations vendues sur Maketou."""
+        if self.cover:
+            return self.cover.url
+        if self.external_url:
+            return static(f"img/formations/{self.slug}.png")
+        return ""
 
 
 class Module(TimeStampedModel):
