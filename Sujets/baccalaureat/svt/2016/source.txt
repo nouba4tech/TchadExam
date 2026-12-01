@@ -1,0 +1,29 @@
+=== sujet_serie-c.pdf
+URL source      : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-c-2016/
+URL du fichier  : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-c-2016/?wpdmdl=9063
+Date d'accès    : 2026-12-01
+Titre exact     : SVT, sujet Bac Tchad Série C 2016
+Identifiant     : wpdmdl=9063
+Série / session : c / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : ade93468a58c1078ba1353dbf8fedf5a3add40c532f63e9cef6bf47498e8a359
+Taille          : 16673 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-d.pdf
+URL source      : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-d-2016/
+URL du fichier  : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-d-2016/?wpdmdl=2357
+Date d'accès    : 2026-12-01
+Titre exact     : SVT, sujet Bac Tchad Série D 2016
+Identifiant     : wpdmdl=2357
+Série / session : d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : 4dcc6828a3bb415f9baca46362bf9b9c0720742b5cef09f984a5de38e6b4a8d1
+Taille          : 25821 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

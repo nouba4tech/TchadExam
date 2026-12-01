@@ -1,0 +1,59 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2023/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2023/?wpdmdl=7525
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série A4 et AB 2023
+Identifiant     : wpdmdl=7525
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : 4666877d8d2614d369b33e4191c37a21df2aa31444a1997e730afc5c17f61fc8
+Taille          : 64779 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4-ab_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2023-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2023-2nd-tour/?wpdmdl=7533
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série A4 et AB 2023 (2nd tour)
+Identifiant     : wpdmdl=7533
+Série / session : a4-ab / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : 1a7842ed68668b1044fceb2d95f8a151f836db7497d5af324729950040d0c375
+Taille          : 62569 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-d.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2023/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2023/?wpdmdl=12176
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série C et D 2023
+Identifiant     : wpdmdl=12176
+Série / session : c-d / session normale
+Statut          : non vérifié
+Contrôle        : PDF ouvert (1 page(s)) ; le texte ne mentionne pas l'année 2023
+SHA-256         : 994e2226ad7a44153f98d1b02982bfb2fdd033c354fad55cbdcf133f0e67caf6
+Taille          : 27314 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-d_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2023-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2023-2nd-tour/?wpdmdl=12179
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série C et D 2023 (2nd tour)
+Identifiant     : wpdmdl=12179
+Série / session : c-d / 2e-tour
+Statut          : non vérifié
+Contrôle        : PDF ouvert (1 page(s)) ; le texte ne mentionne pas l'année 2023
+SHA-256         : 34fa6e687d70df77f35c6b92b4071659652ca1caa9afb916bd01384aab1c650d
+Taille          : 26960 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

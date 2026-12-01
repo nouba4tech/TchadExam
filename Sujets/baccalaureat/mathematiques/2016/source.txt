@@ -1,0 +1,44 @@
+=== correction_serie-d.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/03/Corrige-Sujet-de-Maths-Bac-D-2016.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/03/Corrige-Sujet-de-Maths-Bac-D-2016.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Corrigé Sujet de Maths Bac D 2016
+Identifiant     : wp-media-id=475
+Série / session : d / session normale
+Statut          : corrigé
+Contrôle        : PDF ouvert (8 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : 40f31e9c1b750d0d0b059f3ef36cd759cbc1a5c316d11b91306c47cdc792f5db
+Taille          : 77786 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-A4-et-AB-2016.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-A4-et-AB-2016.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Sujet de Maths Bac A4 et AB 2016
+Identifiant     : wp-media-id=547
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : 5a698f6d90d563cf1d24cb35734f0d5a78d05efdd219c6d644c6eb0b797785bb
+Taille          : 27453 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-d.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-D-2016.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-D-2016.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Sujet de Maths Bac D 2016
+Identifiant     : wp-media-id=477
+Série / session : d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : f98abbefb526f33b3a51a24541928dbb042c29f4d045b19be01aedc67a0b7f6f
+Taille          : 41868 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

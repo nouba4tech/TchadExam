@@ -1,0 +1,14 @@
+=== sujet_serie-c-d-e.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2015/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2015/?wpdmdl=643
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série C, D et E 2015
+Identifiant     : wpdmdl=643
+Série / session : c-d-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2015 » et le niveau
+SHA-256         : 2b6fe220caa305bfd3b9a3a0d84c5e8b9ec54521899cd47e1e33b31c117dab76
+Taille          : 61495 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

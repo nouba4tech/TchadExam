@@ -1,0 +1,59 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2023/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2023/?wpdmdl=8843
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série A4 et AB 2023
+Identifiant     : wpdmdl=8843
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : fe530d81ac8fc953f6e27bb0f5686943e7f1900fc281d4653c3201951074f2c1
+Taille          : 37326 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4-ab_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2023-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2023-2nd-tour/?wpdmdl=8846
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série A4 et AB 2023 (2nd tour)
+Identifiant     : wpdmdl=8846
+Série / session : a4-ab / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : acc3a2c6d6a3eb72cf277720c261c7ad54dd772afa4aa08f7df54948bf34d69c
+Taille          : 34405 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-2023/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-2023/?wpdmdl=9374
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série C 2023
+Identifiant     : wpdmdl=9374
+Série / session : c / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (4 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : 615fe028d6f5b776254b5b88defdb280bbfcf3f2800b073f7fe0f7aa4c241d65
+Taille          : 50164 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-d.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2023/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2023/?wpdmdl=9379
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série D 2023
+Identifiant     : wpdmdl=9379
+Série / session : d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (4 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : b8df5b39b65c96635c5370683fafde1868d1151b9f4e11cea39cfb5828c93dc6
+Taille          : 46457 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

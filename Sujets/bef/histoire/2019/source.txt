@@ -1,0 +1,14 @@
+=== sujet.pdf
+URL source      : https://tchadeducation.com/download/histoire-au-bef-tchad-2019/
+URL du fichier  : https://tchadeducation.com/download/histoire-au-bef-tchad-2019/?wpdmdl=4713
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire au BEF Tchad 2019
+Identifiant     : wpdmdl=4713
+Série / session : - / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2019 » et le niveau
+SHA-256         : 323a2879e99eff583d0df754fdfc893b4b8a1e24178a0bf2ce3955eb35ed1f71
+Taille          : 44149 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

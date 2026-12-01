@@ -1,0 +1,59 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2016/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2016/?wpdmdl=2437
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série A4 et AB 2016
+Identifiant     : wpdmdl=2437
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : ae08115f02fb51b5dfe4a2f97d1f3da186099cc2e8236965ea95b61a87c15e89
+Taille          : 68211 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-2016-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-2016-2nd-tour/?wpdmdl=2248
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série A4 2016 (2nd tour)
+Identifiant     : wpdmdl=2248
+Série / session : a4 / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : 4c1b0cc2d3f06f52716f90bdf1950cc73dd651745555e66fd7cfdb3f60370c02
+Taille          : 56080 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-d.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2016/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2016/?wpdmdl=658
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série C et D 2016
+Identifiant     : wpdmdl=658
+Série / session : c-d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : 6df0f7ebbbf664af8fdd1b8dfe185455d2f5ed9efd5c45f121578d2ed29557d6
+Taille          : 54208 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-d_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2016-second-tour/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2016-second-tour/?wpdmdl=12219
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série C et D 2016 (second tour)
+Identifiant     : wpdmdl=12219
+Série / session : c-d / 2e-tour
+Statut          : non vérifié
+Contrôle        : PDF ouvert (1 page(s)) ; le texte ne mentionne pas l'année 2016
+SHA-256         : 9d9da0276b65ed83d52faea2b6ce9f9b444f2cec4df9c4b0649d84edc2ccf42d
+Taille          : 23731 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

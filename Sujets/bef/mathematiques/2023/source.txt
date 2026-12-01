@@ -1,0 +1,14 @@
+=== sujet.pdf
+URL source      : https://tchadeducation.com/download/maths-bef-tchad-2023/
+URL du fichier  : https://tchadeducation.com/download/maths-bef-tchad-2023/?wpdmdl=8817
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, BEF Tchad 2023
+Identifiant     : wpdmdl=8817
+Série / session : - / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : 0692720284b3111e1b40e93bf5c3a90262bcb5f335aaacd9012394a388007cc1
+Taille          : 36488 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

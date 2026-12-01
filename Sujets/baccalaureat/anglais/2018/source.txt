@@ -1,0 +1,29 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-a4-et-ab-2018/
+URL du fichier  : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-a4-et-ab-2018/?wpdmdl=1192
+Date d'accès    : 2026-12-01
+Titre exact     : Anglais, sujet Bac Tchad Série A4 et AB 2018
+Identifiant     : wpdmdl=1192
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2018 » et le niveau
+SHA-256         : 89f978e4104921b7b62faf32302b92d40eea942b195960ceaf9a4bdaa54d5cfa
+Taille          : 45408 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-d.pdf
+URL source      : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2018/
+URL du fichier  : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2018/?wpdmdl=2282
+Date d'accès    : 2026-12-01
+Titre exact     : Anglais, sujet Bac Tchad Série C et D 2018
+Identifiant     : wpdmdl=2282
+Série / session : c-d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2018 » et le niveau
+SHA-256         : 1e1309f0b9c883eb0fdaac1362b17b0b6e9ac5e2fe5071572022d8ad55f30a24
+Taille          : 53188 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

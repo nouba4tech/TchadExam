@@ -1,0 +1,1269 @@
+MANQUANT - Banque des sujets d'examen du Tchad
+Généré le 2026-12-01 par Sujets/_outils/collecte_tchadeducation.py
+Portée demandée : 1900-2026 ; CEP/CEPE, BEF, Baccalauréat ; toutes matières.
+Format de chaque entrée : période / niveau / matière / raison / URL testée.
+
+======================================================================
+A. SOURCES OFFICIELLES ET SOURCES AUTORISÉES TESTÉES (constat du 2026-12-01)
+======================================================================
+------------------------------------------------------------------
+période   : 1900-2026
+niveau    : Baccalauréat (séries A, C, D, E, F, G)
+matière   : toutes
+raison    : Le site officiel de l'ONECS (onecs.td) ne répond plus (connexion
+            impossible le 2026-12-01). Les copies archivées de ses pages
+            « Annales » (2020-09-22 et 2024-08-07) montrent un gabarit sans
+            aucun fichier : texte de remplissage « lorem ipsum », ancres internes
+            seulement. L'index complet des URL archivées de onecs.td
+            (1 867 entrées) ne contient aucun PDF.
+URL testée: https://onecs.td/  (connexion échouée)
+            http://www.onecs.td/  (redirection 301 vers onecs.td, qui ne répond pas)
+            https://web.archive.org/web/20200922001652/http://onecs.td/annales-baccalaureat/
+            https://web.archive.org/web/20240807/https://onecs.td/annales-baccalaureat/
+            https://web.archive.org/web/20200922001415/http://onecs.td/annales/
+            https://web.archive.org/cdx/search/cdx?url=onecs.td/*
+
+------------------------------------------------------------------
+période   : 1900-2026
+niveau    : BEF, CEP/CEPE, Baccalauréat
+matière   : toutes
+raison    : Le site officiel du ministère de l'Éducation nationale
+            (education.gouv.td) n'héberge que 4 PDF (Circulaire,
+            MENBPC_Clip_Avril_Juin2026, Annuaire statistique 2024-2025, Charte
+            numérique gouvernementale). Aucun n'est un sujet d'examen. Ses
+            pages Documentation et Résultats examens n'en proposent pas non plus.
+            Les archives du domaine ne contiennent que 2 autres PDF
+            (cadre environnemental, PGMO 2022), qui ne sont pas des sujets.
+URL testée: https://www.education.gouv.td/
+            https://www.education.gouv.td/documentation/
+            https://www.education.gouv.td/wp-json/wp/v2/media?mime_type=application/pdf&per_page=100
+            https://web.archive.org/cdx/search/cdx?url=education.gouv.td/*
+
+------------------------------------------------------------------
+période   : 1900-2026
+niveau    : tous
+matière   : toutes
+raison    : Ces domaines officiels plausibles ne répondent pas :
+            onecs-tchad.td, menpc.td, menpc.gouv.td, gouvernement.td,
+            mesrsi.td, mesri.td.
+URL testée: https://onecs-tchad.td  https://www.menpc.td  https://menpc.gouv.td
+            https://www.gouvernement.td  https://mesrsi.td  https://www.mesri.td
+
+------------------------------------------------------------------
+------------------------------------------------------------------
+période   : 1900-2026
+niveau    : Baccalauréat (toutes séries)
+matière   : toutes
+raison    : Source non officielle autorisée par l'utilisateur, mais inaccessible :
+            certificat TLS expiré au 2026-12-01. La vérification TLS n'a pas été
+            contournée, donc rien n'a été téléchargé. À réessayer quand le
+            certificat sera renouvelé.
+URL testée: https://chadresearchportal.com/bac
+            https://www.chadresearchportal.com/bac
+
+------------------------------------------------------------------
+Source non officielle utilisée, avec l'accord de l'utilisateur : https://tchadeducation.com/
+(site privé). Tous les documents retenus en proviennent ; voir les sections B à D.
+Scribd n'a pas été consulté (non autorisé).
+
+
+======================================================================
+B. LACUNES PAR NIVEAU ET MATIÈRE (après collecte sur tchadeducation.com)
+======================================================================
+Années de 1900 à 2026 pour lesquelles aucun sujet (session normale, toutes séries
+confondues) n'a été trouvé. Les sujets du Bac tchadien antérieurs à 1989 et ceux de
+2025-2026 ne sont publiés par aucune source consultée.
+
+période   : 1900-2011, 2025-2026
+niveau    : baccalaureat
+matière   : mathematiques
+raison    : aucun document publié par les sources officielles ni par les sources autorisées pour ces années
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2011, 2013-2014, 2017, 2025-2026
+niveau    : baccalaureat
+matière   : francais
+raison    : aucun document publié par les sources officielles ni par les sources autorisées pour ces années
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2013, 2025-2026
+niveau    : baccalaureat
+matière   : anglais
+raison    : aucun document publié par les sources officielles ni par les sources autorisées pour ces années
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2014, 2025-2026
+niveau    : baccalaureat
+matière   : philosophie
+raison    : aucun document publié par les sources officielles ni par les sources autorisées pour ces années
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2015, 2025-2026
+niveau    : baccalaureat
+matière   : histoire-geographie
+raison    : aucun document publié par les sources officielles ni par les sources autorisées pour ces années
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2018, 2023-2026
+niveau    : baccalaureat
+matière   : physique-chimie
+raison    : aucun document publié par les sources officielles ni par les sources autorisées pour ces années
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2007, 2009-2013, 2024-2026
+niveau    : baccalaureat
+matière   : svt
+raison    : aucun document publié par les sources officielles ni par les sources autorisées pour ces années
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2026
+niveau    : baccalaureat
+matière   : arabe
+raison    : aucun document trouvé pour cette matière, toutes années confondues
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2013, 2024-2026
+niveau    : bef
+matière   : mathematiques
+raison    : aucun document publié par les sources officielles ni par les sources autorisées pour ces années
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2026
+niveau    : bef
+matière   : francais
+raison    : aucun document trouvé pour cette matière, toutes années confondues
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2026
+niveau    : bef
+matière   : anglais
+raison    : aucun document trouvé pour cette matière, toutes années confondues
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2018, 2020-2021, 2024-2026
+niveau    : bef
+matière   : histoire
+raison    : aucun document publié par les sources officielles ni par les sources autorisées pour ces années
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2018, 2020, 2022-2026
+niveau    : bef
+matière   : geographie
+raison    : aucun document publié par les sources officielles ni par les sources autorisées pour ces années
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2026
+niveau    : bef
+matière   : physique-chimie
+raison    : aucun document trouvé pour cette matière, toutes années confondues
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2026
+niveau    : bef
+matière   : svt
+raison    : aucun document trouvé pour cette matière, toutes années confondues
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2026
+niveau    : bef
+matière   : arabe
+raison    : aucun document trouvé pour cette matière, toutes années confondues
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+période   : 1900-2026
+niveau    : cep
+matière   : toutes
+raison    : aucun document trouvé pour cette matière, toutes années confondues
+URL testée: https://onecs.td/ ; https://www.education.gouv.td/ ; https://tchadeducation.com/wpdmpro-sitemap1.xml ; https://tchadeducation.com/wpdmpro-sitemap2.xml ; https://chadresearchportal.com/bac
+
+======================================================================
+C. DOCUMENTS RÉPERTORIÉS MAIS NON RÉCUPÉRÉS
+======================================================================
+
+période   : 2007
+niveau    : baccalaureat
+matière   : anglais (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-a4-et-ab-2007/
+
+période   : 2011
+niveau    : baccalaureat
+matière   : anglais (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-a4-et-ab-2011/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : anglais (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-a4-et-ab-2012-octobre/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : anglais (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-a4-et-ab-2012/
+
+période   : 2003
+niveau    : baccalaureat
+matière   : anglais (série c-d-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-d-et-e-2003/
+
+période   : 2007
+niveau    : baccalaureat
+matière   : anglais (série c-d-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-d-et-e-2007/
+
+période   : 2000
+niveau    : baccalaureat
+matière   : anglais (série c-d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2000/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : anglais (série c-d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2012/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : anglais (série c-d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2013/
+
+période   : 2007
+niveau    : baccalaureat
+matière   : svt (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/biologie-sujet-bac-tchad-serie-d-2007/
+
+période   : 2008
+niveau    : baccalaureat
+matière   : svt (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/biologie-sujet-bac-tchad-serie-d-2008/
+
+période   : 2010
+niveau    : baccalaureat
+matière   : svt (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/biologie-sujet-bac-tchad-serie-d-2010/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : svt (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/biologie-sujet-bac-tchad-serie-d-2013/
+
+période   : 2011
+niveau    : baccalaureat
+matière   : francais (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2011/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : francais (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2012/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : francais (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2013/
+
+période   : 2014
+niveau    : baccalaureat
+matière   : francais (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2014/
+
+période   : 2015
+niveau    : baccalaureat
+matière   : francais (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2015/
+
+période   : 2003
+niveau    : baccalaureat
+matière   : francais (série c-d-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2003/
+
+période   : 2011
+niveau    : baccalaureat
+matière   : francais (série c-d-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2011/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : francais (série c-d-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2012/
+
+période   : 2015
+niveau    : baccalaureat
+matière   : histoire-geographie (série a4, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-2015-second-tour/
+
+période   : 2007
+niveau    : baccalaureat
+matière   : histoire-geographie (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2007/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : histoire-geographie (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2012/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : histoire-geographie (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2013/
+
+période   : 2014
+niveau    : baccalaureat
+matière   : histoire-geographie (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2014/
+
+période   : 2015
+niveau    : baccalaureat
+matière   : histoire-geographie (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2015/
+
+période   : 2005
+niveau    : baccalaureat
+matière   : histoire-geographie (série c-d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2005/
+
+période   : 2007
+niveau    : baccalaureat
+matière   : histoire-geographie (série c-d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2007/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : histoire-geographie (série c-d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2013/
+
+période   : 2015
+niveau    : baccalaureat
+matière   : histoire-geographie (série c-d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2015-second-tour/
+
+période   : 2007
+niveau    : bef
+matière   : mathematiques (série -, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-bef-tchad-2007/
+
+période   : 2011
+niveau    : bef
+matière   : mathematiques (série -, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-bef-tchad-2011/
+
+période   : 2012
+niveau    : bef
+matière   : mathematiques (série -, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-bef-tchad-2012/
+
+période   : 2013
+niveau    : bef
+matière   : mathematiques (série -, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-bef-tchad-2013/
+
+période   : 2015
+niveau    : baccalaureat
+matière   : mathematiques (série d, correction)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-corrige-bac-tchad-serie-d-2015/
+
+période   : 2016
+niveau    : baccalaureat
+matière   : mathematiques (série d, correction)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-corrige-bac-tchad-serie-d-2016/
+
+période   : 2000
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2000/
+
+période   : 2001
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2001/
+
+période   : 2002
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2002/
+
+période   : 2003
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2003/
+
+période   : 2004
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2004/
+
+période   : 2005
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2005/
+
+période   : 2006
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2006/
+
+période   : 2007
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2007/
+
+période   : 2008
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2008/
+
+période   : 2009
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2009/
+
+période   : 2010
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2010/
+
+période   : 2011
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2011/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2012-octobre/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2012/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2013/
+
+période   : 2014
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2014/
+
+période   : 2015
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2015-2e-tour/
+
+période   : 2015
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2015/
+
+période   : 2016
+niveau    : baccalaureat
+matière   : mathematiques (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2016/
+
+période   : 2002
+niveau    : baccalaureat
+matière   : mathematiques (série c, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-2002-2nd-tour/
+
+période   : 2007
+niveau    : baccalaureat
+matière   : mathematiques (série c, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-2007-2nd-tour/
+
+période   : 1989
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-1989/
+
+période   : 1990
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-1990/
+
+période   : 1991
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-1991/
+
+période   : 1992
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-1992/
+
+période   : 1994
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-1994/
+
+période   : 1995
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-1995/
+
+période   : 1996
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-1996/
+
+période   : 1997
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-1997/
+
+période   : 1998
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-1998/
+
+période   : 1999
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-1999/
+
+période   : 2000
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2000/
+
+période   : 2001
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2001/
+
+période   : 2002
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2002/
+
+période   : 2003
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2003/
+
+période   : 2004
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2004/
+
+période   : 2005
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2005/
+
+période   : 2006
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2006/
+
+période   : 2007
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2007/
+
+période   : 2008
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2008-2nd-tour/
+
+période   : 2008
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2008/
+
+période   : 2009
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2009/
+
+période   : 2010
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2010/
+
+période   : 2011
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2011/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2012-session-speciale-doctobre/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2012/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2013/
+
+période   : 2014
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2014/
+
+période   : 2015
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2015/
+
+période   : 2016
+niveau    : baccalaureat
+matière   : mathematiques (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2016/
+
+période   : 1997
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-1997/
+
+période   : 1998
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-1998/
+
+période   : 1999
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-1999/
+
+période   : 2000
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2000/
+
+période   : 2001
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2001/
+
+période   : 2002
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2002/
+
+période   : 2003
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2003/
+
+période   : 2004
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2004/
+
+période   : 2005
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2005/
+
+période   : 2006
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2006-2nd-tour/
+
+période   : 2006
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2006/
+
+période   : 2007
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2007/
+
+période   : 2008
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2008/
+
+période   : 2009
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2009/
+
+période   : 2010
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2010/
+
+période   : 2011
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2011/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2012-octobre/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2012/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2013/
+
+période   : 2014
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2014/
+
+période   : 2015
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2015/
+
+période   : 2016
+niveau    : baccalaureat
+matière   : mathematiques (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2016/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : philosophie (série a4-ab, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-a4-et-ab-2013/
+
+période   : 2004
+niveau    : baccalaureat
+matière   : philosophie (série c-d-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-c-d-et-e-2004/
+
+période   : 2007
+niveau    : baccalaureat
+matière   : philosophie (série c-d-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-c-d-et-e-2007/
+
+période   : 2002
+niveau    : baccalaureat
+matière   : physique-chimie (série c, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-2002-2nd-tour/
+
+période   : 2007
+niveau    : baccalaureat
+matière   : physique-chimie (série c, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-2007-2nd-tour/
+
+période   : 2008
+niveau    : baccalaureat
+matière   : physique-chimie (série c-e, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-et-e-2008-2nd-tour/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : physique-chimie (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-d-2012-session-speciale-doctobre/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : physique-chimie (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-d-2012/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : physique-chimie (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-d-2013/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : svt (série c, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-c-2012/
+
+période   : 2013
+niveau    : baccalaureat
+matière   : svt (série c, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-c-2013/
+
+période   : 2006
+niveau    : baccalaureat
+matière   : svt (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-d-2006-2nd-tour/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : svt (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-d-2012-session-speciale-doctobre/
+
+période   : 2012
+niveau    : baccalaureat
+matière   : svt (série d, sujet)
+raison    : aucun lien de téléchargement gratuit (connexion ou achat requis)
+URL testée: https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-d-2012/
+
+======================================================================
+D. DOCUMENTS ÉCARTÉS (hors périmètre ou doublons)
+======================================================================
+
+- Bac blanc 2023, Série C, Établissements catholiques, Tchad
+  raison : bac blanc (examen d'établissement, pas un sujet d'examen national)
+  URL    : https://tchadeducation.com/download/bac-blanc-2023-serie-c-etablissements-catholiques-tchad/
+- Bac blanc 2023, Série D, Établissements catholiques, Tchad
+  raison : bac blanc (examen d'établissement, pas un sujet d'examen national)
+  URL    : https://tchadeducation.com/download/bac-blanc-2023-serie-d-etablissements-catholiques-tchad/
+- Biologie, ENS de N'Djaména, Filière SVT 2011-2012
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/biologie-ens-de-ndjamena-filiere-svt-2011-2012/
+- Concours de l'ONECS Tchad 2026 : Anciens Sujets
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-de-lonecs-tchad-2026-anciens-sujets/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2011, Épreuve de Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2011-epreuve-de-maths/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2012-2013, Épreuve de Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2012-2013-epreuve-de-maths/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2012-2013, Épreuve de SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2012-2013-epreuve-de-svt/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2013-2014, Épreuve de Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2013-2014-epreuve-de-maths/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2015-2016, Épreuve de Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2015-2016-epreuve-de-maths/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2015-2016, Épreuve de SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2015-2016-epreuve-de-svt/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2020-2021, Épreuve de Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2020-2021-epreuve-de-maths/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2020-2021, Épreuve de SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2020-2021-epreuve-de-svt/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2021-2022, Épreuve de SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2021-2022-epreuve-de-svt/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2022-2023, Épreuve de Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2022-2023-epreuve-de-maths/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2022-2023, Épreuve de SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2022-2023-epreuve-de-svt/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména 2023-2024, Épreuve de SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2023-2024-epreuve-de-svt/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména, Épreuve de Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-epreuve-de-maths-2/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména, Épreuve de Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-epreuve-de-maths/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména, février 2011, Épreuve de SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-fevrier-2011-epreuve-de-svt/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména Novembre 2014, Épreuve de Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-novembre-2014-epreuve-de-maths/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména, novembre 2014, Épreuve de SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-novembre-2014-epreuve-de-svt/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména, novembre 2018, Épreuve de SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-novembre-2018-epreuve-de-svt/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména Novembre 2019, Épreuve de Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-novembre-2019-epreuve-de-maths/
+- Concours Médecine et Pharmacie de l'Université de N'Djaména, novembre 2019, Épreuve de SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-novembre-2019-epreuve-de-svt/
+- ENASTIC, ITM, Maths, 2018-2019
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/enastic-itm-maths-2018-2019/
+- ENASTIC, ITM, Maths, AMDJARASS & SARH
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/enastic-itm-maths-amdjarass-sarh-a1/
+- ENASTIC, ITM & MTIC, FRANÇAIS, 2018-2019
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/enastic-itm-mtic-francais-2018-2019/
+- ENASTIC, ITM & MTIC, FRANÇAIS, 2019-2020
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/enastic-itm-mtic-francais-2019-2020/
+- ENASTIC, ITM, PC, 2019-2020
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/enastic-itm-pc-2019-2020/
+- ENASTIC, ITM, PC, 2020-2021
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/enastic-itm-pc-2020-2021/
+- ENASTIC, ITM, PC, 2021-2022
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/enastic-itm-pc-2021-2022/
+- ENASTIC, ITM, PC, AMDJARASS & SARH
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/enastic-itm-pc-amdjarass-sarh-a1/
+- ENASTIC N'Djaména, ITM, Maths, 2021-2022
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/enastic-ndjamena-itm-maths-2021-2022/
+- ENASTIC N'Djaména, ITM, Maths
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/enastic-ndjamena-itm-maths-a1/
+- Épreuve de Biologie, ENS de Bongor, Filière SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-biologie-ens-de-bongor-filiere-svt/
+- Épreuve de Français, ENS d'Abéché, Histoire et Géographie 2015-2016
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-francais-ens-dabeche-histoire-et-geographie-2015-2016/
+- Épreuve de Géographie, ENS d'Abéché 2015-2016
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-geographie-ens-dabeche-2015-2016/
+- Épreuve de Maths, Concours Médecine, Biomédicale, Pharmacie et Nutrition, Abéché, 2023-2024
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-concours-medecine-biomedicale-pharmacie-et-nutrition-abeche-2023-2024/
+- Épreuve de Maths, Concours Médecine et Pharmacie de l'Université de N'Djaména, 2018
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-concours-medecine-et-pharmacie-de-luniversite-de-ndjamena-2018/
+- Épreuve de Maths, Concours Médecine, Université Adam Barka d'Abéché, 2014-2015
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-concours-medecine-universite-adam-barka-dabeche-2014-2015/
+- Épreuve de Maths, Concours Médecine, Université Adam Barka d'Abéché, 2015-2016
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-concours-medecine-universite-adam-barka-dabeche-2015-2016/
+- Épreuve de Maths, Concours Médecine, Université Adam Barka d'Abéché
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-concours-medecine-universite-adam-barka-dabeche-a1/
+- Épreuve de Maths, Concours Médecine, Université Adam Barka d'Abéché
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-concours-medecine-universite-adam-barka-dabeche-a2/
+- Épreuve de Maths, Concours Médecine, Université Adam Barka d'Abéché
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-concours-medecine-universite-adam-barka-dabeche-a3/
+- Épreuve de Maths, Concours Médecine, Université Adam Barka d'Abéché, année 2011
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-concours-medecine-universite-adam-barka-dabeche-annee-2011/
+- Épreuve de Maths, Concours Médecine, Université Adam Barka d'Abéché, année 2013
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-concours-medecine-universite-adam-barka-dabeche-annee-2013/
+- Épreuve de Maths, ENS d'Abéché, SVT 2016-2017
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-ens-dabeche-svt-2016-2017/
+- Épreuve de Maths, ENS d'Abéché, SVT et PC 2012-2013
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-ens-dabeche-svt-et-pc-2012-2013/
+- Épreuve de Maths, ENS de Bongor, 2016-2017, Filière SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-ens-de-bongor-2016-2017-filiere-svt/
+- Épreuve de Maths, ENS de Bongor, Filière SVT
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-ens-de-bongor-filiere-svt/
+- Épreuve de Maths, ENS de Bongor, Maths-Info & PC 2009
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-ens-de-bongor-maths-info-pc-2009/
+- Épreuve de Maths, ENS de Bongor, Maths-Info & PC
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-ens-de-bongor-maths-info-pc/
+- Épreuve de Maths, ENS de N'Djaména, SVT 2014-2015
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-ens-de-ndjamena-svt-2014-2015/
+- Épreuve de Maths, ENS de N'Djaména, SVT 2021-2022
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-ens-de-ndjamena-svt-2021-2022/
+- Épreuve de Maths, ENS, SVT 2013-2014
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-ens-svt-2013-2014/
+- Épreuve de Maths, ENSTP 2017-2018
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-enstp-2017-2018/
+- Épreuve de Maths, ENSTP 2021-2022
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-enstp-2021-2022/
+- Épreuve de Maths, ENSTP 2022-2023
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-enstp-2022-2023/
+- Épreuve de Maths, ENSTP Tchad 2018-2019
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-enstp-tchad-2018-2019/
+- Épreuve de Maths, ENSTP Tchad 2019-2020
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-enstp-tchad-2019-2020/
+- Épreuve de Maths, FSSH de l'Université de N'Djaména, Sciences Biomédicales, Ophtalmologie, Nutrition et Soins Obstétricaux, 2021-2022
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-fssh-de-luniversite-de-ndjamena-sciences-biomedicales-ophtalmologie-nutrition-et-soins-obstetricaux-2021-2022/
+- Epreuve de Maths, FSSH de l'Université de N'Djaména, Sciences Biomédicales, Ophtalmologie, Nutrition et Soins Obstétricaux, 2022-2023
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-fssh-de-luniversite-de-ndjamena-sciences-biomedicales-ophtalmologie-nutrition-et-soins-obstetricaux-2022-2023/
+- Epreuve de Maths, FSSH de l'Université de N'Djaména, Sciences Biomédicales, Ophtalmologie, Nutrition et Soins Obstétricaux, 2023-2024
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-fssh-de-luniversite-de-ndjamena-sciences-biomedicales-ophtalmologie-nutrition-et-soins-obstetricaux-2023-2024/
+- Épreuve de Maths, INSTA-Abéché GE-GM-GE-IIT 2014-2015
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-insta-abeche-ge-gm-ge-iit-2014-2015/
+- Épreuve de Maths, INSTA-Abéché GE-GM-GE-IIT 2016-2017
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-insta-abeche-ge-gm-ge-iit-2016-2017/
+- Épreuve de Maths, INSTA-Abéché SBM et STE 2017-2018
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-insta-abeche-sbm-et-ste-2017-2018/
+- Épreuve de Maths, INSTA-Abéché SBM et STE 2018-2019
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-insta-abeche-sbm-et-ste-2018-2019/
+- Épreuve de Maths, INSTA-Abéché SBM et STE 2021-2022
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-insta-abeche-sbm-et-ste-2021-2022/
+- Épreuve de Maths, INSTA-Abéché SBM et STE 2022-2023
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-insta-abeche-sbm-et-ste-2022-2023/
+- Épreuve de Maths, INSTA-Abéché SBM, STE et Économie Pétrolière (Mao) 2019-2020
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-insta-abeche-sbm-ste-et-economie-petroliere-mao-2019-2020/
+- Épreuve de Maths, IUSTA-Abéché EMI 2010
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-maths-iusta-abeche-emi-2010/
+- Épreuve de PC, ENS de Bongor, Filière PC 2009
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-pc-ens-de-bongor-filiere-pc-2009/
+- Épreuve de PC, ENS de Bongor, Maths-Info & PC
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-pc-ens-de-bongor-maths-info-pc/
+- Épreuve de PC, ENSTP Tchad 2017-2018
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-pc-enstp-tchad-2017-2018/
+- Épreuve de PC, ENSTP Tchad 2018-2019
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-pc-enstp-tchad-2018-2019/
+- Épreuve de PC, ENSTP Tchad 2019-2020
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-pc-enstp-tchad-2019-2020/
+- Épreuve de PC, ENSTP Tchad 2020-2021
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-pc-enstp-tchad-2020-2021/
+- Épreuve de PC, ENSTP Tchad 2021-2022
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-pc-enstp-tchad-2021-2022/
+- Épreuve de Physique-Chimie, ENS de N'Djaména 2015-2016, Maths & PC
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-physique-chimie-ens-de-ndjamena-2015-2016-maths-pc/
+- Épreuve de Physique-Chimie, ENS de N'Djaména 2021-2022, Maths & PC
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-physique-chimie-ens-de-ndjamena-2021-2022-maths-pc/
+- Épreuve de SVT, Concours Médecine, Biomédicale, Pharmacie et Nutrition, Abéché, 2023-2024
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-svt-concours-medecine-biomedicale-pharmacie-et-nutrition-abeche-2023-2024/
+- Epreuve de SVT, FSSH de l'Université de N'Djaména, Sciences Biomédicales, Ophtalmologie, Nutrition et Soins Obstétricaux, 2023-2024
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/epreuve-de-svt-fssh-de-luniversite-de-ndjamena-sciences-biomedicales-ophtalmologie-nutrition-et-soins-obstetricaux-2023-2024/
+- Géographie, ENS de Bongor, Filière Géographie 2017-2018
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/geographie-ens-de-bongor-filiere-geographie-2017-2018/
+- Maths, sujet Bac Tchad Série D 2017
+  raison : doublon (contenu identique à Sujets/Bac-D/bac-tchad-serie-d-mathematiques-2017.pdf)
+  URL    : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2017/
+- Maths, sujet Bac Tchad Série D 2018
+  raison : doublon (contenu identique à Sujets/Bac-D/bac-tchad-serie-d-mathematiques-2018.pdf)
+  URL    : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2018/
+- Maths, sujet Bac Tchad Série D 2019
+  raison : doublon (contenu identique à Sujets/Sujet-de-Maths-Bac-D-2019.pdf)
+  URL    : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2019/
+- Maths, sujet Bac Tchad Série D 2020
+  raison : doublon (contenu identique à Sujets/Bac-D/bac-tchad-serie-d-mathematiques-2020.pdf)
+  URL    : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2020/
+- Maths, sujet Bac Tchad Série D 2021
+  raison : doublon (contenu identique à Sujets/Sujet-de-Maths-Bac-D-2021.pdf)
+  URL    : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2021/
+- Maths, sujet Institut National Supérieur de Pétrole de Mao 2009
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/maths-sujet-institut-national-superieur-de-petrole-de-mao-2009/
+- Maths, sujet Institut National Supérieur de Pétrole de Mao 2012-2013
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/maths-sujet-institut-national-superieur-de-petrole-de-mao-2012-2013/
+- Maths, sujet Institut National Supérieur de Pétrole de Mao 2016-2017
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/maths-sujet-institut-national-superieur-de-petrole-de-mao-2016-2017/
+- Maths, sujet Institut National Supérieur de Pétrole de Mao
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/maths-sujet-institut-national-superieur-de-petrole-de-mao/
+- Sujet de Maths, ENS de Bongor 2015-2016, MI & PC
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/sujet-de-maths-ens-de-bongor-2015-2016-mi-pc/
+- Sujet de Maths, ENS de Bongor 2017-2018, MI & PC
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/sujet-de-maths-ens-de-bongor-2017-2018-mi-pc/
+- Sujet de Maths, ENS de N'Djaména 2021-2022, Maths & PC
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/sujet-de-maths-ens-de-ndjamena-2021-2022-maths-pc/
+- Sujet de Maths, ENS de N'Djaména, Maths & PC
+  raison : concours d'entrée (ENS, médecine, ENASTIC, ENSTP, INSTA, ONECS…), hors périmètre des examens nationaux
+  URL    : https://tchadeducation.com/download/sujet-de-maths-ens-de-ndjamena-maths-pc/
+- Sujets du BAC Tchad Série A4-Toutes les matières
+  raison : compilation multi-années / multi-matières (année et matière non attribuables à un seul fichier)
+  URL    : https://tchadeducation.com/download/sujets-du-bac-tchad-serie-a4-toutes-les-matieres/
+- Tchad, Programmes Réactualisés de l'Enseignement Moyen
+  raison : programme scolaire, pas un sujet d'examen
+  URL    : https://tchadeducation.com/download/tchad-programmes-reactualises-de-lenseignement-moyen/
+- Tchad, Programmes Réactualisés de l'Enseignement Primaire
+  raison : programme scolaire, pas un sujet d'examen
+  URL    : https://tchadeducation.com/download/tchad-programmes-reactualises-de-lenseignement-primaire/
+- Tchad, Programmes Réactualisés de l'Enseignement Secondaire Général
+  raison : programme scolaire, pas un sujet d'examen
+  URL    : https://tchadeducation.com/download/tchad-programmes-reactualises-de-lenseignement-secondaire-general/
+- Corrigé Sujet de Maths Bac D 2014
+  raison : doublon (contenu identique à Sujets/baccalaureat/mathematiques/2014/correction_serie-d.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2022/03/Corrige-Sujet-de-Maths-Bac-D-2014.pdf
+- Sujet de Biologie Bac D 2020
+  raison : doublon (contenu identique à Sujets/baccalaureat/svt/2020/sujet_serie-d.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Biologie-Bac-D-2020.pdf
+- Sujet de Biologie Bac D 2021
+  raison : doublon (contenu identique à Sujets/baccalaureat/svt/2021/sujet_serie-d.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Biologie-Bac-D-2021.pdf
+- Sujet de Maths Bac A4 et AB 2017
+  raison : doublon (contenu identique à Sujets/baccalaureat/mathematiques/2017/sujet_serie-a4-ab.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-A4-et-AB-2017.pdf
+- Sujet de Maths Bac A4 et AB 2018
+  raison : doublon (contenu identique à Sujets/baccalaureat/mathematiques/2018/sujet_serie-a4-ab.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-A4-et-AB-2018.pdf
+- Sujet de Maths Bac A4 et AB 2017 (2e tour)
+  raison : doublon (contenu identique à Sujets/baccalaureat/mathematiques/2017/sujet_serie-a4-ab_2e-tour.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2022/07/Sujet-de-Maths-Bac-A4-et-AB-2017-2e-tour.pdf
+- Sujet de Maths Bac A4 et AB 2019 (2e tour)
+  raison : doublon (contenu identique à Sujets/baccalaureat/mathematiques/2019/sujet_serie-a4-ab_2e-tour.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2022/07/Sujet-de-Maths-Bac-A4-et-AB-2019-2e-tour.pdf
+- Sujet d’Histoire-Géographie Bac A4 et AB 2023 (2nd tour)
+  raison : doublon (contenu identique à Sujets/baccalaureat/histoire-geographie/2023/sujet_serie-a4-ab_2e-tour.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2023/12/Sujet-dHistoire-Geographie-Bac-A4-et-AB-2023-2nd-tour.pdf
+- Sujet d’Histoire-Géographie Bac A4 et AB 2023
+  raison : doublon (contenu identique à Sujets/baccalaureat/histoire-geographie/2023/sujet_serie-a4-ab.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2023/12/Sujet-dHistoire-Geographie-Bac-A4-et-AB-2023.pdf
+- Tchad, Programmes de l’Enseignement Moyen
+  raison : document de médiathèque qui n'est pas un sujet d'examen identifiable
+  URL    : https://tchadeducation.com/wp-content/uploads/2023/12/Tchad-Programmes-de-lEnseignement-Moyen.pdf
+- Tchad, Programmes de l’Enseignement Primaire
+  raison : document de médiathèque qui n'est pas un sujet d'examen identifiable
+  URL    : https://tchadeducation.com/wp-content/uploads/2023/12/Tchad-Programmes-de-lEnseignement-Primaire.pdf
+- Tchad, Programmes de l’Enseignement Secondaire Général
+  raison : document de médiathèque qui n'est pas un sujet d'examen identifiable
+  URL    : https://tchadeducation.com/wp-content/uploads/2023/12/Tchad-Programmes-de-lEnseignement-Secondaire-General.pdf
+- Sujet de Francais Bac A4 et AB 2018
+  raison : doublon (contenu identique à Sujets/baccalaureat/francais/2018/sujet_serie-a4-ab.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2024/10/Sujet-de-Francais-Bac-A4-et-AB-2018.pdf
+- Sujet de Francais Bac A4 et AB 2022
+  raison : doublon (contenu identique à Sujets/baccalaureat/francais/2022/sujet_serie-a4-ab.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2024/10/Sujet-de-Francais-Bac-A4-et-AB-2022.pdf
+- Sujet de Francais Bac A4 et AB 2024
+  raison : doublon (contenu identique à Sujets/baccalaureat/francais/2024/sujet_serie-a4.pdf)
+  URL    : https://tchadeducation.com/wp-content/uploads/2024/10/Sujet-de-Francais-Bac-A4-et-AB-2024.pdf

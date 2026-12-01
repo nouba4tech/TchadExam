@@ -1,0 +1,30 @@
+=== sujet_serie-c-e.pdf
+URL source      : https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-et-e-2019/
+URL du fichier  : https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-et-e-2019/?wpdmdl=3368
+Date d'accès    : 2026-12-01
+Titre exact     : Physique-Chimie, sujet Bac Tchad Série C et E 2019
+Identifiant     : wpdmdl=3368
+Série / session : c-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2019 » et le niveau
+SHA-256         : 72690aaf3dd835ef187884176bc0038e636f70a0e0ed12925dafa0b42100a878
+Taille          : 128378 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-d.pdf
+URL source      : https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-d-20019/
+URL du fichier  : https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-d-20019/?wpdmdl=574
+Date d'accès    : 2026-12-01
+Titre exact     : Physique-Chimie, sujet Bac Tchad Série D 2019
+Identifiant     : wpdmdl=574
+Série / session : d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2019 » et le niveau
+Remarque        : année « 20019 » de l'URL corrigée en 2019 d'après le texte du PDF
+SHA-256         : 83bc32e4cf7bede44aad5cf5a8ccd5fae9303e8d5949057c20d2c15225eb13fa
+Taille          : 35632 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

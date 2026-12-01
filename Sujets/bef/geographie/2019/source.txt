@@ -1,0 +1,14 @@
+=== sujet.pdf
+URL source      : https://tchadeducation.com/download/geographie-au-bef-tchad-2019/
+URL du fichier  : https://tchadeducation.com/download/geographie-au-bef-tchad-2019/?wpdmdl=4718
+Date d'accès    : 2026-12-01
+Titre exact     : Géographie au BEF Tchad 2019
+Identifiant     : wpdmdl=4718
+Série / session : - / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2019 » et le niveau
+SHA-256         : 630269d63f238f5265d1b84b49bfceaf2ba5ca6307c58dd54a9d45b2a39a08ce
+Taille          : 41936 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

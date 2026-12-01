@@ -1,0 +1,74 @@
+=== correction_serie-d.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/03/Corrige-Sujet-de-Maths-Bac-D-2015.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/03/Corrige-Sujet-de-Maths-Bac-D-2015.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Corrigé Sujet de Maths Bac D 2015
+Identifiant     : wp-media-id=441
+Série / session : d / session normale
+Statut          : corrigé
+Contrôle        : PDF ouvert (8 page(s)) ; texte contrôlé : mentionne « 2015 » et le niveau
+SHA-256         : 26dad5daf3077e6c601800cab4b5f228e4873ff32033c165593cc07176c178a8
+Taille          : 84582 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-A4-et-AB-2015.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-A4-et-AB-2015.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Sujet de Maths Bac A4 et AB 2015
+Identifiant     : wp-media-id=546
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2015 » et le niveau
+SHA-256         : 7a29eb9ce326f06e20323fcb52d42c90033509cdd73354dbb59d9fbb32b0b56f
+Taille          : 31002 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4-ab_2e-tour.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/07/Sujet-de-Maths-Bac-A4-et-AB-2015-2e-tour.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/07/Sujet-de-Maths-Bac-A4-et-AB-2015-2e-tour.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Sujet de Maths Bac A4 et AB 2015 (2e tour)
+Identifiant     : wp-media-id=2023
+Série / session : a4-ab / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2015 » et le niveau
+SHA-256         : 4ee8d66a10967af7d92aabddc5ff9b372c6067d7b2baffabb6888259cc695379
+Taille          : 27556 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-C-2015.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-C-2015.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Sujet de Maths Bac C 2015
+Identifiant     : wp-media-id=520
+Série / session : c / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (4 page(s)) ; texte contrôlé : mentionne « 2015 » et le niveau
+SHA-256         : 60d437dfaf95b7ba7cb490e25d2fda7cc589f8dc9dba144509902bbe3883ce7b
+Taille          : 48361 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-d.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-D-2015.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-D-2015.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Sujet de Maths Bac D 2015
+Identifiant     : wp-media-id=442
+Série / session : d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2015 » et le niveau
+SHA-256         : 8abf35bd21c11c0cda6a2012bd1dbf3139da871fd252816d794b28b551e8ccf8
+Taille          : 39246 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

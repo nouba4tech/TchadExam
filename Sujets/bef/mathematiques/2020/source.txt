@@ -1,0 +1,14 @@
+=== sujet.pdf
+URL source      : https://tchadeducation.com/download/maths-bef-tchad-2020/
+URL du fichier  : https://tchadeducation.com/download/maths-bef-tchad-2020/?wpdmdl=1171
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, BEF Tchad 2020
+Identifiant     : wpdmdl=1171
+Série / session : - / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2020 » et le niveau
+SHA-256         : e5d612b544e43117b335b12534c050988cd844248bc03394f82e64a0c435c3e5
+Taille          : 30579 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

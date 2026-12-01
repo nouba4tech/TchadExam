@@ -1,0 +1,14 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2024/10/Sujet-de-Francais-Bac-A4-et-AB-2012.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2024/10/Sujet-de-Francais-Bac-A4-et-AB-2012.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Sujet de Francais Bac A4 et AB 2012
+Identifiant     : wp-media-id=12683
+Série / session : a4-ab / session normale
+Statut          : non vérifié
+Contrôle        : PDF ouvert (2 page(s)) ; le texte ne mentionne pas l'année 2012
+SHA-256         : f1cd68de200bcc56b1e12315bd1bbcf98c65f039f1896447627f632ca7472281
+Taille          : 31391 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

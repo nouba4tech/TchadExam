@@ -1,0 +1,29 @@
+=== sujet_serie-c.pdf
+URL source      : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-c-2014/
+URL du fichier  : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-c-2014/?wpdmdl=9175
+Date d'accès    : 2026-12-01
+Titre exact     : SVT, sujet Bac Tchad Série C 2014
+Identifiant     : wpdmdl=9175
+Série / session : c / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2014 » et le niveau
+SHA-256         : 19f41044ce1b5c209be1c7f34dfc7724349a9a948c6fbe4db36500f42a7e91ce
+Taille          : 18088 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-d.pdf
+URL source      : https://tchadeducation.com/download/biologie-sujet-bac-tchad-serie-d-2014/
+URL du fichier  : https://tchadeducation.com/download/biologie-sujet-bac-tchad-serie-d-2014/?wpdmdl=741
+Date d'accès    : 2026-12-01
+Titre exact     : Biologie, sujet Bac Tchad Série D 2014
+Identifiant     : wpdmdl=741
+Série / session : d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2014 » et le niveau
+SHA-256         : 89eb47d22d0d33865308691afe683967ee02faaaa7d855d79d4f187f1a408e65
+Taille          : 25255 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

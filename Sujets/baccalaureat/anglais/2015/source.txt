@@ -1,0 +1,14 @@
+=== sujet_serie-c-d.pdf
+URL source      : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2015/
+URL du fichier  : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2015/?wpdmdl=2275
+Date d'accès    : 2026-12-01
+Titre exact     : Anglais, sujet Bac Tchad Série C et D 2015
+Identifiant     : wpdmdl=2275
+Série / session : c-d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2015 » et le niveau
+SHA-256         : 8c8e61f6b1b778ffa72007ca0cef1a63c6c22fa0a33fcf8ba75c57eb97b802e5
+Taille          : 55671 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

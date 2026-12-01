@@ -1,0 +1,44 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2021/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2021/?wpdmdl=686
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série A4 et AB 2021
+Identifiant     : wpdmdl=686
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : a0d2104c14c78f4fe9651d74f2cf2035ba824f0a017d56995e505daca6f19fa2
+Taille          : 70747 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4-ab_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2021-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-a4-et-ab-2021-2nd-tour/?wpdmdl=2100
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série A4 et AB 2021 (2nd tour)
+Identifiant     : wpdmdl=2100
+Série / session : a4-ab / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 89f39057556d53abad177c300fe1577181abb06f9f5edeeaa33c08cc4d36b9d6
+Taille          : 52973 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-d_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2021-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/histoire-geographie-sujet-bac-tchad-serie-c-et-d-2021-2nd-tour/?wpdmdl=2104
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire-Géographie, sujet Bac Tchad Série C et D 2021 (2nd tour)
+Identifiant     : wpdmdl=2104
+Série / session : c-d / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 9b202637b6545c92f765044cfbc4f3973612104db3316677a16698ce0d733389
+Taille          : 50432 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

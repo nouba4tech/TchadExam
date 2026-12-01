@@ -1,0 +1,14 @@
+=== sujet.pdf
+URL source      : https://tchadeducation.com/download/maths-bef-tchad-2022/
+URL du fichier  : https://tchadeducation.com/download/maths-bef-tchad-2022/?wpdmdl=1587
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, BEF Tchad 2022
+Identifiant     : wpdmdl=1587
+Série / session : - / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2022 » et le niveau
+SHA-256         : 93449c3d0e775434100017e70f9ba8ca8844130aceadba8b0f1cdec001f35041
+Taille          : 33433 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

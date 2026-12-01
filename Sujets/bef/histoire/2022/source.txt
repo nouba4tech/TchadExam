@@ -1,0 +1,14 @@
+=== sujet.pdf
+URL source      : https://tchadeducation.com/download/histoire-au-bef-tchad-2022/
+URL du fichier  : https://tchadeducation.com/download/histoire-au-bef-tchad-2022/?wpdmdl=4709
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire au BEF Tchad 2022
+Identifiant     : wpdmdl=4709
+Série / session : - / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2022 » et le niveau
+SHA-256         : 5c1540b19755094adc46e1c426929003588e5f962e05fbe94475ee50d3a8fbb5
+Taille          : 49877 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

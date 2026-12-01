@@ -1,0 +1,62 @@
+======================================================================
+A. SOURCES OFFICIELLES ET SOURCES AUTORISÉES TESTÉES (constat du 2026-12-01)
+======================================================================
+------------------------------------------------------------------
+période   : 1900-2026
+niveau    : Baccalauréat (séries A, C, D, E, F, G)
+matière   : toutes
+raison    : Le site officiel de l'ONECS (onecs.td) ne répond plus (connexion
+            impossible le 2026-12-01). Les copies archivées de ses pages
+            « Annales » (2020-09-22 et 2024-08-07) montrent un gabarit sans
+            aucun fichier : texte de remplissage « lorem ipsum », ancres internes
+            seulement. L'index complet des URL archivées de onecs.td
+            (1 867 entrées) ne contient aucun PDF.
+URL testée: https://onecs.td/  (connexion échouée)
+            http://www.onecs.td/  (redirection 301 vers onecs.td, qui ne répond pas)
+            https://web.archive.org/web/20200922001652/http://onecs.td/annales-baccalaureat/
+            https://web.archive.org/web/20240807/https://onecs.td/annales-baccalaureat/
+            https://web.archive.org/web/20200922001415/http://onecs.td/annales/
+            https://web.archive.org/cdx/search/cdx?url=onecs.td/*
+
+------------------------------------------------------------------
+période   : 1900-2026
+niveau    : BEF, CEP/CEPE, Baccalauréat
+matière   : toutes
+raison    : Le site officiel du ministère de l'Éducation nationale
+            (education.gouv.td) n'héberge que 4 PDF (Circulaire,
+            MENBPC_Clip_Avril_Juin2026, Annuaire statistique 2024-2025, Charte
+            numérique gouvernementale). Aucun n'est un sujet d'examen. Ses
+            pages Documentation et Résultats examens n'en proposent pas non plus.
+            Les archives du domaine ne contiennent que 2 autres PDF
+            (cadre environnemental, PGMO 2022), qui ne sont pas des sujets.
+URL testée: https://www.education.gouv.td/
+            https://www.education.gouv.td/documentation/
+            https://www.education.gouv.td/wp-json/wp/v2/media?mime_type=application/pdf&per_page=100
+            https://web.archive.org/cdx/search/cdx?url=education.gouv.td/*
+
+------------------------------------------------------------------
+période   : 1900-2026
+niveau    : tous
+matière   : toutes
+raison    : Ces domaines officiels plausibles ne répondent pas :
+            onecs-tchad.td, menpc.td, menpc.gouv.td, gouvernement.td,
+            mesrsi.td, mesri.td.
+URL testée: https://onecs-tchad.td  https://www.menpc.td  https://menpc.gouv.td
+            https://www.gouvernement.td  https://mesrsi.td  https://www.mesri.td
+
+------------------------------------------------------------------
+------------------------------------------------------------------
+période   : 1900-2026
+niveau    : Baccalauréat (toutes séries)
+matière   : toutes
+raison    : Source non officielle autorisée par l'utilisateur, mais inaccessible :
+            certificat TLS expiré au 2026-12-01. La vérification TLS n'a pas été
+            contournée, donc rien n'a été téléchargé. À réessayer quand le
+            certificat sera renouvelé.
+URL testée: https://chadresearchportal.com/bac
+            https://www.chadresearchportal.com/bac
+
+------------------------------------------------------------------
+Source non officielle utilisée, avec l'accord de l'utilisateur : https://tchadeducation.com/
+(site privé). Tous les documents retenus en proviennent ; voir les sections B à D.
+Scribd n'a pas été consulté (non autorisé).

@@ -1,0 +1,14 @@
+=== sujet_serie-c-d.pdf
+URL source      : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2021/
+URL du fichier  : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2021/?wpdmdl=4507
+Date d'accès    : 2026-12-01
+Titre exact     : Anglais, sujet Bac Tchad Série C et D 2021
+Identifiant     : wpdmdl=4507
+Série / session : c-d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 34a5b7965af1563bdee7aa6044e5049ffc182113995dbb70ca2a77ac08c5d8de
+Taille          : 53135 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

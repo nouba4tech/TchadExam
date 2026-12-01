@@ -1,0 +1,29 @@
+=== sujet_serie-a4.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-2024/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-2024/?wpdmdl=12688
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série A4 2024
+Identifiant     : wpdmdl=12688
+Série / session : a4 / session normale
+Statut          : non vérifié
+Contrôle        : PDF ouvert (2 page(s)) ; le texte ne mentionne pas l'année 2024
+SHA-256         : b48c15307ad8d20bb4e36250160f59d524f828642d5d7c9672f32815fab2779d
+Taille          : 38369 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-2024-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-2024-2nd-tour/?wpdmdl=13054
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série A4 2024 (2nd tour)
+Identifiant     : wpdmdl=13054
+Série / session : a4 / 2e-tour
+Statut          : non vérifié
+Contrôle        : PDF ouvert (1 page(s)) ; le texte ne mentionne pas l'année 2024
+SHA-256         : 88b8060b1342ecbdb2b868ea768199324d534438249fd50e4c97393a990173b2
+Taille          : 26557 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

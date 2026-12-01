@@ -1,0 +1,29 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2021/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2021/?wpdmdl=716
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série A4 et AB 2021
+Identifiant     : wpdmdl=716
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : aa3cb98c7947fe074fff20a6e663841669efbb14140bd34e798fb0e090ce7471
+Taille          : 67216 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-d-e.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2021/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2021/?wpdmdl=4406
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série C, D et E 2021
+Identifiant     : wpdmdl=4406
+Série / session : c-d-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : d41aa7cab9e883a395fac9ffeeed263939d7f746f55be41fee7101e35ff27d89
+Taille          : 76329 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

@@ -1,0 +1,14 @@
+=== sujet.pdf
+URL source      : https://tchadeducation.com/download/histoire-au-bef-tchad-2023/
+URL du fichier  : https://tchadeducation.com/download/histoire-au-bef-tchad-2023/?wpdmdl=8821
+Date d'accès    : 2026-12-01
+Titre exact     : Histoire au BEF Tchad 2023
+Identifiant     : wpdmdl=8821
+Série / session : - / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : 18fd26f7b49222b0c46d195cbdfd87b1a174ae9d2ddd414cc2dab4fb49830a91
+Taille          : 36376 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

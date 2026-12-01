@@ -1,0 +1,14 @@
+=== sujet_serie-c-d-e.pdf
+URL source      : https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-c-d-et-e-2015/
+URL du fichier  : https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-c-d-et-e-2015/?wpdmdl=712
+Date d'accès    : 2026-12-01
+Titre exact     : Philosophie, sujet Bac Tchad Série C, D et E 2015
+Identifiant     : wpdmdl=712
+Série / session : c-d-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2015 » et le niveau
+SHA-256         : aa540b804db616ca6ac0848f0af712e4f7828f68c073614e8acb95ea4957e545
+Taille          : 52928 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

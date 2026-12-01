@@ -1,0 +1,14 @@
+=== sujet_serie-c-e.pdf
+URL source      : https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-et-e-2020/
+URL du fichier  : https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-et-e-2020/?wpdmdl=3367
+Date d'accès    : 2026-12-01
+Titre exact     : Physique-Chimie, sujet Bac Tchad Série C et E 2020
+Identifiant     : wpdmdl=3367
+Série / session : c-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2020 » et le niveau
+SHA-256         : 066568488f31dcaad4cf6da6ff43784c155e04215bccbc3f7b71f62e55ddb851
+Taille          : 175948 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

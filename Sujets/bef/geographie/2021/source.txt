@@ -1,0 +1,14 @@
+=== sujet.pdf
+URL source      : https://tchadeducation.com/download/geographie-au-bef-tchad-2021/
+URL du fichier  : https://tchadeducation.com/download/geographie-au-bef-tchad-2021/?wpdmdl=4715
+Date d'accès    : 2026-12-01
+Titre exact     : Géographie au BEF Tchad 2021
+Identifiant     : wpdmdl=4715
+Série / session : - / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 2bce958d89e56406e3bbdf8caf0989f1dbeb6267c14bf5976ae4a0ceaeddae59
+Taille          : 47750 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

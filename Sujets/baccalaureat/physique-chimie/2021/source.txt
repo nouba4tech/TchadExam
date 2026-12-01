@@ -1,0 +1,29 @@
+=== sujet_serie-c-e.pdf
+URL source      : https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-et-e-2021/
+URL du fichier  : https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-et-e-2021/?wpdmdl=3362
+Date d'accès    : 2026-12-01
+Titre exact     : Physique-Chimie, sujet Bac Tchad Série C et E 2021
+Identifiant     : wpdmdl=3362
+Série / session : c-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 18a6753286d4e3371848100cfa4f7d5c23b002a4bf33da97d9f4a374befcc1f6
+Taille          : 68742 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-e_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-et-e-2021-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-c-et-e-2021-2nd-tour/?wpdmdl=2256
+Date d'accès    : 2026-12-01
+Titre exact     : Physique-Chimie, sujet Bac Tchad Série C et E 2021 (2nd tour)
+Identifiant     : wpdmdl=2256
+Série / session : c-e / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 2e2a4039df8635918ae2174bf06830a295ac728a50af68863cd579929d57d5c8
+Taille          : 55731 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

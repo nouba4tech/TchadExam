@@ -1,0 +1,29 @@
+=== sujet_serie-c.pdf
+URL source      : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-c-2020/
+URL du fichier  : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-c-2020/?wpdmdl=9065
+Date d'accès    : 2026-12-01
+Titre exact     : SVT, sujet Bac Tchad Série C 2020
+Identifiant     : wpdmdl=9065
+Série / session : c / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2020 » et le niveau
+SHA-256         : 2eaf1ab9b2b8cc5feb9748bdb99384bd6afd06ba8262aa9ff00b6c2e8b33d617
+Taille          : 61330 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-d.pdf
+URL source      : https://tchadeducation.com/download/biologie-sujet-bac-tchad-serie-d-2020/
+URL du fichier  : https://tchadeducation.com/download/biologie-sujet-bac-tchad-serie-d-2020/?wpdmdl=607
+Date d'accès    : 2026-12-01
+Titre exact     : Biologie, sujet Bac Tchad Série D 2020
+Identifiant     : wpdmdl=607
+Série / session : d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2020 » et le niveau
+SHA-256         : d3831bec5dc3f4b7c5c666919e28d9af08c3f3be3066127b54e61494765d19e5
+Taille          : 25234 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

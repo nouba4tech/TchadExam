@@ -1,0 +1,59 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2022/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2022/?wpdmdl=1871
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série A4 et AB 2022
+Identifiant     : wpdmdl=1871
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2022 » et le niveau
+SHA-256         : 68964a1719ac2c41809a0c53dcd65fb9d314e5c397a30c92a9c8be798a795dab
+Taille          : 29595 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-2022-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-2022-2nd-tour/?wpdmdl=2506
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série A4 2022 (2nd tour)
+Identifiant     : wpdmdl=2506
+Série / session : a4 / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2022 » et le niveau
+SHA-256         : 521a04d33dc938b177987a59fee3ca4796ab8a683579093ecd5761559af0a809
+Taille          : 27983 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-2022/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-2022/?wpdmdl=1903
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série C 2022
+Identifiant     : wpdmdl=1903
+Série / session : c / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (4 page(s)) ; texte contrôlé : mentionne « 2022 » et le niveau
+SHA-256         : a3ca376c6e4a7db58a63b55719c3d1cf1f659f319d7a06356fc6ee9490207ff7
+Taille          : 48381 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-d.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2022/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2022/?wpdmdl=1829
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série D 2022
+Identifiant     : wpdmdl=1829
+Série / session : d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2022 » et le niveau
+SHA-256         : dfb27dd70518efdc2b5eecf199ac8eda5692eee3bfc857958b539937845075e9
+Taille          : 44335 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

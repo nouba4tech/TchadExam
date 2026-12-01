@@ -1,0 +1,44 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2016/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2016/?wpdmdl=12650
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série A4 et AB 2016
+Identifiant     : wpdmdl=12650
+Série / session : a4-ab / session normale
+Statut          : non vérifié
+Contrôle        : PDF ouvert (2 page(s)) ; le texte ne mentionne pas l'année 2016
+SHA-256         : 43487107e02a27964b400173c8fba991829bc775610f9f131b8671a5818b1e74
+Taille          : 35312 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-2016-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-2016-2nd-tour/?wpdmdl=2554
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série A4 2016 (2nd tour)
+Identifiant     : wpdmdl=2554
+Série / session : a4 / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : 822b889798f4155adcab2a1ccbde2fe4f9d280e5bf166b7a90a98c154b0e0daf
+Taille          : 65383 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-d-e.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2016/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2016/?wpdmdl=640
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série C, D et E 2016
+Identifiant     : wpdmdl=640
+Série / session : c-d-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : 657259a5b01b883a48e9ed53e06f2d7d0f260eef41fe3148c8b7f0a42bda21fe
+Taille          : 61805 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

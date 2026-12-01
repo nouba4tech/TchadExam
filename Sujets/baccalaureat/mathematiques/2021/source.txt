@@ -1,0 +1,89 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2021/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2021/?wpdmdl=840
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série A4 et AB 2021
+Identifiant     : wpdmdl=840
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 5233ceb5baef6e6d6661fa5cf74b03a5903f97f6bf16cf78e96cbd89509b6f6f
+Taille          : 27824 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4-ab_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2021-2e-tour/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2021-2e-tour/?wpdmdl=2026
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série A4 et AB 2021 (2e tour)
+Identifiant     : wpdmdl=2026
+Série / session : a4-ab / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 23ed481294b994ef5464c990204c91105f7ef27e0dc7bc30093b417dfe81ff0a
+Taille          : 30460 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-e.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2021/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2021/?wpdmdl=1895
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série C et E 2021
+Identifiant     : wpdmdl=1895
+Série / session : c-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (4 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 6e61864a28bc40b424cf47005f1a989daa30c32223ca90018f08befb9bb4ca28
+Taille          : 53748 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-2021-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-2021-2nd-tour/?wpdmdl=2061
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série C 2021 (2nd tour)
+Identifiant     : wpdmdl=2061
+Série / session : c / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 5929590afaf21b397cbe0ce6dfc46bb48268cf6afd5535028f93ea401bfa9cb6
+Taille          : 32130 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-d_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2021-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-d-2021-2nd-tour/?wpdmdl=2049
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série D 2021 (2nd tour)
+Identifiant     : wpdmdl=2049
+Série / session : d / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 4c38caa8bea0691b714c8e5854780fcc030ad3e8af22bfd2249c9de8e775c5d8
+Taille          : 35716 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-g2-g3.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-g2-et-g3-2021/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-g2-et-g3-2021/?wpdmdl=2333
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série G2 et G3 2021
+Identifiant     : wpdmdl=2333
+Série / session : g2-g3 / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 285113fb949b6854f70fb655d3fd274f60f3bcebdf53afd025d996687cbc0592
+Taille          : 37113 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

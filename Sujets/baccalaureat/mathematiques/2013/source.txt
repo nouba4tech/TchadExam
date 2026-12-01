@@ -1,0 +1,14 @@
+=== sujet_serie-c.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-C-2013.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-C-2013.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Sujet de Maths Bac C 2013
+Identifiant     : wp-media-id=518
+Série / session : c / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2013 » et le niveau
+SHA-256         : 9383c72a0d8c1088a4557d523c499ab607283709e00b80f5fbb03193024ceaf7
+Taille          : 39715 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

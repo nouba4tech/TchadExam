@@ -1,0 +1,29 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2018/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2018/?wpdmdl=2098
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série A4 et AB 2018
+Identifiant     : wpdmdl=2098
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2018 » et le niveau
+SHA-256         : b6e48cfb4ebef444643a5236c4921e87f591b9cc82ddf580081ea9ab9d44fa41
+Taille          : 72235 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-d-e.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2018/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-c-d-et-e-2018/?wpdmdl=1848
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série C, D et E 2018
+Identifiant     : wpdmdl=1848
+Série / session : c-d-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2018 » et le niveau
+SHA-256         : 0914e34495d487880e0be53df67df39a798b7fe0006de248304d609de6c05f64
+Taille          : 75392 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

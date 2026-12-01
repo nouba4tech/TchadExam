@@ -1,0 +1,29 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-a4-et-ab-2021/
+URL du fichier  : https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-a4-et-ab-2021/?wpdmdl=711
+Date d'accès    : 2026-12-01
+Titre exact     : Philosophie, sujet Bac Tchad Série A4 et AB 2021
+Identifiant     : wpdmdl=711
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 933fef7788c875f5e920d41d5491e0fc354d2218f3eacc2dd138336998b9afcf
+Taille          : 50885 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-d-e.pdf
+URL source      : https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-c-d-et-e-2021/
+URL du fichier  : https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-c-d-et-e-2021/?wpdmdl=2271
+Date d'accès    : 2026-12-01
+Titre exact     : Philosophie, sujet Bac Tchad Série C, D et E 2021
+Identifiant     : wpdmdl=2271
+Série / session : c-d-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 2a87a3d635fdb9ba65a91786934d9478efa6c08cbfbcad3ec0febf08fc959a9d
+Taille          : 62283 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

@@ -1,0 +1,14 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-a4-et-ab-2017/
+URL du fichier  : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-a4-et-ab-2017/?wpdmdl=758
+Date d'accès    : 2026-12-01
+Titre exact     : Anglais, sujet Bac Tchad Série A4 et AB 2017
+Identifiant     : wpdmdl=758
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2017 » et le niveau
+SHA-256         : dee98d875ef878a283d60d80dbce1a9dd699b95b87dda6566bacfcecf1a1a549
+Taille          : 45115 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

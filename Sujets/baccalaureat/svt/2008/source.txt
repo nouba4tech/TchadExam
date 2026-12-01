@@ -1,0 +1,14 @@
+=== sujet_serie-d.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/06/Sujet-de-Biologie-Bac-D-2008.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/06/Sujet-de-Biologie-Bac-D-2008.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Sujet de Biologie Bac D 2008
+Identifiant     : wp-media-id=1912
+Série / session : d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2008 » et le niveau
+SHA-256         : 405ea23d2bb44394bdc1374fe45578fa436fe829ae30b066ad3b547a98a91593
+Taille          : 24790 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

@@ -1,0 +1,29 @@
+=== sujet_serie-c.pdf
+URL source      : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-c-2023/
+URL du fichier  : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-c-2023/?wpdmdl=9067
+Date d'accès    : 2026-12-01
+Titre exact     : SVT, sujet Bac Tchad Série C 2023
+Identifiant     : wpdmdl=9067
+Série / session : c / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : c7aca4abd40ec9098018ea5eb94cf046b1422ec95a99a992d24e5001f939caf7
+Taille          : 20728 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-d.pdf
+URL source      : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-d-2023/
+URL du fichier  : https://tchadeducation.com/download/svt-sujet-bac-tchad-serie-d-2023/?wpdmdl=9383
+Date d'accès    : 2026-12-01
+Titre exact     : SVT, sujet Bac Tchad Série D 2023
+Identifiant     : wpdmdl=9383
+Série / session : d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (3 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : 11a2b09d41c7dc39df2831e65d64ddd4cdce5de10949ce3dc5c049fb8c822408
+Taille          : 77508 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

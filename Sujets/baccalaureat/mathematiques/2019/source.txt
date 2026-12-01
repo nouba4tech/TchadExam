@@ -1,0 +1,44 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2019/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2019/?wpdmdl=835
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série A4 et AB 2019
+Identifiant     : wpdmdl=835
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2019 » et le niveau
+SHA-256         : 1c39da6705050456ecf441a6f8fca127c832e1fb4741e399ac6446e75a44d825
+Taille          : 32319 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4-ab_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2019-2e-tour/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-a4-et-ab-2019-2e-tour/?wpdmdl=2031
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série A4 et AB 2019 (2e tour)
+Identifiant     : wpdmdl=2031
+Série / session : a4-ab / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2019 » et le niveau
+SHA-256         : 491b6df133d40c4e97fd3a98dcbdd7c81320f7b2e275a0552e7caafca52be274
+Taille          : 27580 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-c-e.pdf
+URL source      : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2019/
+URL du fichier  : https://tchadeducation.com/download/maths-sujet-bac-tchad-serie-c-et-e-2019/?wpdmdl=1893
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, sujet Bac Tchad Série C et E 2019
+Identifiant     : wpdmdl=1893
+Série / session : c-e / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (4 page(s)) ; texte contrôlé : mentionne « 2019 » et le niveau
+SHA-256         : 83ebea516495d8559d825e125fb71193131d7b81004d40d36b4b7437a8aaaa1f
+Taille          : 51918 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

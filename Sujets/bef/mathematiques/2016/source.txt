@@ -1,0 +1,14 @@
+=== sujet.pdf
+URL source      : https://tchadeducation.com/download/maths-bef-tchad-2016/
+URL du fichier  : https://tchadeducation.com/download/maths-bef-tchad-2016/?wpdmdl=1264
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, BEF Tchad 2016
+Identifiant     : wpdmdl=1264
+Série / session : - / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2016 » et le niveau
+SHA-256         : 5282c2512f438e1f5958decfa7564cf20a60eee052b53c96545b06a719604cf4
+Taille          : 34317 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

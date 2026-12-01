@@ -1,0 +1,14 @@
+=== sujet_serie-c.pdf
+URL source      : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-C-2012.pdf
+URL du fichier  : https://tchadeducation.com/wp-content/uploads/2022/03/Sujet-de-Maths-Bac-C-2012.pdf
+Date d'accès    : 2026-12-01
+Titre exact     : Sujet de Maths Bac C 2012
+Identifiant     : wp-media-id=517
+Série / session : c / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (4 page(s)) ; texte contrôlé : mentionne « 2012 » et le niveau
+SHA-256         : 9d79f6b0aa23922c12ff068699a7845e3d00fb1601767a0daf743aee7730f07c
+Taille          : 45973 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

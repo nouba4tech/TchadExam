@@ -1,0 +1,29 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2023/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-et-ab-2023/?wpdmdl=6715
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série A4 et AB 2023
+Identifiant     : wpdmdl=6715
+Série / session : a4-ab / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : 698fd17cf8467ce5def1a437afdeb54209c0aed2b7741dd39e21d2f738a32d42
+Taille          : 89822 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-2023-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/francais-sujet-bac-tchad-serie-a4-2023-2nd-tour/?wpdmdl=8213
+Date d'accès    : 2026-12-01
+Titre exact     : Français, sujet Bac Tchad Série A4 2023 (2nd tour)
+Identifiant     : wpdmdl=8213
+Série / session : a4 / 2e-tour
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2023 » et le niveau
+SHA-256         : e3f8495964ef939d084e4de5e7960ee796fa9e19cabad6d88df0b82c7e31a76a
+Taille          : 53360 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

@@ -1,0 +1,29 @@
+=== sujet_serie-a4-ab.pdf
+URL source      : https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-a4-et-ab-2024/
+URL du fichier  : https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-a4-et-ab-2024/?wpdmdl=12745
+Date d'accès    : 2026-12-01
+Titre exact     : Philosophie, sujet Bac Tchad Série A4 et AB 2024
+Identifiant     : wpdmdl=12745
+Série / session : a4-ab / session normale
+Statut          : non vérifié
+Contrôle        : PDF ouvert (1 page(s)) ; le texte ne mentionne pas l'année 2024
+SHA-256         : a87e4d6f47ba1e803c4c58a9d4fc663106f7b4d1a4ed0b6414d81f27b63ba07d
+Taille          : 33468 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
+
+=== sujet_serie-a4_2e-tour.pdf
+URL source      : https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-a4-2024-2nd-tour/
+URL du fichier  : https://tchadeducation.com/download/philosophie-sujet-bac-tchad-serie-a4-2024-2nd-tour/?wpdmdl=13057
+Date d'accès    : 2026-12-01
+Titre exact     : Philosophie, sujet Bac Tchad Série A4 2024 (2nd tour)
+Identifiant     : wpdmdl=13057
+Série / session : a4 / 2e-tour
+Statut          : non vérifié
+Contrôle        : PDF ouvert (1 page(s)) ; le texte ne mentionne pas l'année 2024
+SHA-256         : 2312912995bf32297d52877236cd1c5de4b465950fa92038de25d7e1664a35f6
+Taille          : 19850 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

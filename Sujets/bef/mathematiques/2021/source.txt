@@ -1,0 +1,14 @@
+=== sujet.pdf
+URL source      : https://tchadeducation.com/download/maths-bef-tchad-2021/
+URL du fichier  : https://tchadeducation.com/download/maths-bef-tchad-2021/?wpdmdl=1164
+Date d'accès    : 2026-12-01
+Titre exact     : Maths, BEF Tchad 2021
+Identifiant     : wpdmdl=1164
+Série / session : - / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (2 page(s)) ; texte contrôlé : mentionne « 2021 » et le niveau
+SHA-256         : 37ad92b17d0d68148a6156e52a3cc160f3bf7f80fb7958efd694ca9857315b9a
+Taille          : 35020 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.

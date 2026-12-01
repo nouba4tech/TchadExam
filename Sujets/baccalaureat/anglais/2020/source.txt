@@ -1,0 +1,14 @@
+=== sujet_serie-c-d.pdf
+URL source      : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2020/
+URL du fichier  : https://tchadeducation.com/download/anglais-sujet-bac-tchad-serie-c-et-d-2020/?wpdmdl=2287
+Date d'accès    : 2026-12-01
+Titre exact     : Anglais, sujet Bac Tchad Série C et D 2020
+Identifiant     : wpdmdl=2287
+Série / session : c-d / session normale
+Statut          : sujet
+Contrôle        : PDF ouvert (1 page(s)) ; texte contrôlé : mentionne « 2020 » et le niveau
+SHA-256         : 59d56192780030e4365ce08c9b32702c0b3739115e0c7bb0348323c24c56b586
+Taille          : 57842 octets
+Provenance      : site privé tchadeducation.com (non officiel). Document retranscrit par le
+                  site, pas un fac-similé de l'original ONECS / ministère. Authenticité
+                  à confirmer avec l'énoncé officiel.
