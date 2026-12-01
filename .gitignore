@@ -9,6 +9,8 @@ __pycache__/
 htmlcov/
 staticfiles/
 media/
+/Sujets/
 .idea/
 .vscode/
 *.log
+.vercel

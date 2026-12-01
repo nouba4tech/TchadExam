@@ -1,0 +1,68 @@
+[
+  {
+    "model": "exams.studyresource",
+    "pk": 1,
+    "fields": {
+      "created_at": "2026-11-25T00:00:00Z",
+      "updated_at": "2026-11-25T00:00:00Z",
+      "title": "Top Chrono — Physique & Chimie, Première C & D",
+      "resource_type": "study_guide",
+      "source": "Top Chrono",
+      "source_filename": "Top Chrono PC 1ère C & D.pdf",
+      "subject": 4,
+      "level": 2,
+      "description": "Manuel de physique et chimie de Première C et D, 396 pages.",
+      "description_en": "Physics and chemistry study guide for the first year of upper secondary, C and D streams, 396 pages.",
+      "description_ar": "مرجع للمراجعة في الفيزياء والكيمياء للسنة الأولى من المرحلة الثانوية، شعبتا ج ود، في 396 صفحة.",
+      "page_count": 396,
+      "publication_year": null,
+      "file": "",
+      "is_published": true,
+      "series": [1, 2]
+    }
+  },
+  {
+    "model": "exams.studyresource",
+    "pk": 2,
+    "fields": {
+      "created_at": "2026-11-25T00:00:00Z",
+      "updated_at": "2026-11-25T00:00:00Z",
+      "title": "La chimie en Seconde — Corrigé",
+      "resource_type": "other",
+      "source": "SuperNova",
+      "source_filename": "Chimie 2nd Corrige SuperNova.PDF",
+      "subject": 4,
+      "level": 4,
+      "description": "Corrigé de chimie pour le niveau Seconde, collection SuperNova.",
+      "description_en": "Chemistry solutions for the second year of upper secondary, from the SuperNova collection.",
+      "description_ar": "حلول الكيمياء للسنة الثانية من المرحلة الثانوية ضمن مجموعة سوبر نوفا.",
+      "page_count": 46,
+      "publication_year": null,
+      "file": "",
+      "is_published": true,
+      "series": []
+    }
+  },
+  {
+    "model": "exams.studyresource",
+    "pk": 3,
+    "fields": {
+      "created_at": "2026-11-25T00:00:00Z",
+      "updated_at": "2026-11-25T00:00:00Z",
+      "title": "Statistique et probabilités — Travaux dirigés (4e édition)",
+      "resource_type": "exercises",
+      "source": "Jean-Pierre Lecoutre",
+      "source_filename": "Statistique_et_probabilités_Travaux_dirigés_by_Jean_Pierre_Lecoutre.pdf",
+      "subject": 1,
+      "level": 5,
+      "description": "Ouvrage de travaux dirigés en statistique et probabilités, avec applications et cours.",
+      "description_en": "Statistics and probability workbook with exercises, applications and course material.",
+      "description_ar": "كتاب أعمال تطبيقية في الإحصاء والاحتمالات، يضم تطبيقات ودروسًا.",
+      "page_count": 217,
+      "publication_year": null,
+      "file": "",
+      "is_published": true,
+      "series": []
+    }
+  }
+]

@@ -1,3 +1,45 @@
 {% extends "base.html" %}
+{% load i18n static %}
 {% block title %}{{ paper.title }} — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="section container"><a class="back-link" href="{% url 'exams:papers' %}">← Tous les sujets</a><div class="detail-card"><span class="eyebrow">{{ paper.subject.name }} · {{ paper.exam.year }}</span><h1>{{ paper.title }}</h1><p class="section-lead">{{ paper.exam.title }} · {{ paper.exam.level.name }}{% if paper.exam.series %} · Série {{ paper.exam.series.name }}{% endif %}</p><div class="detail-actions"><a class="button" href="{% url 'exams:download' paper.pk %}">Télécharger le sujet PDF ↓</a>{% if paper.correction %}<a class="button button-outline" href="{{ paper.correction.url }}" target="_blank" rel="noopener">Voir le corrigé</a>{% endif %}</div><p class="muted">{{ paper.download_count }} téléchargement{{ paper.download_count|pluralize }}</p></div></section>{% endblock %}
+{% block content %}
+<section class="section container">
+  <a class="back-link" href="{% url 'exams:papers' %}">← {% translate "Tous les sujets" %}</a>
+  <div class="detail-card">
+    <span class="eyebrow">{{ paper.subject }} · {{ paper.exam.year }}</span>
+    <h1>{{ paper.title }}</h1>
+    <p class="section-lead">{{ paper.exam.title }} · {{ paper.exam.level }}{% if paper.exam.series %} · {% translate "Série" %} {{ paper.exam.series.name }}{% endif %}</p>
+  </div>
+  {% if paper.file or paper.bundled_file %}
+  <section class="pdf-preview" aria-labelledby="paper-preview-heading">
+    <h2 id="paper-preview-heading">{% translate "Aperçu du sujet" %}</h2>
+    <p>{% translate "Tu peux parcourir le sujet dans l’aperçu, puis le télécharger si tu le souhaites." %}</p>
+    <iframe src="{% url 'exams:preview' paper.pk %}" title="{{ paper.title }}" loading="lazy"></iframe>
+  </section>
+  {% endif %}
+  <div class="detail-actions">
+    {% if paper.bundled_file and not paper.file %}
+    <a class="button" href="{% static paper.bundled_file %}" download>{% translate "Télécharger le sujet PDF" %} ↓</a>
+    {% elif paper.file %}
+    <a class="button" href="{% url 'exams:download' paper.pk %}">{% translate "Télécharger le sujet PDF" %} ↓</a>
+    {% endif %}
+    {% if paper.correction %}<a class="button button-outline" href="{% url 'exams:correction_download' paper.pk %}">{% translate "Télécharger le corrigé" %}</a>{% endif %}
+  </div>
+  {% if paper.file or paper.bundled_file %}
+  <p class="muted">{% blocktranslate count count=paper.download_count %}{{ count }} téléchargement{% plural %}{{ count }} téléchargements{% endblocktranslate %}</p>
+  {% endif %}
+  {% if suggested_courses %}
+  <h2 class="subheading">{% translate "Pour aller plus loin le jour de l'examen" %}</h2>
+  <div class="card-grid">
+    {% for course in suggested_courses %}
+    <article class="content-card course-card">
+      {% if course.cover_src %}<img class="course-cover" src="{{ course.cover_src }}" alt="">{% endif %}
+      <span class="card-kicker">{{ course.category.name }}</span><h3>{{ course.title }}</h3>
+      <p>{{ course.summary }}</p>
+      <div class="course-meta"><span>{% translate "Guide PDF" %}</span><strong>{{ course.price }} XAF</strong></div>
+      <a class="card-link" href="{{ course.get_absolute_url }}">{% translate "Lire l'extrait gratuit" %} <span>→</span></a>
+    </article>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

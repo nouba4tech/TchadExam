@@ -1,3 +1,15 @@
 {% extends "base.html" %}
-{% block title %}Abonnements — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="page-hero"><div class="container"><span class="eyebrow">Choisis ton accès</span><h1>Nos abonnements</h1><p>Des formules simples pour soutenir ton apprentissage.</p></div></section><section class="section container">{% if plans %}<div class="card-grid">{% for plan in plans %}<article class="content-card"><span class="card-kicker">{{ plan.duration_days }} jours</span><h2>{{ plan.name }}</h2><p>{{ plan.description }}</p><div class="plan-price">{{ plan.price }} <small>XAF</small></div><a class="button button-outline" href="{% url 'accounts:register' %}">Choisir cette formule</a></article>{% endfor %}</div>{% else %}<div class="empty-state"><h2>Les formules arrivent bientôt</h2><p>Tu peux déjà profiter des ressources gratuites disponibles sur la plateforme.</p><a class="button" href="{% url 'exams:list' %}">Explorer les annales</a></div>{% endif %}</section>{% endblock %}
+{% load i18n %}
+{% block title %}{% translate "Abonnements" %} — {{ SITE_NAME }}{% endblock %}
+{% block content %}
+<section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Choisis ton accès" %}</span><h1>{% translate "Nos abonnements" %}</h1><p>{% translate "Des formules simples pour soutenir ton apprentissage." %}</p></div></section>
+<section class="section container">
+  {% if plans %}
+    <div class="card-grid">{% for plan in plans %}
+      <article class="content-card"><span class="card-kicker">{% blocktranslate with days=plan.duration_days %}{{ days }} jours{% endblocktranslate %}</span><h2>{{ plan.name }}</h2><p>{{ plan.description }}</p><div class="plan-price">{{ plan.price }} <small>XAF</small></div><a class="button button-outline" href="{% url 'accounts:register' %}">{% translate "Choisir cette formule" %}</a></article>
+    {% endfor %}</div>
+  {% else %}
+    <div class="empty-state"><h2>{% translate "Les formules arrivent bientôt" %}</h2><p>{% translate "Tu peux déjà profiter des ressources gratuites disponibles sur la plateforme." %}</p><a class="button" href="{% url 'exams:list' %}">{% translate "Explorer les annales" %}</a></div>
+  {% endif %}
+</section>
+{% endblock %}

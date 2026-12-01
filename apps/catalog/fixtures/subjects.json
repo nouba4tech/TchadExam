@@ -6,6 +6,8 @@
       "created_at": "2025-01-01T00:00:00Z",
       "updated_at": "2025-01-01T00:00:00Z",
       "name": "Mathématiques",
+      "name_en": "Mathematics",
+      "name_ar": "الرياضيات",
       "slug": "mathematiques",
       "icon": "calculator"
     }
@@ -17,6 +19,8 @@
       "created_at": "2025-01-01T00:00:00Z",
       "updated_at": "2025-01-01T00:00:00Z",
       "name": "Français",
+      "name_en": "French language",
+      "name_ar": "اللغة الفرنسية",
       "slug": "francais",
       "icon": "book"
     }
@@ -28,7 +32,22 @@
       "created_at": "2025-01-01T00:00:00Z",
       "updated_at": "2025-01-01T00:00:00Z",
       "name": "Sciences physiques",
+      "name_en": "Physical sciences",
+      "name_ar": "العلوم الفيزيائية",
       "slug": "sciences-physiques",
+      "icon": "flask"
+    }
+  },
+  {
+    "model": "catalog.subject",
+    "pk": 4,
+    "fields": {
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z",
+      "name": "Physique-Chimie",
+      "name_en": "Physics and chemistry",
+      "name_ar": "الفيزياء والكيمياء",
+      "slug": "physique-chimie",
       "icon": "flask"
     }
   }

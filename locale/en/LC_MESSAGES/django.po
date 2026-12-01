@@ -1,0 +1,695 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "TchadExam — Réussir ensemble"
+msgstr "TchadExam — Succeed together"
+
+msgid "TchadExam : annales, concours et formations pour réussir."
+msgstr "TchadExam: past papers, competitions and courses for your success."
+
+msgid "Navigation principale"
+msgstr "Main navigation"
+
+msgid "Accueil TchadExam"
+msgstr "TchadExam home"
+
+msgid "Ouvrir le menu"
+msgstr "Open menu"
+
+msgid "Examens"
+msgstr "Exams"
+
+msgid "Ressources"
+msgstr "Resources"
+
+msgid "Concours"
+msgstr "Competitions"
+
+msgid "Formations"
+msgstr "Courses"
+
+msgid "Mon apprentissage"
+msgstr "My learning"
+
+msgid "Mon compte"
+msgstr "My account"
+
+msgid "Déconnexion"
+msgstr "Log out"
+
+msgid "Connexion"
+msgstr "Log in"
+
+msgid "Créer un compte"
+msgstr "Create an account"
+
+msgid "Langue"
+msgstr "Language"
+
+msgid "Activer le mode sombre"
+msgstr "Enable dark mode"
+
+msgid "Activer le mode clair"
+msgstr "Enable light mode"
+
+msgid "Des ressources pour apprendre, progresser et réussir au Tchad."
+msgstr "Resources to learn, grow and succeed in Chad."
+
+msgid "Annales d’examens"
+msgstr "Past exam papers"
+
+msgid "Ressources documentaires"
+msgstr "Study resources"
+
+msgid "API développeurs"
+msgstr "Developer API"
+
+msgid "Apprendre ouvre des portes."
+msgstr "Learning opens doors."
+
+msgid "L’éducation à portée de clic"
+msgstr "Education within reach"
+
+msgid "Chaque réussite commence par"
+msgstr "Every success starts with"
+
+msgid "une bonne préparation."
+msgstr "good preparation."
+
+msgid "Retrouve les annales, prépare les concours et développe tes compétences avec des formations pensées pour toi."
+msgstr "Explore past exam papers, prepare for competitions and build your skills with courses designed for you."
+
+msgid "Explorer les annales"
+msgstr "Explore past papers"
+
+msgid "Découvrir les formations"
+msgstr "Explore courses"
+
+msgid "Des ressources accessibles pour chaque étape de ton parcours"
+msgstr "Accessible resources for every step of your journey"
+
+msgid "Objectif réussite"
+msgstr "Your goal: success"
+
+msgid "Ton avenir"
+msgstr "Your future"
+
+msgid "se construit ici"
+msgstr "starts here"
+
+msgid "Sujets disponibles"
+msgstr "Available papers"
+
+msgid "Examens à réviser"
+msgstr "Exams to prepare for"
+
+msgid "Formations en ligne"
+msgstr "Online courses"
+
+msgid "Motivation pour réussir"
+msgstr "Motivation to succeed"
+
+msgid "Révise intelligemment"
+msgstr "Study smarter"
+
+msgid "Les examens à explorer"
+msgstr "Explore past exams"
+
+msgid "Toutes les annales"
+msgstr "All past papers"
+
+msgid "Série"
+msgstr "Stream"
+
+msgid "Voir les sujets"
+msgstr "View papers"
+
+msgid "Les annales arrivent bientôt"
+msgstr "Past papers are coming soon"
+
+msgid "Les sujets publiés apparaîtront ici. En attendant, découvre les formations disponibles."
+msgstr "Published papers will appear here. In the meantime, explore our courses."
+
+msgid "Voir les formations"
+msgstr "View courses"
+
+msgid "Apprends à ton rythme"
+msgstr "Learn at your own pace"
+
+msgid "Des formations pour avancer"
+msgstr "Courses to help you progress"
+
+msgid "Toutes les formations"
+msgstr "All courses"
+
+msgid "leçon"
+msgid_plural "leçons"
+msgstr[0] "%(count)s lesson"
+msgstr[1] "%(count)s lessons"
+
+msgid "Gratuit"
+msgstr "Free"
+
+msgid "Découvrir"
+msgstr "Explore"
+
+msgid "De nouvelles formations se préparent"
+msgstr "New courses are on the way"
+
+msgid "Reviens bientôt pour découvrir nos premiers parcours d’apprentissage."
+msgstr "Come back soon to discover our first learning paths."
+
+msgid "Prêt à commencer ?"
+msgstr "Ready to get started?"
+
+msgid "Fais de cette année ton année."
+msgstr "Make this your year."
+
+msgid "Crée ton compte pour sauvegarder tes ressources et suivre ta progression."
+msgstr "Create an account to save resources and track your progress."
+
+msgid "Mon espace"
+msgstr "My dashboard"
+
+msgid "Rejoindre TchadExam"
+msgstr "Join TchadExam"
+
+msgid "Prépare tes examens"
+msgstr "Prepare for your exams"
+
+msgid "Annales & sujets"
+msgstr "Past exams & papers"
+
+msgid "Entraîne-toi avec les sujets des années précédentes et aborde tes examens avec confiance."
+msgstr "Practice with papers from previous years and approach your exams with confidence."
+
+msgid "Rechercher"
+msgstr "Search"
+
+msgid "Vérifie les filtres sélectionnés."
+msgstr "Check the selected filters."
+
+msgid "Niveau scolaire"
+msgstr "School level"
+
+msgid "Voir tous les sujets de ce niveau"
+msgstr "View all papers for this level"
+
+msgid "Aucun examen publié pour le moment"
+msgstr "No exams have been published yet"
+
+msgid "Les annales seront ajoutées ici dès qu’elles seront disponibles."
+msgstr "Past papers will be added here as soon as they are available."
+
+msgid "Ressources de révision"
+msgstr "Study resources"
+
+msgid "Anciens sujets par niveau"
+msgstr "Past papers by level"
+
+msgid "Filtre les annales par niveau, série, matière ou année pour retrouver rapidement un sujet."
+msgstr "Filter past papers by level, stream, subject or year to find what you need."
+
+msgid "Recherche"
+msgstr "Search"
+
+msgid "Année"
+msgstr "Year"
+
+msgid "Niveau"
+msgstr "Level"
+
+msgid "Série"
+msgstr "Stream"
+
+msgid "Matière"
+msgstr "Subject"
+
+msgid "Examen"
+msgstr "Exam"
+
+msgid "Consulter"
+msgstr "View"
+
+msgid "sujet"
+msgid_plural "sujets"
+msgstr[0] "%(count)s paper"
+msgstr[1] "%(count)s papers"
+
+msgid "Aucun sujet ne correspond à ces filtres"
+msgstr "No papers match these filters"
+
+msgid "Choisis un autre niveau ou une autre matière, ou reviens bientôt."
+msgstr "Choose another level or subject, or check back later."
+
+msgid "Effacer les filtres"
+msgstr "Clear filters"
+
+msgid "Tous les sujets"
+msgstr "All papers"
+
+msgid "Télécharger le sujet PDF"
+msgstr "Download the exam paper"
+
+msgid "Aperçu du sujet"
+msgstr "Preview the exam paper"
+
+msgid "Aperçu"
+msgstr "Preview"
+
+msgid "Choisis « Aperçu » pour consulter le PDF avant de décider de le télécharger."
+msgstr "Choose “Preview” to view the PDF before deciding to download it."
+
+msgid "Tu peux parcourir le sujet dans l’aperçu, puis le télécharger si tu le souhaites."
+msgstr "You can read the paper in the preview, then download it if you wish."
+
+msgid "Transcription textuelle à consulter sur le site source ; le PDF original n’est pas hébergé ici."
+msgstr "Text transcription available on the source site; the original PDF is not hosted here."
+
+msgid "Détails"
+msgstr "Details"
+
+msgid "Consulter à la source"
+msgstr "View at source"
+
+msgid "Version consultable à la source"
+msgstr "Available at the source"
+
+msgid "Cette page externe présente une transcription textuelle ; aucun PDF original n'est hébergé sur TchadExam."
+msgstr "This external page provides a text transcription; no original PDF is hosted on TchadExam."
+
+msgid "Voir le corrigé"
+msgstr "View the solution"
+
+msgid "téléchargement"
+msgid_plural "téléchargements"
+msgstr[0] "%(count)s download"
+msgstr[1] "%(count)s downloads"
+
+msgid "Bibliothèque de révision"
+msgstr "Study library"
+
+msgid "pages"
+msgstr "pages"
+
+msgid "Consulter la fiche"
+msgstr "View details"
+
+msgid "titre, nom de fichier ou collection"
+msgstr "title, file name or collection"
+
+msgid "Ressources documentaires"
+msgstr "Study resources"
+
+msgid "Recherche un document par les mots-clés du titre et le niveau."
+msgstr "Find a document using keywords from its title and its level."
+
+msgid "Nom du document"
+msgstr "Document name"
+
+msgid "titre, nom de fichier ou collection"
+msgstr "title, file name or collection"
+
+msgid "Type de document"
+msgstr "Document type"
+
+msgid "Le document est référencé au catalogue, mais son PDF n’est pas publié. Il ne peut être mis à disposition qu’après confirmation de l’autorisation de diffusion."
+msgstr "This document is listed in the catalogue, but its PDF is not published. It can only be made available after distribution rights have been confirmed."
+
+msgid "Collection"
+msgstr "Collection"
+
+msgid "Séries"
+msgstr "Streams"
+
+msgid "Nombre de pages"
+msgstr "Number of pages"
+
+msgid "Fichier référencé"
+msgstr "Source file name"
+
+msgid "Télécharger le document"
+msgstr "Download the document"
+
+msgid "Quelques informations pour commencer."
+msgstr "A few details to get started."
+
+msgid "8 caractères minimum."
+msgstr "At least 8 characters."
+
+msgid "Télécharger"
+msgstr "Download"
+
+msgid "Détails"
+msgstr "Details"
+
+msgid "Télécharger le corrigé"
+msgstr "Download the solution"
+
+msgid "Télécharger le PDF"
+msgstr "Download PDF"
+
+msgid "Télécharger le certificat"
+msgstr "Download certificate"
+
+msgid "Aperçu du document"
+msgstr "Document preview"
+
+msgid "Visualiser le PDF"
+msgstr "View PDF"
+
+msgid "National"
+msgstr "National"
+
+msgid "International"
+msgstr "International"
+
+msgid "Catégorie"
+msgstr "Category"
+
+msgid "Toutes les catégories"
+msgstr "All categories"
+
+msgid "Organisme"
+msgstr "Organization"
+
+msgid "Anciens sujets de concours"
+msgstr "Past competition papers"
+
+msgid "Retrouve les sujets et corrigés classés par catégorie et organisme."
+msgstr "Find past papers and solutions by category and organization."
+
+msgid "Aucun sujet de concours publié pour cette catégorie"
+msgstr "No competition papers published for this category"
+
+msgid "Les sujets et corrigés apparaîtront ici après leur ajout dans l’administration."
+msgstr "Papers and solutions will appear here after they are added in the admin."
+
+msgid "Visualiser le sujet"
+msgstr "View paper"
+
+msgid "Visualiser le corrigé"
+msgstr "View solution"
+
+msgid "Archives de concours"
+msgstr "Competition archives"
+
+msgid "Sujets nationaux"
+msgstr "National papers"
+
+msgid "Sujets internationaux"
+msgstr "International papers"
+
+msgid "Afficher toutes les ressources"
+msgstr "Show all resources"
+
+msgid "Aucun document ne correspond à ces filtres"
+msgstr "No documents match these filters"
+
+msgid "Essaie un autre titre ou niveau."
+msgstr "Try a different title or level."
+
+msgid "Toutes les ressources"
+msgstr "All resources"
+
+msgid "Content de te revoir"
+msgstr "Welcome back"
+
+msgid "Connecte-toi pour retrouver ton espace d’apprentissage."
+msgstr "Log in to return to your learning dashboard."
+
+msgid "Se connecter"
+msgstr "Log in"
+
+msgid "Mot de passe oublié ?"
+msgstr "Forgot your password?"
+
+msgid "Pas encore de compte ?"
+msgstr "Don't have an account yet?"
+
+msgid "Inscris-toi"
+msgstr "Sign up"
+
+msgid "Inscription"
+msgstr "Sign up"
+
+msgid "Rejoins la communauté"
+msgstr "Join the community"
+
+msgid "Un compte pour suivre tes progrès et garder tes ressources."
+msgstr "Create an account to track your progress and save resources."
+
+msgid "Créer mon compte"
+msgstr "Create my account"
+
+msgid "Déjà inscrit ?"
+msgstr "Already registered?"
+
+msgid "Connecte-toi"
+msgstr "Log in"
+
+msgid "Réinitialiser le mot de passe"
+msgstr "Reset password"
+
+msgid "Récupération du compte"
+msgstr "Account recovery"
+
+msgid "Indique ton adresse e-mail et nous t’enverrons les instructions."
+msgstr "Enter your email address and we’ll send you instructions."
+
+msgid "Envoyer les instructions"
+msgstr "Send instructions"
+
+msgid "Bonjour"
+msgstr "Hello"
+
+msgid "Retrouve tes formations et tes ressources enregistrées."
+msgstr "Find your courses and saved resources."
+
+msgid "Mes formations"
+msgstr "My courses"
+
+msgid "Reprends ton apprentissage là où tu l’as laissé."
+msgstr "Pick up where you left off."
+
+msgid "Mes favoris"
+msgstr "My favourites"
+
+msgid "Retrouve les sujets que tu as sauvegardés."
+msgstr "Find the papers you saved."
+
+msgid "Apprends à ton rythme"
+msgstr "Learn at your own pace"
+
+msgid "Nos formations"
+msgstr "Our courses"
+
+msgid "Des parcours clairs et pratiques pour développer tes connaissances et tes compétences."
+msgstr "Clear, practical learning paths to build your knowledge and skills."
+
+msgid "Rechercher une formation"
+msgstr "Search courses"
+
+msgid "Ex. mathématiques"
+msgstr "e.g. mathematics"
+
+msgid "Par"
+msgstr "By"
+
+msgid "Voir la formation"
+msgstr "View course"
+
+msgid "Aucune formation disponible"
+msgstr "No courses available"
+
+msgid "Les premières formations seront bientôt en ligne."
+msgstr "Our first courses will be available soon."
+
+msgid "Programme de la formation"
+msgstr "Course curriculum"
+
+msgid "Aperçu gratuit"
+msgstr "Free preview"
+
+msgid "Les leçons seront bientôt ajoutées."
+msgstr "Lessons will be added soon."
+
+msgid "Le programme détaillé sera bientôt disponible."
+msgstr "The full curriculum will be available soon."
+
+msgid "Prépare ton prochain défi"
+msgstr "Prepare for your next challenge"
+
+msgid "Découvre les concours et entraîne-toi avec leurs sujets disponibles."
+msgstr "Discover competitions and practise with available papers."
+
+msgid "Les concours arrivent bientôt"
+msgstr "Competitions are coming soon"
+
+msgid "Les concours publiés seront présentés ici."
+msgstr "Published competitions will appear here."
+
+msgid "Tous les concours"
+msgstr "All competitions"
+
+msgid "Retrouve ici les sujets disponibles pour ce concours."
+msgstr "Find available papers for this competition here."
+
+msgid "Ouvrir le PDF"
+msgstr "Open PDF"
+
+msgid "Aucun sujet n’est encore disponible."
+msgstr "No papers are available yet."
+
+msgid "Continue ton parcours et suis tes progrès."
+msgstr "Continue your learning journey and track your progress."
+
+msgid "Inscrit le %(date)s"
+msgstr "Enrolled on %(date)s"
+
+msgid "%(progress)s % terminé"
+msgstr "%(progress)s% complete"
+
+msgid "Continuer"
+msgstr "Continue"
+
+msgid "Ton parcours commence ici"
+msgstr "Your learning journey starts here"
+
+msgid "Tu n’es inscrit à aucune formation pour le moment."
+msgstr "You are not enrolled in any courses yet."
+
+msgid "Certificat"
+msgstr "Certificate"
+
+msgid "Félicitations"
+msgstr "Congratulations"
+
+msgid "Certificat de réussite"
+msgstr "Certificate of achievement"
+
+msgid "Ce certificat confirme la réussite de la formation"
+msgstr "This certificate confirms successful completion of"
+
+msgid "Auto-évaluation"
+msgstr "Self-assessment"
+
+msgid "Réponds aux questions pour vérifier tes acquis."
+msgstr "Answer the questions to check your understanding."
+
+msgid "Ce quiz ne contient pas encore de questions."
+msgstr "This quiz does not have any questions yet."
+
+msgid "Les sujets enregistrés pour les retrouver facilement."
+msgstr "Saved papers, ready to find again."
+
+msgid "Aucun favori pour l’instant"
+msgstr "No favourites yet"
+
+msgid "Explore les annales pour trouver des sujets à garder."
+msgstr "Browse past papers and save the ones you need."
+
+msgid "Abonnements"
+msgstr "Plans"
+
+msgid "Choisis ton accès"
+msgstr "Choose your plan"
+
+msgid "Nos abonnements"
+msgstr "Our plans"
+
+msgid "Des formules simples pour soutenir ton apprentissage."
+msgstr "Simple plans to support your learning."
+
+msgid "%(days)s jours"
+msgstr "%(days)s days"
+
+msgid "Choisir cette formule"
+msgstr "Choose this plan"
+
+msgid "Les formules arrivent bientôt"
+msgstr "Plans are coming soon"
+
+msgid "Tu peux déjà profiter des ressources gratuites disponibles sur la plateforme."
+msgstr "You can already use the free resources available on the platform."
+
+msgid "Paiement"
+msgstr "Payment"
+
+msgid "Les paiements en ligne ne sont pas encore activés. Aucun montant ne sera prélevé."
+msgstr "Online payments are not enabled yet. You will not be charged."
+
+msgid "Retour aux formules"
+msgstr "Back to plans"
+
+msgid "Paiement confirmé"
+msgstr "Payment confirmed"
+
+msgid "Merci ! Ton abonnement est maintenant actif."
+msgstr "Thank you! Your subscription is now active."
+
+msgid "Retour à l’accueil"
+msgstr "Back to home"
+
+msgid "Pagination"
+msgstr "Pagination"
+
+msgid "Précédent"
+msgstr "Previous"
+
+msgid "Page %(number)s sur %(pages)s"
+msgstr "Page %(number)s of %(pages)s"
+
+msgid "Suivant"
+msgstr "Next"
+
+msgid "Filtrer"
+msgstr "Filter"
+
+msgid "Page introuvable"
+msgstr "Page not found"
+
+msgid "Cette page est introuvable."
+msgstr "This page could not be found."
+
+msgid "Le lien a peut-être changé ou la page n’existe plus."
+msgstr "The link may have changed or the page may no longer exist."
+
+msgid "Retour à l’accueil"
+msgstr "Back to home"
+
+msgid "Erreur"
+msgstr "Error"
+
+msgid "Oups !"
+msgstr "Oops!"
+
+msgid "Un problème est survenu."
+msgstr "Something went wrong."
+
+msgid "Notre équipe a été informée. Réessaie dans quelques instants."
+msgstr "Our team has been notified. Please try again in a moment."
+
+msgid "Adresse e-mail"
+msgstr "Email address"
+
+msgid "Manuel de révision"
+msgstr "Study guide"
+
+msgid "Cours"
+msgstr "Course notes"
+
+msgid "Livre d’exercices"
+msgstr "Exercise book"
+
+msgid "Autre ressource"
+msgstr "Other resource"
+
+msgid "Prénom"
+msgstr "First name"
+
+msgid "Nom"
+msgstr "Last name"

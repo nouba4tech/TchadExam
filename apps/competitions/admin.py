@@ -10,9 +10,11 @@ class CompetitionPaperInline(admin.TabularInline):
 
 @admin.register(Competition)
 class CompetitionAdmin(admin.ModelAdmin):
-    list_display = ("title", "organization", "country", "year", "is_published")
-    list_filter = ("country", "year", "is_published")
+    list_display = ("title", "organization", "scope", "year", "is_published")
+    list_filter = ("scope", "organization", "country", "year", "is_published")
     inlines = [CompetitionPaperInline]
 
 
-admin.site.register(Organization)
+@admin.register(Organization)
+class OrganizationAdmin(admin.ModelAdmin):
+    list_display = ("name", "website")

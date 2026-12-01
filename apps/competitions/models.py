@@ -1,4 +1,5 @@
 from django.db import models
+from django.utils.translation import gettext_lazy as _
 
 from apps.catalog.models import Country, Level, Subject
 from apps.core.models import TimeStampedModel
@@ -14,11 +15,25 @@ class Organization(TimeStampedModel):
 
 
 class Competition(TimeStampedModel):
+    class Scope(models.TextChoices):
+        NATIONAL = "national", _("National")
+        INTERNATIONAL = "international", _("International")
+
     title = models.CharField("titre", max_length=200)
     organization = models.ForeignKey(Organization, on_delete=models.PROTECT, related_name="competitions")
-    country = models.ForeignKey(Country, on_delete=models.PROTECT, related_name="competitions")
-    level = models.ForeignKey(Level, on_delete=models.PROTECT, related_name="competitions")
-    year = models.PositiveSmallIntegerField("année")
+    scope = models.CharField("catégorie", max_length=20, choices=Scope.choices, default=Scope.NATIONAL)
+    country = models.ForeignKey(
+        Country, on_delete=models.PROTECT, related_name="competitions", null=True, blank=True
+    )
+    level = models.ForeignKey(
+        Level, on_delete=models.PROTECT, related_name="competitions", null=True, blank=True
+    )
+    year = models.PositiveSmallIntegerField("année", null=True, blank=True)
+    fields_of_study = models.TextField("filières", blank=True)
+    age_conditions = models.TextField("conditions d'âge", blank=True)
+    application_fee_min = models.PositiveIntegerField("frais minimum (FCFA)", null=True, blank=True)
+    application_fee_max = models.PositiveIntegerField("frais maximum (FCFA)", null=True, blank=True)
+    official_notice_url = models.URLField("avis officiel", blank=True)
     description = models.TextField("description", blank=True)
     is_published = models.BooleanField("publié", default=False)
 
@@ -26,7 +41,7 @@ class Competition(TimeStampedModel):
         ordering = ["-year", "title"]
 
     def __str__(self):
-        return f"{self.title} ({self.year})"
+        return f"{self.title} ({self.year})" if self.year else self.title
 
 
 class CompetitionPaper(TimeStampedModel):
@@ -34,6 +49,9 @@ class CompetitionPaper(TimeStampedModel):
     subject = models.ForeignKey(Subject, on_delete=models.PROTECT)
     title = models.CharField("titre", max_length=200)
     file = models.FileField("document PDF", upload_to="competitions/%Y/", validators=[validate_upload(30)])
+    correction = models.FileField(
+        "corrigé PDF", upload_to="competition_corrections/%Y/", blank=True, validators=[validate_upload(30)]
+    )
     is_published = models.BooleanField("publié", default=False)
 
     def __str__(self):

@@ -1,15 +1,17 @@
+{% load i18n %}
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>
       <a class="footer-brand" href="{% url 'home' %}">{{ SITE_NAME }}</a>
-      <p>Les ressources pour apprendre, progresser et réussir au Tchad.</p>
+      <p>{% translate "Des ressources pour apprendre, progresser et réussir au Tchad." %}</p>
     </div>
     <div class="footer-links">
-      <a href="{% url 'exams:list' %}">Annales d'examens</a>
-      <a href="{% url 'competitions:list' %}">Concours</a>
-      <a href="{% url 'courses:list' %}">Formations</a>
-      <a href="/api/v1/">API développeurs</a>
+      <a href="{% url 'exams:list' %}">{% translate "Annales d’examens" %}</a>
+      <a href="{% url 'exams:resources' %}">{% translate "Ressources documentaires" %}</a>
+      <a href="{% url 'competitions:list' %}">{% translate "Concours" %}</a>
+      <a href="{% url 'courses:list' %}">{% translate "Formations" %}</a>
+      <a href="/api/v1/">{% translate "API développeurs" %}</a>
     </div>
-    <p class="copyright">© {% now "Y" %} TchadExam. Apprendre ouvre des portes.</p>
+    <p class="copyright">© {% now "Y" %} TchadExam. {% translate "Apprendre ouvre des portes." %}</p>
   </div>
 </footer>

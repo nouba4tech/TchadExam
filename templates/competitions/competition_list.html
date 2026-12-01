@@ -1,3 +1,33 @@
 {% extends "base.html" %}
-{% block title %}Concours — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="page-hero"><div class="container"><span class="eyebrow">Prépare ton prochain défi</span><h1>Concours</h1><p>Découvre les concours et entraîne-toi avec leurs sujets disponibles.</p></div></section><section class="section container">{% if competitions %}<div class="card-grid">{% for competition in competitions %}<article class="content-card"><div class="card-icon">✦</div><span class="card-kicker">{{ competition.year }} · {{ competition.country.name }}</span><h2>{{ competition.title }}</h2><p>{{ competition.organization.name }} · {{ competition.level.name }}</p><a class="card-link" href="{% url 'competitions:detail' competition.pk %}">Découvrir <span>→</span></a></article>{% endfor %}</div>{% else %}<div class="empty-state"><div class="empty-icon">✦</div><h2>Les concours arrivent bientôt</h2><p>Les concours publiés seront présentés ici.</p></div>{% endif %}</section>{% endblock %}
+{% load i18n %}
+{% block title %}{% translate "Concours" %} — {{ SITE_NAME }}{% endblock %}
+{% block content %}
+<section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Prépare ton prochain défi" %}</span><h1>{% translate "Anciens sujets de concours" %}</h1><p>{% translate "Retrouve les sujets et corrigés classés par catégorie et organisme." %}</p></div></section>
+<section class="section container">
+  <form class="search-form competition-search" method="get">
+    {% for field in filter_form %}<label>{{ field.label }}{{ field }}</label>{% endfor %}
+    <button class="button" type="submit">{% translate "Filtrer" %}</button>
+  </form>
+  <div class="competition-directory">
+    <h2>{% translate "Organismes" %}</h2>
+    <div class="category-chips">
+      {% for organization in organizations %}
+        <a href="?organization={{ organization.pk }}">{{ organization.name }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {% if competitions %}
+    <div class="card-grid">
+      {% for competition in competitions %}
+        <article class="content-card">
+          <div class="card-icon">✦</div><span class="card-kicker">{{ competition.get_scope_display }}{% if competition.year %} · {{ competition.year }}{% endif %}{% if competition.country %} · {{ competition.country.name }}{% endif %}</span>
+          <h2>{{ competition.title }}</h2><p>{{ competition.organization.name }}{% if competition.level %} · {{ competition.level }}{% endif %}</p>
+          <a class="card-link" href="{% url 'competitions:detail' competition.pk %}">{% translate "Découvrir" %} <span>→</span></a>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state"><div class="empty-icon">✦</div><h2>{% translate "Aucun sujet de concours publié pour cette catégorie" %}</h2><p>{% translate "Les sujets et corrigés apparaîtront ici après leur ajout dans l’administration." %}</p></div>
+  {% endif %}
+</section>
+{% endblock %}

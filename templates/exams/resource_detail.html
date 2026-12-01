@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{{ resource.title }} — {{ SITE_NAME }}{% endblock %}
+{% block content %}
+<section class="section container">
+  <a class="back-link" href="{% url 'exams:resources' %}">← {% translate "Toutes les ressources" %}</a>
+  <div class="detail-card">
+    <span class="eyebrow">{{ resource.get_resource_type_display }} · {{ resource.subject }}</span>
+    <h1>{{ resource.title }}</h1>
+    <p class="section-lead">{{ resource.level }}{% if resource.series.exists %} · {% translate "Série" %} {{ resource.series.all|join:", " }}{% endif %}</p>
+    {% if resource.localized_description %}<p>{{ resource.localized_description }}</p>{% endif %}
+    <dl class="resource-metadata">
+      {% if resource.source %}<div><dt>{% translate "Collection" %}</dt><dd>{{ resource.source }}</dd></div>{% endif %}
+      <div><dt>{% translate "Matière" %}</dt><dd>{{ resource.subject }}</dd></div>
+      <div><dt>{% translate "Niveau" %}</dt><dd>{{ resource.level }}</dd></div>
+      {% if resource.series.exists %}<div><dt>{% translate "Séries" %}</dt><dd>{{ resource.series.all|join:", " }}</dd></div>{% endif %}
+      {% if resource.page_count %}<div><dt>{% translate "Nombre de pages" %}</dt><dd>{{ resource.page_count }}</dd></div>{% endif %}
+      {% if resource.publication_year %}<div><dt>{% translate "Année" %}</dt><dd>{{ resource.publication_year }}</dd></div>{% endif %}
+      {% if resource.source_filename %}<div><dt>{% translate "Fichier référencé" %}</dt><dd>{{ resource.source_filename }}</dd></div>{% endif %}
+      {% if resource.source_url %}<div><dt>{% translate "Source" %}</dt><dd><a href="{{ resource.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Ouvrir la page source" %} ↗</a></dd></div>{% endif %}
+    </dl>
+    {% if resource.file or resource.bundled_file %}
+      <div class="detail-actions">
+        <a class="button" href="{% url 'exams:resource_download' resource.pk %}">{% translate "Télécharger le document" %} ↓</a>
+      </div>
+      <section class="pdf-preview" aria-labelledby="pdf-preview-title">
+        <h2 id="pdf-preview-title">{% translate "Aperçu du document" %}</h2>
+        <iframe src="{% url 'exams:resource_preview' resource.pk %}" title="{{ resource.title }}" loading="lazy"></iframe>
+      </section>
+    {% elif resource.external_pdf_url %}
+      <div class="detail-actions">
+        <a class="button" href="{{ resource.external_pdf_url }}" target="_blank" rel="noopener noreferrer">{% translate "Ouvrir le sujet PDF" %} ↗</a>
+      </div>
+      <section class="pdf-preview" aria-labelledby="pdf-preview-title">
+        <h2 id="pdf-preview-title">{% translate "Aperçu du sujet" %}</h2>
+        <iframe src="{{ resource.external_pdf_url }}" title="{{ resource.title }}" loading="lazy"></iframe>
+      </section>
+      {% if resource.source_url %}<p class="resource-notice">{% translate "PDF hébergé par le site source." %} <a href="{{ resource.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Page d’origine" %} ↗</a></p>{% endif %}
+    {% elif resource.source_url %}
+      <div class="detail-actions">
+        <a class="button" href="{{ resource.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Consulter le sujet chez la source" %} ↗</a>
+      </div>
+      <div class="resource-notice" role="status">
+        {% translate "Le sujet est consultable sur le site source. Ses conditions d’accès ou de téléchargement dépendent de ce site." %}
+      </div>
+    {% else %}
+      <div class="resource-notice" role="status">
+        {% translate "Le document est référencé au catalogue, mais son PDF n’est pas publié. Il ne peut être mis à disposition qu’après confirmation de l’autorisation de diffusion." %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

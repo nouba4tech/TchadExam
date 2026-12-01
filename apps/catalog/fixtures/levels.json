@@ -6,6 +6,8 @@
       "created_at": "2025-01-01T00:00:00Z",
       "updated_at": "2025-01-01T00:00:00Z",
       "name": "Troisième",
+      "name_en": "Third year of lower secondary",
+      "name_ar": "السنة الثالثة من المرحلة الإعدادية",
       "order": 1
     }
   },
@@ -16,7 +18,9 @@
       "created_at": "2025-01-01T00:00:00Z",
       "updated_at": "2025-01-01T00:00:00Z",
       "name": "Première",
-      "order": 2
+      "name_en": "First year of upper secondary",
+      "name_ar": "السنة الأولى من المرحلة الثانوية",
+      "order": 3
     }
   },
   {
@@ -26,7 +30,33 @@
       "created_at": "2025-01-01T00:00:00Z",
       "updated_at": "2025-01-01T00:00:00Z",
       "name": "Terminale",
-      "order": 3
+      "name_en": "Final year of upper secondary",
+      "name_ar": "السنة النهائية من المرحلة الثانوية",
+      "order": 4
+    }
+  },
+  {
+    "model": "catalog.level",
+    "pk": 4,
+    "fields": {
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z",
+      "name": "Seconde",
+      "name_en": "Second year of upper secondary",
+      "name_ar": "السنة الثانية من المرحلة الثانوية",
+      "order": 2
+    }
+  },
+  {
+    "model": "catalog.level",
+    "pk": 5,
+    "fields": {
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z",
+      "name": "Supérieur",
+      "name_en": "Higher education",
+      "name_ar": "التعليم العالي",
+      "order": 5
     }
   }
 ]

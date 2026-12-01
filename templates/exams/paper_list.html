@@ -1,4 +1,64 @@
 {% extends "base.html" %}
-{% block title %}Sujets d'examens — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="page-hero"><div class="container"><span class="eyebrow">Ressources de révision</span><h1>Tous les sujets</h1><p>Choisis un sujet, révise à ton rythme et progresse à chaque exercice.</p></div></section><section class="section container"><form class="search-form" method="get"><label>Recherche<input name="q" value="{{ request.GET.q }}" placeholder="Nom du sujet ou examen"></label><button class="button" type="submit">Rechercher</button></form>
-{% if papers %}<div class="list-stack">{% for paper in papers %}<article class="list-card"><div class="card-icon">PDF</div><div class="list-card-main"><span class="card-kicker">{{ paper.exam.title }} · {{ paper.exam.year }}</span><h2>{{ paper.title }}</h2><p>{{ paper.subject.name }} · {{ paper.exam.level.name }}</p></div><a class="button button-outline" href="{% url 'exams:paper_detail' paper.pk %}">Consulter</a></article>{% endfor %}</div>{% else %}<div class="empty-state"><div class="empty-icon">▤</div><h2>Aucun sujet disponible</h2><p>Essaie une autre recherche ou reviens bientôt.</p></div>{% endif %}</section>{% endblock %}
+{% load i18n static %}
+{% block title %}{% translate "Sujets d’examens" %} — {{ SITE_NAME }}{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">{% translate "Ressources de révision" %}</span>
+    <h1>{% translate "Anciens sujets par niveau" %}</h1>
+    <p>{% translate "Filtre les annales par niveau, série, matière ou année pour retrouver rapidement un sujet." %}</p>
+    <p>{% translate "Choisis « Aperçu » pour consulter le PDF avant de décider de le télécharger." %}</p>
+  </div>
+</section>
+<section class="section container">
+  <form class="search-form archive-search" method="get">
+    {% for field in filter_form %}
+      <label>{{ field.label }}{{ field }}</label>
+    {% endfor %}
+    <button class="button" type="submit">{% translate "Rechercher" %}</button>
+  </form>
+  {% if filter_form.errors %}<div class="form-errors" role="alert">{% translate "Vérifie les filtres sélectionnés." %}</div>{% endif %}
+  {% if papers %}
+    {% regroup papers by exam.level as level_groups %}
+    {% for group in level_groups %}
+      <div class="section-heading level-heading">
+        <div><span class="eyebrow">{% translate "Niveau scolaire" %}</span><h2>{{ group.grouper }}</h2></div>
+        <span class="muted">{% blocktranslate count count=group.list|length %}{{ count }} sujet{% plural %}{{ count }} sujets{% endblocktranslate %}</span>
+      </div>
+      <div class="list-stack">
+        {% for paper in group.list %}
+          <article class="list-card">
+            <div class="card-icon">{% if paper.is_external and not paper.is_external_pdf %}WEB{% else %}PDF{% endif %}</div>
+            <div class="list-card-main">
+              <span class="card-kicker">{{ paper.exam.year }} · {{ paper.exam.country.name }} · {{ paper.exam.title }}</span>
+              <h2>{{ paper.title }}</h2>
+              <p>{{ paper.subject }} · {{ paper.exam.level }}{% if paper.exam.series %} · {% translate "Série" %} {{ paper.exam.series.name }}{% endif %}</p>
+              {% if paper.is_external_pdf %}<p class="muted"><a href="{{ paper.source_page_url }}" target="_blank" rel="noopener noreferrer">Tchad Éducation</a></p>
+              {% elif paper.is_external %}<p class="muted">{% translate "Transcription textuelle à consulter sur le site source ; le PDF original n’est pas hébergé ici." %}</p>{% endif %}
+            </div>
+            <div class="list-actions">
+              {% if paper.is_external_pdf %}
+              <a class="button button-outline button-small" href="{{ paper.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Aperçu" %} ↗</a>
+              {% elif not paper.is_external %}<a class="button button-outline button-small" href="{% url 'exams:paper_detail' paper.pk %}">{% translate "Aperçu" %}</a>{% endif %}
+              {% if paper.bundled_file and not paper.file %}
+              <a class="button button-small" href="{% static paper.bundled_file %}" download>{% translate "Télécharger" %}</a>
+              {% elif paper.file %}
+              <a class="button button-small" href="{% url 'exams:download' paper.pk %}">{% translate "Télécharger" %}</a>
+              {% elif paper.is_external %}
+              <a class="button button-small" href="{{ paper.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Consulter à la source" %} ↗</a>
+              {% endif %}
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% endfor %}
+  {% else %}
+    <div class="empty-state">
+      <div class="empty-icon">▤</div>
+      <h2>{% translate "Aucun sujet ne correspond à ces filtres" %}</h2>
+      <p>{% translate "Choisis un autre niveau ou une autre matière, ou reviens bientôt." %}</p>
+      <a class="button button-outline" href="{% url 'exams:papers' %}">{% translate "Effacer les filtres" %}</a>
+    </div>
+  {% endif %}
+</section>
+{% endblock %}

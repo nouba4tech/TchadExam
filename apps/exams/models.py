@@ -1,5 +1,6 @@
 from django.db import models
 from django.urls import reverse
+from django.utils.translation import gettext_lazy as _, get_language
 
 from apps.catalog.models import Country, Level, Series, Subject
 from apps.core.models import TimeStampedModel
@@ -27,7 +28,15 @@ class ExamPaper(TimeStampedModel):
     exam = models.ForeignKey(Exam, on_delete=models.CASCADE, related_name="papers")
     subject = models.ForeignKey(Subject, on_delete=models.PROTECT, related_name="exam_papers")
     title = models.CharField("titre", max_length=200)
-    file = models.FileField("sujet PDF", upload_to="subjects/%Y/", validators=[validate_upload(30)])
+    file = models.FileField(
+        "sujet PDF", upload_to="subjects/%Y/", blank=True, validators=[validate_upload(30)]
+    )
+    bundled_file = models.CharField(
+        "fichier statique",
+        max_length=255,
+        blank=True,
+        help_text="Chemin relatif sous static/, pour un PDF intégré au déploiement.",
+    )
     correction = models.FileField(
         "corrigé PDF", upload_to="corrections/%Y/", blank=True, validators=[validate_upload(30)]
     )
@@ -42,3 +51,63 @@ class ExamPaper(TimeStampedModel):
 
     def get_absolute_url(self):
         return reverse("exams:paper_detail", kwargs={"pk": self.pk})
+
+
+class StudyResource(TimeStampedModel):
+    class ResourceType(models.TextChoices):
+        BAC_PAPER = "bac_paper", _("Sujet du baccalauréat")
+        STUDY_GUIDE = "study_guide", _("Manuel de révision")
+        COURSE_NOTES = "course_notes", _("Cours")
+        EXERCISES = "exercises", _("Livre d’exercices")
+        OTHER = "other", _("Autre ressource")
+
+    title = models.CharField("titre", max_length=200)
+    resource_type = models.CharField(
+        "type de document", max_length=20, choices=ResourceType.choices, default=ResourceType.OTHER
+    )
+    source = models.CharField("collection ou éditeur", max_length=160, blank=True)
+    source_filename = models.CharField("nom du fichier source", max_length=255, blank=True)
+    subject = models.ForeignKey(Subject, on_delete=models.PROTECT, related_name="study_resources")
+    level = models.ForeignKey(Level, on_delete=models.PROTECT, related_name="study_resources")
+    series = models.ManyToManyField(Series, blank=True, related_name="study_resources")
+    description = models.TextField("description", blank=True)
+    description_en = models.TextField("description en anglais", blank=True)
+    description_ar = models.TextField("description en arabe", blank=True)
+    page_count = models.PositiveSmallIntegerField("nombre de pages", null=True, blank=True)
+    publication_year = models.PositiveSmallIntegerField("année de publication", null=True, blank=True)
+    cover_image = models.ImageField(
+        "couverture du document",
+        upload_to="resource_covers/%Y/",
+        blank=True,
+        validators=[validate_upload(5, (".jpg", ".jpeg", ".png", ".webp"))],
+        help_text="Image JPG, PNG ou WEBP (5 Mo maximum), de préférence au format paysage.",
+    )
+    file = models.FileField(
+        "document PDF", upload_to="study_resources/%Y/", blank=True, validators=[validate_upload(30)]
+    )
+    bundled_file = models.CharField(
+        "fichier statique",
+        max_length=255,
+        blank=True,
+        help_text="Chemin relatif sous static/, pour un PDF intégré au déploiement.",
+    )
+    source_url = models.URLField("lien vers la source", blank=True)
+    external_pdf_url = models.URLField("lien direct vers le sujet PDF", blank=True)
+    is_published = models.BooleanField("visible dans le catalogue", default=False)
+
+    class Meta:
+        ordering = ["subject__name", "level__order", "title"]
+        indexes = [models.Index(fields=["is_published", "resource_type"])]
+        verbose_name = "ressource documentaire"
+        verbose_name_plural = "ressources documentaires"
+
+    def __str__(self):
+        return self.title
+
+    @property
+    def localized_description(self):
+        language = (get_language() or "fr").split("-")[0]
+        return getattr(self, f"description_{language}", "") or self.description
+
+    def get_absolute_url(self):
+        return reverse("exams:resource_detail", kwargs={"pk": self.pk})

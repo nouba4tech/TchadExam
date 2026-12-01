@@ -1,6 +1,8 @@
 import pytest
 from django.urls import reverse
 
+from apps.accounts.forms import RegistrationForm
+
 
 @pytest.mark.django_db
 def test_registration_creates_account_and_profile(client):
@@ -22,6 +24,14 @@ def test_registration_creates_account_and_profile(client):
     user = User.objects.get(username="amina")
     assert user.profile.user_id == user.id
     assert "_auth_user_id" in client.session
+
+
+def test_registration_form_keeps_short_help_text_and_password_validation():
+    form = RegistrationForm()
+
+    assert form.fields["username"].help_text == ""
+    assert str(form.fields["password1"].help_text) == "8 caractères minimum."
+    assert form.fields["password2"].help_text == ""
 
 
 @pytest.mark.django_db

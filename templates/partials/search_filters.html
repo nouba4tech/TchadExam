@@ -1,4 +1,5 @@
+{% load i18n %}
 <form class="search-form" method="get">
   {% for field in filter_form %}<label>{{ field.label }}{{ field }}</label>{% endfor %}
-  <button class="button" type="submit">Filtrer</button>
+  <button class="button" type="submit">{% translate "Filtrer" %}</button>
 </form>

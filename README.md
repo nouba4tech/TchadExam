@@ -1,6 +1,6 @@
 # TchadExam
 
-Plateforme pédagogique Django pour consulter des annales et concours, suivre des formations et gérer des comptes apprenants. L'interface est en français par défaut et reprend la palette bleu et blanc du logo fourni.
+Plateforme pédagogique Django pour consulter des annales et concours, suivre des formations et gérer des comptes apprenants. L'interface est disponible en français, anglais et arabe littéraire et reprend la palette bleu et blanc du logo fourni.
 
 ## Prérequis
 
@@ -37,6 +37,10 @@ docker compose exec web python manage.py createsuperuser
 ```
 
 Les données de référence peuvent être chargées avec `python manage.py loaddata countries levels subjects` (ou en préfixant la commande par `docker compose exec web` dans Docker).
+
+Le classement des manuels et autres documents (distincts des annales) est décrit dans [docs/catalogue-documents.md](docs/catalogue-documents.md). Le catalogue se trouve à `/examens/ressources/`. Les anciens sujets sont consultables à `/examens/sujets/` et filtrables par niveau, série, matière et année. Les fixtures complètes de départ sont `countries levels subjects series study_resources`.
+
+Le sélecteur de langue est dans la barre de navigation. Consulte [docs/languages.md](docs/languages.md) pour gérer les traductions et [docs/catalogue-documents.md](docs/catalogue-documents.md) pour classer les documents.
 
 ## Vérifications
 

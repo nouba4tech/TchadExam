@@ -1,3 +1,4 @@
 {% extends "base.html" %}
-{% block title %}Certificat — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="section container empty-state"><span class="eyebrow">Félicitations</span><h1>Certificat de réussite</h1><p>Ce certificat confirme la réussite de la formation {{ certificate.enrollment.course.title }}.</p><strong>{{ certificate.certificate_number }}</strong></section>{% endblock %}
+{% load i18n %}
+{% block title %}{% translate "Certificat" %} — {{ SITE_NAME }}{% endblock %}
+{% block content %}<section class="section container empty-state"><span class="eyebrow">{% translate "Félicitations" %}</span><h1>{% translate "Certificat de réussite" %}</h1><p>{% translate "Ce certificat confirme la réussite de la formation" %} {{ certificate.enrollment.course.title }}.</p><strong>{{ certificate.certificate_number }}</strong>{% if certificate.file %}<p><a class="button" href="{% url 'learning:certificate_download' certificate.pk %}">{% translate "Télécharger le certificat" %} ↓</a></p>{% endif %}</section>{% endblock %}

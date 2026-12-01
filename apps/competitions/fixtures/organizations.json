@@ -1,0 +1,62 @@
+[
+  {
+    "model": "competitions.organization",
+    "pk": 1,
+    "fields": {
+      "created_at": "2026-11-25T00:00:00Z",
+      "updated_at": "2026-11-25T00:00:00Z",
+      "name": "ONECS - Office National des Examens et Concours du Supérieur",
+      "website": ""
+    }
+  },
+  {
+    "model": "competitions.organization",
+    "pk": 2,
+    "fields": {
+      "created_at": "2026-11-25T00:00:00Z",
+      "updated_at": "2026-11-25T00:00:00Z",
+      "name": "Ministère de l'Éducation Nationale et de la Promotion Civique",
+      "website": ""
+    }
+  },
+  {
+    "model": "competitions.organization",
+    "pk": 3,
+    "fields": {
+      "created_at": "2026-11-25T00:00:00Z",
+      "updated_at": "2026-11-25T00:00:00Z",
+      "name": "INSEED",
+      "website": ""
+    }
+  },
+  {
+    "model": "competitions.organization",
+    "pk": 4,
+    "fields": {
+      "created_at": "2026-11-25T00:00:00Z",
+      "updated_at": "2026-11-25T00:00:00Z",
+      "name": "Armée de l'air",
+      "website": ""
+    }
+  },
+  {
+    "model": "competitions.organization",
+    "pk": 5,
+    "fields": {
+      "created_at": "2026-11-25T00:00:00Z",
+      "updated_at": "2026-11-25T00:00:00Z",
+      "name": "CAPESA",
+      "website": ""
+    }
+  },
+  {
+    "model": "competitions.organization",
+    "pk": 6,
+    "fields": {
+      "created_at": "2026-11-25T00:00:00Z",
+      "updated_at": "2026-11-25T00:00:00Z",
+      "name": "EAMAC",
+      "website": ""
+    }
+  }
+]

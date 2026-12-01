@@ -1,0 +1,698 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+
+msgid "TchadExam — Réussir ensemble"
+msgstr "تشاد إكزام — النجاح معًا"
+
+msgid "TchadExam : annales, concours et formations pour réussir."
+msgstr "تشاد إكزام: مواضيع امتحانات ومسابقات ودورات نحو النجاح."
+
+msgid "Navigation principale"
+msgstr "التنقل الرئيسي"
+
+msgid "Accueil TchadExam"
+msgstr "الصفحة الرئيسية لتشاد إكزام"
+
+msgid "Ouvrir le menu"
+msgstr "فتح القائمة"
+
+msgid "Examens"
+msgstr "الامتحانات"
+
+msgid "Ressources"
+msgstr "الموارد"
+
+msgid "Concours"
+msgstr "المسابقات"
+
+msgid "Formations"
+msgstr "الدورات"
+
+msgid "Mon apprentissage"
+msgstr "مساري التعليمي"
+
+msgid "Mon compte"
+msgstr "حسابي"
+
+msgid "Déconnexion"
+msgstr "تسجيل الخروج"
+
+msgid "Connexion"
+msgstr "تسجيل الدخول"
+
+msgid "Créer un compte"
+msgstr "إنشاء حساب"
+
+msgid "Langue"
+msgstr "اللغة"
+
+msgid "Activer le mode sombre"
+msgstr "تفعيل الوضع الداكن"
+
+msgid "Activer le mode clair"
+msgstr "تفعيل الوضع الفاتح"
+
+msgid "Des ressources pour apprendre, progresser et réussir au Tchad."
+msgstr "موارد للتعلم والتقدم والنجاح في تشاد."
+
+msgid "Annales d’examens"
+msgstr "مواضيع الامتحانات السابقة"
+
+msgid "Ressources documentaires"
+msgstr "المراجع التعليمية"
+
+msgid "API développeurs"
+msgstr "واجهة المطورين"
+
+msgid "Apprendre ouvre des portes."
+msgstr "التعلم يفتح آفاقًا جديدة."
+
+msgid "L’éducation à portée de clic"
+msgstr "التعليم على بُعد نقرة"
+
+msgid "Chaque réussite commence par"
+msgstr "كل نجاح يبدأ بـ"
+
+msgid "une bonne préparation."
+msgstr "الاستعداد الجيد."
+
+msgid "Retrouve les annales, prépare les concours et développe tes compétences avec des formations pensées pour toi."
+msgstr "اكتشف مواضيع الامتحانات السابقة، واستعد للمسابقات، وطوّر مهاراتك بدورات صُممت من أجلك."
+
+msgid "Explorer les annales"
+msgstr "استكشف مواضيع الامتحانات"
+
+msgid "Découvrir les formations"
+msgstr "اكتشف الدورات"
+
+msgid "Des ressources accessibles pour chaque étape de ton parcours"
+msgstr "موارد متاحة في كل مرحلة من مسيرتك التعليمية"
+
+msgid "Objectif réussite"
+msgstr "هدفنا النجاح"
+
+msgid "Ton avenir"
+msgstr "مستقبلك"
+
+msgid "se construit ici"
+msgstr "يبدأ من هنا"
+
+msgid "Sujets disponibles"
+msgstr "المواضيع المتاحة"
+
+msgid "Examens à réviser"
+msgstr "امتحانات للمراجعة"
+
+msgid "Formations en ligne"
+msgstr "دورات عبر الإنترنت"
+
+msgid "Motivation pour réussir"
+msgstr "الدافع إلى النجاح"
+
+msgid "Révise intelligemment"
+msgstr "راجع بذكاء"
+
+msgid "Les examens à explorer"
+msgstr "امتحانات للمراجعة"
+
+msgid "Toutes les annales"
+msgstr "جميع مواضيع الامتحانات"
+
+msgid "Série"
+msgstr "الشعبة"
+
+msgid "Voir les sujets"
+msgstr "عرض المواضيع"
+
+msgid "Les annales arrivent bientôt"
+msgstr "مواضيع الامتحانات ستتوفر قريبًا"
+
+msgid "Les sujets publiés apparaîtront ici. En attendant, découvre les formations disponibles."
+msgstr "ستظهر المواضيع المنشورة هنا. في هذه الأثناء، اكتشف الدورات المتاحة."
+
+msgid "Voir les formations"
+msgstr "عرض الدورات"
+
+msgid "Apprends à ton rythme"
+msgstr "تعلّم بالوتيرة التي تناسبك"
+
+msgid "Des formations pour avancer"
+msgstr "دورات تساعدك على التقدم"
+
+msgid "Toutes les formations"
+msgstr "جميع الدورات"
+
+msgid "leçon"
+msgid_plural "leçons"
+msgstr[0] "%(count)s درس"
+msgstr[1] "%(count)s درس"
+msgstr[2] "%(count)s درسان"
+msgstr[3] "%(count)s دروس"
+msgstr[4] "%(count)s درسًا"
+msgstr[5] "%(count)s درس"
+
+msgid "Gratuit"
+msgstr "مجاني"
+
+msgid "Découvrir"
+msgstr "اكتشف"
+
+msgid "De nouvelles formations se préparent"
+msgstr "دورات جديدة قيد الإعداد"
+
+msgid "Reviens bientôt pour découvrir nos premiers parcours d’apprentissage."
+msgstr "عد قريبًا لاكتشاف مساراتنا التعليمية الأولى."
+
+msgid "Prêt à commencer ?"
+msgstr "هل أنت مستعد للبدء؟"
+
+msgid "Fais de cette année ton année."
+msgstr "اجعل هذا العام عام نجاحك."
+
+msgid "Crée ton compte pour sauvegarder tes ressources et suivre ta progression."
+msgstr "أنشئ حسابًا لحفظ الموارد ومتابعة تقدمك."
+
+msgid "Mon espace"
+msgstr "مساحتي"
+
+msgid "Rejoindre TchadExam"
+msgstr "انضم إلى تشاد إكزام"
+
+msgid "Prépare tes examens"
+msgstr "استعد لامتحاناتك"
+
+msgid "Annales & sujets"
+msgstr "الامتحانات السابقة والمواضيع"
+
+msgid "Entraîne-toi avec les sujets des années précédentes et aborde tes examens avec confiance."
+msgstr "تدرّب على مواضيع السنوات السابقة وأقبل على امتحاناتك بثقة."
+
+msgid "Rechercher"
+msgstr "بحث"
+
+msgid "Vérifie les filtres sélectionnés."
+msgstr "تحقق من عوامل التصفية المحددة."
+
+msgid "Niveau scolaire"
+msgstr "المستوى الدراسي"
+
+msgid "Voir tous les sujets de ce niveau"
+msgstr "عرض جميع مواضيع هذا المستوى"
+
+msgid "Aucun examen publié pour le moment"
+msgstr "لم تُنشر امتحانات بعد"
+
+msgid "Les annales seront ajoutées ici dès qu’elles seront disponibles."
+msgstr "ستُضاف مواضيع الامتحانات السابقة هنا عند توفرها."
+
+msgid "Ressources de révision"
+msgstr "موارد المراجعة"
+
+msgid "Anciens sujets par niveau"
+msgstr "مواضيع الامتحانات السابقة حسب المستوى"
+
+msgid "Filtre les annales par niveau, série, matière ou année pour retrouver rapidement un sujet."
+msgstr "صفِّ مواضيع الامتحانات حسب المستوى أو الشعبة أو المادة أو السنة للعثور عليها بسرعة."
+
+msgid "Recherche"
+msgstr "بحث"
+
+msgid "Année"
+msgstr "السنة"
+
+msgid "Niveau"
+msgstr "المستوى"
+
+msgid "Série"
+msgstr "الشعبة"
+
+msgid "Matière"
+msgstr "المادة"
+
+msgid "Examen"
+msgstr "الامتحان"
+
+msgid "Consulter"
+msgstr "عرض"
+
+msgid "sujet"
+msgid_plural "sujets"
+msgstr[0] "%(count)s موضوع"
+msgstr[1] "%(count)s موضوع"
+msgstr[2] "%(count)s موضوعان"
+msgstr[3] "%(count)s مواضيع"
+msgstr[4] "%(count)s موضوعًا"
+msgstr[5] "%(count)s موضوع"
+
+msgid "Aucun sujet ne correspond à ces filtres"
+msgstr "لا توجد مواضيع تطابق عوامل التصفية هذه"
+
+msgid "Choisis un autre niveau ou une autre matière, ou reviens bientôt."
+msgstr "اختر مستوى أو مادة أخرى، أو عُد لاحقًا."
+
+msgid "Effacer les filtres"
+msgstr "مسح عوامل التصفية"
+
+msgid "Tous les sujets"
+msgstr "جميع المواضيع"
+
+msgid "Télécharger le sujet PDF"
+msgstr "تنزيل موضوع الامتحان PDF"
+
+msgid "Aperçu du sujet"
+msgstr "معاينة موضوع الامتحان"
+
+msgid "Aperçu"
+msgstr "معاينة"
+
+msgid "Choisis « Aperçu » pour consulter le PDF avant de décider de le télécharger."
+msgstr "اختر « معاينة » للاطلاع على ملف PDF قبل أن تقرر تنزيله."
+
+msgid "Tu peux parcourir le sujet dans l’aperçu, puis le télécharger si tu le souhaites."
+msgstr "يمكنك تصفح موضوع الامتحان في المعاينة ثم تنزيله إذا رغبت."
+
+msgid "Transcription textuelle à consulter sur le site source ; le PDF original n’est pas hébergé ici."
+msgstr "نسخة نصية متاحة على الموقع المصدر؛ ملف PDF الأصلي غير مستضاف هنا."
+
+msgid "Détails"
+msgstr "التفاصيل"
+
+msgid "Consulter à la source"
+msgstr "عرض في المصدر"
+
+msgid "Version consultable à la source"
+msgstr "نسخة متاحة في المصدر"
+
+msgid "Cette page externe présente une transcription textuelle ; aucun PDF original n'est hébergé sur TchadExam."
+msgstr "تعرض هذه الصفحة الخارجية تفريغًا نصيًا؛ ولا توجد نسخة PDF أصلية مستضافة على TchadExam."
+
+msgid "Voir le corrigé"
+msgstr "عرض الحل"
+
+msgid "téléchargement"
+msgid_plural "téléchargements"
+msgstr[0] "%(count)s تنزيل"
+msgstr[1] "%(count)s تنزيل"
+msgstr[2] "%(count)s تنزيلان"
+msgstr[3] "%(count)s تنزيلات"
+msgstr[4] "%(count)s تنزيلًا"
+msgstr[5] "%(count)s تنزيل"
+
+msgid "Bibliothèque de révision"
+msgstr "مكتبة المراجعة"
+
+msgid "pages"
+msgstr "صفحة"
+
+msgid "Consulter la fiche"
+msgstr "عرض التفاصيل"
+
+msgid "titre, nom de fichier ou collection"
+msgstr "العنوان أو اسم الملف أو المجموعة"
+
+msgid "Recherche un document par les mots-clés du titre et le niveau."
+msgstr "ابحث عن مستند باستخدام كلمات مفتاحية من عنوانه ومستواه."
+
+msgid "Nom du document"
+msgstr "اسم المستند"
+
+msgid "titre, nom de fichier ou collection"
+msgstr "العنوان أو اسم الملف أو المجموعة"
+
+msgid "Type de document"
+msgstr "نوع المستند"
+
+msgid "Le document est référencé au catalogue, mais son PDF n’est pas publié. Il ne peut être mis à disposition qu’après confirmation de l’autorisation de diffusion."
+msgstr "هذا المستند مُدرج في الفهرس، لكن ملف PDF غير منشور. لا يمكن إتاحته إلا بعد التحقق من الإذن بالتوزيع."
+
+msgid "Collection"
+msgstr "المجموعة"
+
+msgid "Séries"
+msgstr "الشُّعب"
+
+msgid "Nombre de pages"
+msgstr "عدد الصفحات"
+
+msgid "Fichier référencé"
+msgstr "اسم الملف المرجعي"
+
+msgid "Télécharger le document"
+msgstr "تنزيل المستند"
+
+msgid "Quelques informations pour commencer."
+msgstr "بعض المعلومات للبدء."
+
+msgid "8 caractères minimum."
+msgstr "ثمانية أحرف على الأقل."
+
+msgid "Télécharger"
+msgstr "تنزيل"
+
+msgid "Détails"
+msgstr "التفاصيل"
+
+msgid "Télécharger le corrigé"
+msgstr "تنزيل الحل"
+
+msgid "Télécharger le PDF"
+msgstr "تنزيل ملف PDF"
+
+msgid "Télécharger le certificat"
+msgstr "تنزيل الشهادة"
+
+msgid "Aperçu du document"
+msgstr "معاينة المستند"
+
+msgid "Visualiser le PDF"
+msgstr "عرض ملف PDF"
+
+msgid "National"
+msgstr "وطني"
+
+msgid "International"
+msgstr "دولي"
+
+msgid "Catégorie"
+msgstr "الفئة"
+
+msgid "Toutes les catégories"
+msgstr "جميع الفئات"
+
+msgid "Organisme"
+msgstr "الجهة المنظمة"
+
+msgid "Anciens sujets de concours"
+msgstr "مواضيع المسابقات السابقة"
+
+msgid "Retrouve les sujets et corrigés classés par catégorie et organisme."
+msgstr "اعثر على المواضيع والحلول مصنفة حسب الفئة والجهة المنظمة."
+
+msgid "Aucun sujet de concours publié pour cette catégorie"
+msgstr "لا توجد مواضيع مسابقات منشورة لهذه الفئة"
+
+msgid "Les sujets et corrigés apparaîtront ici après leur ajout dans l’administration."
+msgstr "ستظهر المواضيع والحلول هنا بعد إضافتها في لوحة الإدارة."
+
+msgid "Visualiser le sujet"
+msgstr "عرض الموضوع"
+
+msgid "Visualiser le corrigé"
+msgstr "عرض الحل"
+
+msgid "Archives de concours"
+msgstr "أرشيف المسابقات"
+
+msgid "Sujets nationaux"
+msgstr "المواضيع الوطنية"
+
+msgid "Sujets internationaux"
+msgstr "المواضيع الدولية"
+
+msgid "Aucun document ne correspond à ces filtres"
+msgstr "لا توجد مستندات تطابق عوامل التصفية هذه"
+
+msgid "Essaie un autre titre ou niveau."
+msgstr "جرّب عنوانًا أو مستوى آخر."
+
+msgid "Afficher toutes les ressources"
+msgstr "عرض جميع الموارد"
+
+msgid "Toutes les ressources"
+msgstr "جميع الموارد"
+
+msgid "Content de te revoir"
+msgstr "مرحبًا بعودتك"
+
+msgid "Connecte-toi pour retrouver ton espace d’apprentissage."
+msgstr "سجّل الدخول للعودة إلى مساحتك التعليمية."
+
+msgid "Se connecter"
+msgstr "تسجيل الدخول"
+
+msgid "Mot de passe oublié ?"
+msgstr "هل نسيت كلمة المرور؟"
+
+msgid "Pas encore de compte ?"
+msgstr "ليس لديك حساب بعد؟"
+
+msgid "Inscris-toi"
+msgstr "أنشئ حسابًا"
+
+msgid "Inscription"
+msgstr "إنشاء حساب"
+
+msgid "Rejoins la communauté"
+msgstr "انضم إلى المجتمع"
+
+msgid "Un compte pour suivre tes progrès et garder tes ressources."
+msgstr "حساب لمتابعة تقدمك والاحتفاظ بمواردك."
+
+msgid "Créer mon compte"
+msgstr "إنشاء حسابي"
+
+msgid "Déjà inscrit ?"
+msgstr "هل لديك حساب بالفعل؟"
+
+msgid "Connecte-toi"
+msgstr "سجّل الدخول"
+
+msgid "Réinitialiser le mot de passe"
+msgstr "إعادة تعيين كلمة المرور"
+
+msgid "Récupération du compte"
+msgstr "استعادة الحساب"
+
+msgid "Indique ton adresse e-mail et nous t’enverrons les instructions."
+msgstr "أدخل بريدك الإلكتروني وسنرسل إليك التعليمات."
+
+msgid "Envoyer les instructions"
+msgstr "إرسال التعليمات"
+
+msgid "Bonjour"
+msgstr "مرحبًا"
+
+msgid "Retrouve tes formations et tes ressources enregistrées."
+msgstr "اعثر على دوراتك ومواردك المحفوظة."
+
+msgid "Mes formations"
+msgstr "دوراتي"
+
+msgid "Reprends ton apprentissage là où tu l’as laissé."
+msgstr "تابع التعلم من حيث توقفت."
+
+msgid "Mes favoris"
+msgstr "المفضلة"
+
+msgid "Retrouve les sujets que tu as sauvegardés."
+msgstr "اعثر على مواضيع الامتحانات التي حفظتها."
+
+msgid "Nos formations"
+msgstr "دوراتنا"
+
+msgid "Des parcours clairs et pratiques pour développer tes connaissances et tes compétences."
+msgstr "مسارات واضحة وعملية لتطوير معارفك ومهاراتك."
+
+msgid "Rechercher une formation"
+msgstr "ابحث عن دورة"
+
+msgid "Ex. mathématiques"
+msgstr "مثال: الرياضيات"
+
+msgid "Par"
+msgstr "إعداد"
+
+msgid "Voir la formation"
+msgstr "عرض الدورة"
+
+msgid "Aucune formation disponible"
+msgstr "لا توجد دورات متاحة"
+
+msgid "Les premières formations seront bientôt en ligne."
+msgstr "ستتوفر الدورات الأولى قريبًا."
+
+msgid "Programme de la formation"
+msgstr "محتوى الدورة"
+
+msgid "Aperçu gratuit"
+msgstr "معاينة مجانية"
+
+msgid "Les leçons seront bientôt ajoutées."
+msgstr "ستُضاف الدروس قريبًا."
+
+msgid "Le programme détaillé sera bientôt disponible."
+msgstr "سيتوفر البرنامج التفصيلي قريبًا."
+
+msgid "Prépare ton prochain défi"
+msgstr "استعد لتحديك القادم"
+
+msgid "Découvre les concours et entraîne-toi avec leurs sujets disponibles."
+msgstr "اكتشف المسابقات وتدرّب على مواضيعها المتاحة."
+
+msgid "Les concours arrivent bientôt"
+msgstr "المسابقات ستتوفر قريبًا"
+
+msgid "Les concours publiés seront présentés ici."
+msgstr "ستظهر المسابقات المنشورة هنا."
+
+msgid "Tous les concours"
+msgstr "جميع المسابقات"
+
+msgid "Retrouve ici les sujets disponibles pour ce concours."
+msgstr "اعثر هنا على المواضيع المتاحة لهذه المسابقة."
+
+msgid "Ouvrir le PDF"
+msgstr "فتح ملف PDF"
+
+msgid "Aucun sujet n’est encore disponible."
+msgstr "لا توجد مواضيع متاحة حتى الآن."
+
+msgid "Continue ton parcours et suis tes progrès."
+msgstr "واصل مسيرتك التعليمية وتابع تقدمك."
+
+msgid "Inscrit le %(date)s"
+msgstr "تاريخ التسجيل: %(date)s"
+
+msgid "%(progress)s % terminé"
+msgstr "اكتمل بنسبة %(progress)s٪"
+
+msgid "Continuer"
+msgstr "متابعة"
+
+msgid "Ton parcours commence ici"
+msgstr "مسيرتك التعليمية تبدأ من هنا"
+
+msgid "Tu n’es inscrit à aucune formation pour le moment."
+msgstr "لم تسجّل في أي دورة حتى الآن."
+
+msgid "Certificat"
+msgstr "الشهادة"
+
+msgid "Félicitations"
+msgstr "تهانينا"
+
+msgid "Certificat de réussite"
+msgstr "شهادة إتمام"
+
+msgid "Ce certificat confirme la réussite de la formation"
+msgstr "تؤكد هذه الشهادة إتمام الدورة بنجاح:"
+
+msgid "Auto-évaluation"
+msgstr "تقييم ذاتي"
+
+msgid "Réponds aux questions pour vérifier tes acquis."
+msgstr "أجب عن الأسئلة للتحقق مما تعلمته."
+
+msgid "Ce quiz ne contient pas encore de questions."
+msgstr "لا يحتوي هذا الاختبار على أسئلة بعد."
+
+msgid "Les sujets enregistrés pour les retrouver facilement."
+msgstr "مواضيع محفوظة لتسهيل العثور عليها."
+
+msgid "Aucun favori pour l’instant"
+msgstr "لا توجد عناصر مفضلة حتى الآن"
+
+msgid "Explore les annales pour trouver des sujets à garder."
+msgstr "تصفّح مواضيع الامتحانات واحفظ ما تحتاج إليه."
+
+msgid "Abonnements"
+msgstr "الاشتراكات"
+
+msgid "Choisis ton accès"
+msgstr "اختر باقتك"
+
+msgid "Nos abonnements"
+msgstr "باقاتنا"
+
+msgid "Des formules simples pour soutenir ton apprentissage."
+msgstr "باقات بسيطة لدعم مسيرتك التعليمية."
+
+msgid "%(days)s jours"
+msgstr "%(days)s يومًا"
+
+msgid "Choisir cette formule"
+msgstr "اختيار هذه الباقة"
+
+msgid "Les formules arrivent bientôt"
+msgstr "الباقات ستتوفر قريبًا"
+
+msgid "Tu peux déjà profiter des ressources gratuites disponibles sur la plateforme."
+msgstr "يمكنك الاستفادة الآن من الموارد المجانية المتاحة على المنصة."
+
+msgid "Paiement"
+msgstr "الدفع"
+
+msgid "Les paiements en ligne ne sont pas encore activés. Aucun montant ne sera prélevé."
+msgstr "الدفع عبر الإنترنت غير متاح حاليًا. لن يتم خصم أي مبلغ."
+
+msgid "Retour aux formules"
+msgstr "العودة إلى الباقات"
+
+msgid "Paiement confirmé"
+msgstr "تم تأكيد الدفع"
+
+msgid "Merci ! Ton abonnement est maintenant actif."
+msgstr "شكرًا لك! اشتراكك فعّال الآن."
+
+msgid "Retour à l’accueil"
+msgstr "العودة إلى الصفحة الرئيسية"
+
+msgid "Pagination"
+msgstr "التنقل بين الصفحات"
+
+msgid "Précédent"
+msgstr "السابق"
+
+msgid "Page %(number)s sur %(pages)s"
+msgstr "الصفحة %(number)s من %(pages)s"
+
+msgid "Suivant"
+msgstr "التالي"
+
+msgid "Filtrer"
+msgstr "تصفية"
+
+msgid "Page introuvable"
+msgstr "الصفحة غير موجودة"
+
+msgid "Cette page est introuvable."
+msgstr "تعذّر العثور على هذه الصفحة."
+
+msgid "Le lien a peut-être changé ou la page n’existe plus."
+msgstr "ربما تغيّر الرابط أو لم تعد الصفحة موجودة."
+
+msgid "Erreur"
+msgstr "خطأ"
+
+msgid "Oups !"
+msgstr "عذرًا!"
+
+msgid "Un problème est survenu."
+msgstr "حدثت مشكلة."
+
+msgid "Notre équipe a été informée. Réessaie dans quelques instants."
+msgstr "تم إبلاغ فريقنا. حاول مرة أخرى بعد قليل."
+
+msgid "Adresse e-mail"
+msgstr "البريد الإلكتروني"
+
+msgid "Manuel de révision"
+msgstr "دليل المراجعة"
+
+msgid "Cours"
+msgstr "مذكرات الدروس"
+
+msgid "Livre d’exercices"
+msgstr "كتاب التمارين"
+
+msgid "Autre ressource"
+msgstr "مورد آخر"
+
+msgid "Prénom"
+msgstr "الاسم الأول"
+
+msgid "Nom"
+msgstr "اسم العائلة"

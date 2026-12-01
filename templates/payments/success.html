@@ -1,3 +1,4 @@
 {% extends "base.html" %}
-{% block title %}Paiement confirmé — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="section container empty-state"><span class="eyebrow">Paiement</span><h1>Paiement confirmé</h1><p>Merci ! Ton abonnement est maintenant actif.</p><a class="button" href="{% url 'home' %}">Retour à l'accueil</a></section>{% endblock %}
+{% load i18n %}
+{% block title %}{% translate "Paiement confirmé" %} — {{ SITE_NAME }}{% endblock %}
+{% block content %}<section class="section container empty-state"><span class="eyebrow">{% translate "Paiement" %}</span><h1>{% translate "Paiement confirmé" %}</h1><p>{% translate "Merci ! Ton abonnement est maintenant actif." %}</p><a class="button" href="{% url 'home' %}">{% translate "Retour à l’accueil" %}</a></section>{% endblock %}

@@ -1,3 +1,44 @@
 {% extends "base.html" %}
+{% load i18n %}
 {% block title %}{{ course.title }} — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="section container"><a class="back-link" href="{% url 'courses:list' %}">← Toutes les formations</a><div class="detail-card"><span class="eyebrow">{{ course.category.name }}</span><h1>{{ course.title }}</h1><p class="section-lead">{{ course.summary }}</p><p>{{ course.description }}</p><div class="course-meta"><span>Par {{ course.instructor.get_full_name|default:course.instructor.username }}</span><strong>{% if course.price %}{{ course.price }} XAF{% else %}Gratuit{% endif %}</strong></div></div><h2 class="subheading">Programme de la formation</h2>{% for module in course.modules.all %}<article class="module-card"><h3>{{ forloop.counter }}. {{ module.title }}</h3>{% for lesson in module.lessons.all %}<div class="lesson-row"><span>{{ lesson.title }}</span><span class="muted">{% if lesson.duration_minutes %}{{ lesson.duration_minutes }} min{% endif %}{% if lesson.is_preview %} · Aperçu gratuit{% endif %}</span></div>{% empty %}<p class="muted">Les leçons seront bientôt ajoutées.</p>{% endfor %}</article>{% empty %}<p class="muted">Le programme détaillé sera bientôt disponible.</p>{% endfor %}{% endblock %}
+{% block content %}
+<section class="section container">
+  <a class="back-link" href="{% url 'courses:list' %}">← {% translate "Toutes les formations" %}</a>
+  <div class="detail-card">
+    <span class="eyebrow">{{ course.category.name }}</span>
+    <h1>{{ course.title }}</h1>
+    <p class="section-lead">{{ course.summary }}</p>
+    <p>{{ course.description }}</p>
+    <div class="course-meta">
+      <span>{% translate "Par" %} {{ course.instructor.get_full_name|default:course.instructor.username }}</span>
+      <strong>{% if course.price %}{{ course.price }} XAF{% else %}{% translate "Gratuit" %}{% endif %}</strong>
+    </div>
+    {% if course.external_url %}
+      <p><a class="button" href="{{ course.external_url }}" target="_blank" rel="noopener">{% translate "Acheter la formation" %} →</a></p>
+      <p class="muted">{% translate "Paiement sécurisé par Mobile Money ou carte sur notre boutique Maketou. Le guide PDF est envoyé immédiatement après l'achat." %}</p>
+    {% endif %}
+  </div>
+  <h2 class="subheading">{% translate "Programme de la formation" %}</h2>
+  {% for module in course.modules.all %}
+    <article class="module-card">
+      <h3>{{ forloop.counter }}. {{ module.title }}</h3>
+      {% for lesson in module.lessons.all %}
+        <div class="lesson-row">
+          <span>{{ lesson.title }}</span>
+          <span class="muted">{% if lesson.duration_minutes %}{% blocktranslate with minutes=lesson.duration_minutes %}{{ minutes }} min{% endblocktranslate %}{% endif %}{% if lesson.is_preview %} · {% translate "Aperçu gratuit" %}{% endif %}</span>
+          {% if lesson.is_preview and lesson.content %}
+            <details class="lesson-preview"><summary>{% translate "Lire l'extrait gratuit" %}</summary>{{ lesson.content|linebreaks }}</details>
+          {% endif %}
+          {% if lesson.resource and lesson.is_preview or lesson.resource and has_course_access %}
+            <a class="text-link" href="{% url 'courses:lesson_download' lesson.pk %}">{% translate "Télécharger le document" %} ↓</a>
+          {% endif %}
+        </div>
+      {% empty %}
+        <p class="muted">{% translate "Les leçons seront bientôt ajoutées." %}</p>
+      {% endfor %}
+    </article>
+  {% empty %}
+    <p class="muted">{% translate "Le programme détaillé sera bientôt disponible." %}</p>
+  {% endfor %}
+</section>
+{% endblock %}

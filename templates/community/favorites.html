@@ -1,3 +1,21 @@
 {% extends "base.html" %}
-{% block title %}Mes favoris — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="section container"><span class="eyebrow">Mon espace</span><h1>Mes favoris</h1><p class="section-lead">Les sujets enregistrés pour les retrouver facilement.</p>{% if favorites %}<div class="list-stack">{% for favorite in favorites %}<article class="list-card"><div class="card-icon">♡</div><div class="list-card-main"><span class="card-kicker">{{ favorite.paper.subject.name }} · {{ favorite.paper.exam.year }}</span><h2>{{ favorite.paper.title }}</h2><p>{{ favorite.paper.exam.title }}</p></div><a class="button button-outline" href="{% url 'exams:paper_detail' favorite.paper.pk %}">Consulter</a></article>{% endfor %}</div>{% else %}<div class="empty-state"><div class="empty-icon">♡</div><h2>Aucun favori pour l'instant</h2><p>Explore les annales pour trouver des sujets à garder.</p><a class="button" href="{% url 'exams:papers' %}">Voir les sujets</a></div>{% endif %}</section>{% endblock %}
+{% load i18n %}
+{% block title %}{% translate "Mes favoris" %} — {{ SITE_NAME }}{% endblock %}
+{% block content %}
+<section class="section container">
+  <span class="eyebrow">{% translate "Mon espace" %}</span><h1>{% translate "Mes favoris" %}</h1>
+  <p class="section-lead">{% translate "Les sujets enregistrés pour les retrouver facilement." %}</p>
+  {% if favorites %}
+    <div class="list-stack">
+      {% for favorite in favorites %}
+        <article class="list-card"><div class="card-icon">♡</div><div class="list-card-main">
+          <span class="card-kicker">{{ favorite.paper.subject }} · {{ favorite.paper.exam.year }}</span>
+          <h2>{{ favorite.paper.title }}</h2><p>{{ favorite.paper.exam.title }}</p>
+        </div><a class="button button-outline" href="{% url 'exams:paper_detail' favorite.paper.pk %}">{% translate "Consulter" %}</a></article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state"><div class="empty-icon">♡</div><h2>{% translate "Aucun favori pour l’instant" %}</h2><p>{% translate "Explore les annales pour trouver des sujets à garder." %}</p><a class="button" href="{% url 'exams:papers' %}">{% translate "Voir les sujets" %}</a></div>
+  {% endif %}
+</section>
+{% endblock %}
