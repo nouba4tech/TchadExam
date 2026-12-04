@@ -32,7 +32,7 @@
             <div class="card-icon">{% if paper.is_external and not paper.is_external_pdf %}WEB{% else %}PDF{% endif %}</div>
             <div class="list-card-main">
               <span class="card-kicker">{{ paper.exam.year }} · {{ paper.exam.country.name }} · {{ paper.exam.title }}</span>
-              <h2>{{ paper.title }}</h2>
+              <h2>{{ paper.title }}{% if paper.has_corr %} <span class="badge-correction">{% translate "Corrigé" %}</span>{% endif %}</h2>
               <p>{{ paper.subject }} · {{ paper.exam.level }}{% if paper.exam.series %} · {% translate "Série" %} {{ paper.exam.series.name }}{% endif %}</p>
               {% if paper.is_external_pdf %}<p class="muted"><a href="{{ paper.source_page_url }}" target="_blank" rel="noopener noreferrer">Tchad Éducation</a></p>
               {% elif paper.is_external %}<p class="muted">{% translate "Transcription textuelle à consulter sur le site source ; le PDF original n’est pas hébergé ici." %}</p>{% endif %}

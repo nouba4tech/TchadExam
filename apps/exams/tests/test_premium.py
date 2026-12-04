@@ -32,7 +32,7 @@ def subscribe(user):
 
 def test_premium_correction_redirects_visitors_to_plans(client, paper):
     response = client.get(reverse("exams:correction_download", args=[paper.pk]))
-    assert response["Location"] == reverse("payments:plans")
+    assert response["Location"] == reverse("exams:correction", args=[paper.pk])
     detail = client.get(reverse("exams:paper_detail", args=[paper.pk]))
     assert "Corrigé réservé aux abonnés".encode() in detail.content
     # Le sujet lui-même reste gratuit.
@@ -52,7 +52,9 @@ def test_expired_subscription_is_refused(client, paper):
     past = timezone.now() - timedelta(days=40)
     Subscription.objects.create(user=user, plan=plan, starts_at=past, ends_at=past + timedelta(days=30), is_active=True)
     client.force_login(user)
-    assert client.get(reverse("exams:correction_download", args=[paper.pk]))["Location"] == reverse("payments:plans")
+    assert client.get(reverse("exams:correction_download", args=[paper.pk]))["Location"] == reverse(
+        "exams:correction", args=[paper.pk]
+    )
 
 
 def test_premium_resource_is_locked(client, paper):

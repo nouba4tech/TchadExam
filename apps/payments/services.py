@@ -65,3 +65,87 @@ def confirm_transaction(transaction, provider):
             locked.save(update_fields=["status", "updated_at"])
     transaction.refresh_from_db()
     return transaction.status
+
+
+def confirm_correction_purchase(purchase, provider):
+    """Équivalent de confirm_transaction pour un corrigé payé via CinetPay."""
+    from .models import CorrectionPurchase
+
+    if purchase.status != CorrectionPurchase.Status.PENDING:
+        return purchase.status
+    status = provider.check_status(purchase)
+    if status == PaymentStatus.PENDING:
+        return status
+    with db_transaction.atomic():
+        locked = CorrectionPurchase.objects.select_for_update().get(pk=purchase.pk)
+        if locked.status == CorrectionPurchase.Status.PENDING:
+            if status == PaymentStatus.SUCCEEDED:
+                locked.status = CorrectionPurchase.Status.SUCCEEDED
+                locked.validated_at = timezone.now()
+            else:
+                locked.status = CorrectionPurchase.Status.FAILED
+            locked.save(update_fields=["status", "validated_at", "updated_at"])
+    purchase.refresh_from_db()
+    return purchase.status
+
+
+def validate_purchase(purchase, staff_user):
+    from .models import CorrectionPurchase
+
+    if purchase.status == CorrectionPurchase.Status.SUCCEEDED:
+        return False
+    purchase.status = CorrectionPurchase.Status.SUCCEEDED
+    purchase.validated_at = timezone.now()
+    purchase.validated_by = staff_user
+    purchase.save(update_fields=["status", "validated_at", "validated_by", "updated_at"])
+    _notify_buyer(purchase, accepted=True)
+    return True
+
+
+def reject_purchase(purchase, staff_user, note=""):
+    from .models import CorrectionPurchase
+
+    if purchase.status != CorrectionPurchase.Status.PENDING:
+        return False
+    purchase.status = CorrectionPurchase.Status.REJECTED
+    purchase.validated_by = staff_user
+    purchase.note = note or purchase.note
+    purchase.save(update_fields=["status", "validated_by", "note", "updated_at"])
+    _notify_buyer(purchase, accepted=False)
+    return True
+
+
+def _notify_buyer(purchase, accepted):
+    from django.core.mail import send_mail
+
+    if not purchase.user.email:
+        return
+    if accepted:
+        subject = "Ton corrigé est débloqué"
+        body = f"Ton paiement ({purchase.reference}) est validé. Le corrigé de « {purchase.paper.title} » est disponible dans ton compte."
+    else:
+        subject = "Paiement non retrouvé"
+        body = (
+            f"Nous n'avons pas retrouvé ton paiement ({purchase.reference}) pour « {purchase.paper.title} ». "
+            "Vérifie la référence reçue par SMS et refais la demande."
+        )
+    send_mail(subject, body, None, [purchase.user.email], fail_silently=True)
+
+
+def alert_new_manual_payment(purchase):
+    from django.conf import settings
+    from django.core.mail import send_mail
+
+    if not settings.PAYMENT_ALERT_EMAIL:
+        return
+    send_mail(
+        f"Paiement à valider : {purchase.amount} F — {purchase.reference}",
+        (
+            f"{purchase.user} déclare avoir envoyé {purchase.amount} F via {purchase.account} "
+            f"depuis le {purchase.payer_phone}.\nRéférence : {purchase.reference}\n"
+            f"Corrigé : {purchase.paper.title}\n\nValide-le dans l'admin : Paiements › Achats de corrigés."
+        ),
+        None,
+        [settings.PAYMENT_ALERT_EMAIL],
+        fail_silently=True,
+    )

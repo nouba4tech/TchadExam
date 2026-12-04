@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Corrigé" %} — {{ paper.title }} — {{ SITE_NAME }}{% endblock %}
+{% block meta_description %}{% blocktranslate with title=paper.title %}Corrigé détaillé : {{ title }}.{% endblocktranslate %}{% endblock %}
+{% block extra_head %}
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+{% endblock %}
+{% block content %}
+<section class="section container">
+  <a class="back-link" href="{{ paper.get_absolute_url }}">← {% translate "Retour au sujet" %}</a>
+  <div class="detail-card">
+    <span class="eyebrow">{% translate "Corrigé détaillé" %} · {{ paper.subject }} · {{ paper.exam.year }}</span>
+    <h1>{{ paper.title }}</h1>
+    {% if not paper.correction_reviewed %}<p class="resource-notice">{% translate "Corrigé proposé par l’équipe TchadExam. Si tu repères une erreur, signale-la-nous : nous le corrigerons." %}</p>{% endif %}
+  </div>
+  <article class="correction-body" dir="ltr" lang="fr">{{ correction_html }}</article>
+  <div class="detail-actions"><a class="button button-outline" href="{% url 'exams:preview' paper.pk %}" target="_blank" rel="noopener">{% translate "Revoir l’énoncé" %}</a></div>
+</section>
+{% endblock %}
+{% block extra_js %}
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.querySelector('.correction-body'),{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false});"></script>
+{% endblock %}

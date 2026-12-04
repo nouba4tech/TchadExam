@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Mes corrigés" %} — {{ SITE_NAME }}{% endblock %}
+{% block content %}
+<section class="page-hero"><div class="container"><h1>{% translate "Mes corrigés" %}</h1></div></section>
+<section class="section container">
+  {% if purchases %}
+  <div class="list-stack">{% for purchase in purchases %}
+    <article class="list-card">
+      <div class="list-card-main">
+        <span class="card-kicker">{{ purchase.created_at|date:"d/m/Y" }} · {{ purchase.amount }} F · {{ purchase.reference }}</span>
+        <h2>{{ purchase.paper.title }}</h2>
+        <p>{{ purchase.get_status_display }}</p>
+      </div>
+      <div class="list-actions"><a class="button button-small" href="{% url 'exams:correction' purchase.paper_id %}">{% if purchase.status == "succeeded" %}{% translate "Lire le corrigé" %}{% else %}{% translate "Voir" %}{% endif %}</a></div>
+    </article>
+  {% endfor %}</div>
+  {% else %}
+  <div class="empty-state"><h2>{% translate "Aucun corrigé pour l’instant" %}</h2><a class="button" href="{% url 'exams:papers' %}">{% translate "Parcourir les sujets" %}</a></div>
+  {% endif %}
+</section>
+{% endblock %}

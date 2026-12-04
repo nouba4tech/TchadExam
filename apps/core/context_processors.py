@@ -9,6 +9,7 @@ def site_context(request):
         "SITE_NAME": settings.SITE_NAME,
         "LANGUAGES": settings.LANGUAGES,
         "LANGUAGE_CODE": language_code,
+        "CORRECTION_PRICE": settings.CORRECTION_PRICE,
         "has_premium_access": SimpleLazyObject(lambda: _premium(request)),
     }
 

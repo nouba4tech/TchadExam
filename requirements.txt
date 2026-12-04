@@ -9,3 +9,5 @@ gunicorn>=23.0,<24.0
 psycopg[binary]>=3.2,<4.0
 django-storages[s3]>=1.14,<2.0
 sentry-sdk>=2.19,<3.0
+markdown>=3.7,<4.0
+pymdown-extensions>=10.12,<11.0

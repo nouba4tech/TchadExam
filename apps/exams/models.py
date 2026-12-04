@@ -47,6 +47,16 @@ class ExamPaper(TimeStampedModel):
         help_text="Chemin relatif sous static/, pour un corrigé intégré au déploiement.",
     )
     source_url = models.URLField("lien vers la source", blank=True)
+    correction_text = models.TextField(
+        "corrigé rédigé (Markdown)",
+        blank=True,
+        help_text="Corrigé affiché sur le site, réservé aux acheteurs. Formules entre $…$ ou $$…$$.",
+    )
+    correction_reviewed = models.BooleanField(
+        "corrigé relu par un enseignant",
+        default=False,
+        help_text="À cocher une fois le corrigé rédigé vérifié par un enseignant.",
+    )
     correction_is_premium = models.BooleanField(
         "corrigé réservé aux abonnés",
         default=False,
@@ -63,6 +73,16 @@ class ExamPaper(TimeStampedModel):
 
     def get_absolute_url(self):
         return reverse("exams:paper_detail", kwargs={"pk": self.pk})
+
+    @property
+    def has_written_correction(self):
+        return bool(self.correction_text.strip())
+
+    def sibling_papers(self):
+        """Même sujet rattaché à plusieurs séries (A4 et AB, C et D…)."""
+        if not self.bundled_file:
+            return ExamPaper.objects.filter(pk=self.pk)
+        return ExamPaper.objects.filter(bundled_file=self.bundled_file)
 
 
 class StudyResource(TimeStampedModel):

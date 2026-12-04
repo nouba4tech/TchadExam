@@ -71,7 +71,7 @@ class CinetPayProvider(PaymentProvider):
             "transaction_id": transaction.provider_reference,
             "amount": int(transaction.amount),
             "currency": settings.CINETPAY_CURRENCY,
-            "description": f"Abonnement {transaction.plan.name}"[:100],
+            "description": getattr(transaction, "description", None) or f"Abonnement {transaction.plan.name}"[:100],
             "notify_url": notify_url,
             "return_url": return_url,
             "channels": settings.CINETPAY_CHANNELS,

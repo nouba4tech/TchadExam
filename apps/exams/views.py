@@ -4,6 +4,7 @@ from textwrap import wrap
 from types import SimpleNamespace
 
 from django.core.paginator import Paginator
+from django.db.models import Q
 from django.http import FileResponse, Http404, HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.template.loader import render_to_string
@@ -14,7 +15,7 @@ from apps.courses.models import Course
 from .forms import ExamArchiveFilterForm, ExamFilterForm, StudyResourceFilterForm
 from .models import Exam, ExamPaper, StudyResource
 from .services import increment_download_count
-from apps.payments.access import has_premium_access, premium_required_response
+from apps.payments.access import can_view_correction, has_premium_access, premium_required_response
 
 PAPERS_PER_PAGE = 30
 SUGGESTED_COURSE_SLUGS = ["art-oratoire", "ia-au-quotidien", "prompt-engineering"]
@@ -108,7 +109,9 @@ def exam_list(request):
 def paper_list(request):
     papers = ExamPaper.objects.filter(is_published=True, exam__is_published=True).select_related(
         "exam", "subject", "exam__level", "exam__series", "exam__country"
-    ).order_by("exam__level__order", "exam__series__name", "-exam__year", "subject__name")
+    ).order_by("exam__level__order", "exam__series__name", "-exam__year", "subject__name").defer(
+        "correction_text"
+    ).annotate(has_corr=~Q(correction_text=""))
     filter_form = ExamFilterForm(request.GET or None)
     filters = {}
     if filter_form.is_valid():
@@ -214,6 +217,52 @@ def paper_list(request):
     )
 
 
+def correction(request, pk):
+    from django.conf import settings
+    from django.utils.safestring import mark_safe
+
+    from apps.payments.forms import ManualPaymentForm
+    from apps.payments.models import CorrectionPurchase, MobileMoneyAccount
+    from apps.payments.providers import get_provider
+    from .rendering import render_correction
+
+    paper = get_object_or_404(
+        ExamPaper.objects.select_related("exam", "subject", "exam__series", "exam__level"),
+        pk=pk,
+        is_published=True,
+        exam__is_published=True,
+    )
+    if not paper.has_written_correction:
+        raise Http404("Aucun corrigé rédigé pour ce sujet.")
+    if can_view_correction(request.user, paper):
+        return render(
+            request,
+            "exams/correction.html",
+            {"paper": paper, "correction_html": mark_safe(render_correction(paper.correction_text))},
+        )
+    pending = None
+    if request.user.is_authenticated:
+        pending = CorrectionPurchase.objects.filter(
+            user=request.user, paper__in=paper.sibling_papers(), status=CorrectionPurchase.Status.PENDING
+        ).first()
+    preview_lines = [line for line in paper.correction_text.splitlines() if line.strip()][:2]
+    response = render(
+        request,
+        "exams/correction_locked.html",
+        {
+            "paper": paper,
+            "price": settings.CORRECTION_PRICE,
+            "accounts": MobileMoneyAccount.objects.filter(is_active=True),
+            "form": ManualPaymentForm(),
+            "pending": pending,
+            "online_enabled": get_provider().is_configured,
+            "preview_html": mark_safe(render_correction("\n\n".join(preview_lines))),
+        },
+    )
+    response["Cache-Control"] = "private, no-store"
+    return response
+
+
 def paper_detail(request, pk):
     paper = get_object_or_404(
         ExamPaper.objects.select_related("exam", "subject"),
@@ -281,8 +330,8 @@ def paper_correction_download(request, pk):
         is_published=True,
         exam__is_published=True,
     )
-    if paper.correction_is_premium and not has_premium_access(request.user):
-        return premium_required_response(request)
+    if not can_view_correction(request.user, paper):
+        return redirect("exams:correction", pk=paper.pk)
     if paper.bundled_correction and not paper.correction:
         return redirect(static(paper.bundled_correction))
     if not paper.correction:

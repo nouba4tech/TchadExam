@@ -18,6 +18,13 @@
     <iframe src="{% url 'exams:preview' paper.pk %}" title="{{ paper.title }}" loading="lazy"></iframe>
   </section>
   {% endif %}
+  {% if paper.has_written_correction %}
+  <div class="correction-cta detail-card">
+    <span class="eyebrow">{% translate "Corrigé détaillé disponible" %}</span>
+    <p>{% translate "Chaque question corrigée pas à pas, avec la méthode." %}</p>
+    <a class="button" href="{% url 'exams:correction' paper.pk %}">{% if paper.correction_is_premium %}🔒 {% blocktranslate with price=CORRECTION_PRICE %}Voir le corrigé — {{ price }} F{% endblocktranslate %}{% else %}{% translate "Voir le corrigé" %}{% endif %}</a>
+  </div>
+  {% endif %}
   <div class="detail-actions">
     {% if paper.file or paper.bundled_file %}
     <a class="button" href="{% url 'exams:download' paper.pk %}">{% translate "Télécharger le sujet PDF" %} ↓</a>

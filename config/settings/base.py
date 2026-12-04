@@ -150,3 +150,7 @@ CINETPAY_SITE_ID = os.getenv("CINETPAY_SITE_ID", "").strip()
 CINETPAY_SECRET_KEY = os.getenv("CINETPAY_SECRET_KEY", "").strip()
 CINETPAY_CURRENCY = os.getenv("CINETPAY_CURRENCY", "XAF")
 CINETPAY_CHANNELS = os.getenv("CINETPAY_CHANNELS", "ALL")
+# Prix d'un corrigé à l'unité (XAF).
+CORRECTION_PRICE = int(os.getenv("CORRECTION_PRICE", "500"))
+# Adresse prévenue à chaque nouvelle demande de validation de paiement.
+PAYMENT_ALERT_EMAIL = os.getenv("PAYMENT_ALERT_EMAIL", "").strip()

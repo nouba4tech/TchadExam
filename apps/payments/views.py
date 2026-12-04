@@ -9,9 +9,23 @@ from django.utils.translation import get_language, gettext as _
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_http_methods, require_POST
 
-from .models import Plan, Transaction
+from django.conf import settings
+from django.db import IntegrityError
+
+from apps.exams.models import ExamPaper
+
+from .access import can_view_correction
+from .forms import ManualPaymentForm
+from .models import CorrectionPurchase, Plan, Transaction
 from .providers import PaymentError, get_provider
-from .services import active_subscription, confirm_transaction, create_transaction
+from .services import (
+    active_subscription,
+    alert_new_manual_payment,
+    confirm_correction_purchase,
+    confirm_transaction,
+    create_transaction,
+    new_reference,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -76,7 +90,17 @@ def notify(request):
         return HttpResponse(status=403)
     transaction = Transaction.objects.filter(provider_reference=reference).first()
     if transaction is None:
-        return HttpResponse(status=404)
+        purchase = CorrectionPurchase.objects.filter(
+            reference=reference, method=CorrectionPurchase.Method.CINETPAY
+        ).first()
+        if purchase is None:
+            return HttpResponse(status=404)
+        try:
+            confirm_correction_purchase(purchase, provider)
+        except PaymentError:
+            logger.exception("Vérification CinetPay impossible pour %s", reference)
+            return HttpResponse(status=503)
+        return HttpResponse("OK")
     try:
         confirm_transaction(transaction, provider)
     except PaymentError:
@@ -101,3 +125,105 @@ def payment_return(request, reference):
         Transaction.Status.FAILED: "payments/failed.html",
     }.get(status, "payments/pending.html")
     return render(request, template, {"transaction": transaction})
+
+
+def _purchasable_paper(pk):
+    return get_object_or_404(
+        ExamPaper, pk=pk, is_published=True, exam__is_published=True, correction_is_premium=True
+    )
+
+
+@login_required
+@require_POST
+def buy_correction_manual(request, paper_id):
+    paper = _purchasable_paper(paper_id)
+    if can_view_correction(request.user, paper):
+        return redirect("exams:correction", pk=paper.pk)
+    form = ManualPaymentForm(request.POST)
+    if not form.is_valid():
+        for errors in form.errors.values():
+            for error in errors:
+                messages.error(request, error)
+        return redirect("exams:correction", pk=paper.pk)
+    try:
+        purchase = CorrectionPurchase.objects.create(
+            user=request.user,
+            paper=paper,
+            amount=settings.CORRECTION_PRICE,
+            method=CorrectionPurchase.Method.MANUAL,
+            account=form.cleaned_data["account"],
+            payer_phone=form.cleaned_data["payer_phone"],
+            reference=form.cleaned_data["reference"],
+        )
+    except IntegrityError:
+        messages.error(request, _("Cette référence a déjà été utilisée."))
+        return redirect("exams:correction", pk=paper.pk)
+    alert_new_manual_payment(purchase)
+    messages.success(
+        request,
+        _("Merci ! Ton paiement est en cours de vérification. Le corrigé s’ouvrira dès sa validation."),
+    )
+    return redirect("exams:correction", pk=paper.pk)
+
+
+@login_required
+@require_POST
+def buy_correction_online(request, paper_id):
+    paper = _purchasable_paper(paper_id)
+    if can_view_correction(request.user, paper):
+        return redirect("exams:correction", pk=paper.pk)
+    provider = get_provider()
+    if not provider.is_configured:
+        messages.error(request, _("Le paiement automatique n’est pas encore disponible."))
+        return redirect("exams:correction", pk=paper.pk)
+    purchase = CorrectionPurchase.objects.create(
+        user=request.user,
+        paper=paper,
+        amount=settings.CORRECTION_PRICE,
+        method=CorrectionPurchase.Method.CINETPAY,
+        reference=new_reference(),
+    )
+    user = request.user
+    profile = getattr(user, "profile", None)
+    try:
+        payment_url = provider.create_payment(
+            purchase,
+            return_url=request.build_absolute_uri(reverse("payments:correction_return", args=[purchase.reference])),
+            notify_url=request.build_absolute_uri(reverse("payments:notify")),
+            customer={
+                "first_name": user.first_name,
+                "last_name": user.last_name or user.username,
+                "email": user.email,
+                "phone": getattr(profile, "phone", "") if profile else "",
+            },
+        )
+    except PaymentError as error:
+        purchase.status = CorrectionPurchase.Status.FAILED
+        purchase.save(update_fields=["status", "updated_at"])
+        messages.error(request, _("Le paiement n’a pas pu démarrer : %(error)s") % {"error": error})
+        return redirect("exams:correction", pk=paper.pk)
+    return redirect(payment_url)
+
+
+@csrf_exempt
+@require_http_methods(["GET", "POST"])
+def correction_return(request, reference):
+    purchase = get_object_or_404(CorrectionPurchase, reference=reference, method=CorrectionPurchase.Method.CINETPAY)
+    if purchase.status == CorrectionPurchase.Status.PENDING:
+        try:
+            confirm_correction_purchase(purchase, get_provider())
+        except PaymentError:
+            pass
+    if purchase.status == CorrectionPurchase.Status.SUCCEEDED:
+        messages.success(request, _("Paiement confirmé : bonne révision !"))
+    elif purchase.status == CorrectionPurchase.Status.PENDING:
+        messages.info(request, _("Paiement en cours de confirmation. Actualise la page dans un instant."))
+    else:
+        messages.error(request, _("Le paiement n’a pas abouti. Aucun montant n’a été validé."))
+    return redirect("exams:correction", pk=purchase.paper_id)
+
+
+@login_required
+def my_purchases(request):
+    purchases = CorrectionPurchase.objects.filter(user=request.user).select_related("paper", "paper__exam")
+    return render(request, "payments/my_purchases.html", {"purchases": purchases})
