@@ -4,8 +4,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{% translate 'TchadExam : annales, concours et formations pour réussir.' %}">
+  <meta name="description" content="{% block meta_description %}{% translate 'TchadExam : annales, concours et formations pour réussir.' %}{% endblock %}">
   <title>{% block title %}{% translate "TchadExam — Réussir ensemble" %}{% endblock %}</title>
+  <link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+  <meta property="og:site_name" content="{{ SITE_NAME }}">
+  <meta property="og:title" content="{% block og_title %}{{ SITE_NAME }}{% endblock %}">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'img/logo.jpg' %}">
   <link rel="icon" href="{% static 'img/logo.jpg' %}" type="image/jpeg">
   <link rel="stylesheet" href="{% static 'css/main.css' %}">
   {% block extra_head %}{% endblock %}

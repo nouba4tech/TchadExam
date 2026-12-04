@@ -287,3 +287,7 @@ html[dir="rtl"] .card-icon { margin-inline-end: 0; }
   .language-switch select { width: 84px; padding-inline: 5px; font-size: .76rem; }
   .nav-toggle { padding-inline: 6px; }
 }
+.legal-text { max-width: 760px; line-height: 1.7; }
+.legal-text h2 { margin-top: 28px; font-size: 1.2rem; }
+.legal-text ul { padding-left: 20px; }
+.footer-legal { grid-column: 1 / -1; justify-content: flex-start; font-size: .8rem; }

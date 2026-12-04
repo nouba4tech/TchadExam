@@ -360,11 +360,11 @@ def test_published_paper_can_redirect_to_a_bundled_static_pdf(client):
     assert response.status_code == 302
     assert response["Location"] == "/static/papers/downloads/bac-tchad-serie-d-mathematiques-2021.pdf"
     assert preview.status_code == 302
-    assert preview["Location"] == "/static/papers/bac-tchad-serie-d-mathematiques-2021.pdf"
+    assert preview["Location"] == "/static/papers/downloads/bac-tchad-serie-d-mathematiques-2021.pdf"
     assert preview["X-Frame-Options"] == "SAMEORIGIN"
     assert b'href="/static/papers/downloads/bac-tchad-serie-d-mathematiques-2021.pdf" download' in listing.content
     paper.refresh_from_db()
-    assert paper.download_count == 0
+    assert paper.download_count == 1
 
 
 @pytest.mark.django_db

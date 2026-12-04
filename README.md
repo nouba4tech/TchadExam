@@ -57,4 +57,8 @@ pytest
 - `payments`, `community`, `notifications` : fondations pour abonnements, favoris et messages
 - `api/v1` : API en lecture seule pour les contenus publiés
 
-Les prestataires de paiement et l'envoi SMS/WhatsApp ne sont pas activés : ils nécessitent les clés de services réels. Les interfaces fournisseurs de paiement échouent explicitement tant qu'elles ne sont pas configurées.
+Le paiement des abonnements passe par CinetPay (Mobile Money et carte) : il s'active dès que les clés `CINETPAY_*` sont définies. L'envoi SMS/WhatsApp n'est pas activé.
+
+## Mise en ligne
+
+La configuration de production (base PostgreSQL, stockage des fichiers, CinetPay, e-mails, domaine) est décrite dans [docs/deploiement.md](docs/deploiement.md).

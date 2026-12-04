@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Language: en\n"
@@ -79,8 +80,12 @@ msgstr "Every success starts with"
 msgid "une bonne préparation."
 msgstr "good preparation."
 
-msgid "Retrouve les annales, prépare les concours et développe tes compétences avec des formations pensées pour toi."
-msgstr "Explore past exam papers, prepare for competitions and build your skills with courses designed for you."
+msgid ""
+"Retrouve les annales, prépare les concours et développe tes compétences avec"
+" des formations pensées pour toi."
+msgstr ""
+"Explore past exam papers, prepare for competitions and build your skills "
+"with courses designed for you."
 
 msgid "Explorer les annales"
 msgstr "Explore past papers"
@@ -130,8 +135,11 @@ msgstr "View papers"
 msgid "Les annales arrivent bientôt"
 msgstr "Past papers are coming soon"
 
-msgid "Les sujets publiés apparaîtront ici. En attendant, découvre les formations disponibles."
-msgstr "Published papers will appear here. In the meantime, explore our courses."
+msgid ""
+"Les sujets publiés apparaîtront ici. En attendant, découvre les formations "
+"disponibles."
+msgstr ""
+"Published papers will appear here. In the meantime, explore our courses."
 
 msgid "Voir les formations"
 msgstr "View courses"
@@ -168,7 +176,8 @@ msgstr "Ready to get started?"
 msgid "Fais de cette année ton année."
 msgstr "Make this your year."
 
-msgid "Crée ton compte pour sauvegarder tes ressources et suivre ta progression."
+msgid ""
+"Crée ton compte pour sauvegarder tes ressources et suivre ta progression."
 msgstr "Create an account to save resources and track your progress."
 
 msgid "Mon espace"
@@ -183,8 +192,12 @@ msgstr "Prepare for your exams"
 msgid "Annales & sujets"
 msgstr "Past exams & papers"
 
-msgid "Entraîne-toi avec les sujets des années précédentes et aborde tes examens avec confiance."
-msgstr "Practice with papers from previous years and approach your exams with confidence."
+msgid ""
+"Entraîne-toi avec les sujets des années précédentes et aborde tes examens "
+"avec confiance."
+msgstr ""
+"Practice with papers from previous years and approach your exams with "
+"confidence."
 
 msgid "Rechercher"
 msgstr "Search"
@@ -210,8 +223,11 @@ msgstr "Study resources"
 msgid "Anciens sujets par niveau"
 msgstr "Past papers by level"
 
-msgid "Filtre les annales par niveau, série, matière ou année pour retrouver rapidement un sujet."
-msgstr "Filter past papers by level, stream, subject or year to find what you need."
+msgid ""
+"Filtre les annales par niveau, série, matière ou année pour retrouver "
+"rapidement un sujet."
+msgstr ""
+"Filter past papers by level, stream, subject or year to find what you need."
 
 msgid "Recherche"
 msgstr "Search"
@@ -260,14 +276,21 @@ msgstr "Preview the exam paper"
 msgid "Aperçu"
 msgstr "Preview"
 
-msgid "Choisis « Aperçu » pour consulter le PDF avant de décider de le télécharger."
+msgid ""
+"Choisis « Aperçu » pour consulter le PDF avant de décider de le télécharger."
 msgstr "Choose “Preview” to view the PDF before deciding to download it."
 
-msgid "Tu peux parcourir le sujet dans l’aperçu, puis le télécharger si tu le souhaites."
+msgid ""
+"Tu peux parcourir le sujet dans l’aperçu, puis le télécharger si tu le "
+"souhaites."
 msgstr "You can read the paper in the preview, then download it if you wish."
 
-msgid "Transcription textuelle à consulter sur le site source ; le PDF original n’est pas hébergé ici."
-msgstr "Text transcription available on the source site; the original PDF is not hosted here."
+msgid ""
+"Transcription textuelle à consulter sur le site source ; le PDF original "
+"n’est pas hébergé ici."
+msgstr ""
+"Text transcription available on the source site; the original PDF is not "
+"hosted here."
 
 msgid "Détails"
 msgstr "Details"
@@ -278,8 +301,12 @@ msgstr "View at source"
 msgid "Version consultable à la source"
 msgstr "Available at the source"
 
-msgid "Cette page externe présente une transcription textuelle ; aucun PDF original n'est hébergé sur TchadExam."
-msgstr "This external page provides a text transcription; no original PDF is hosted on TchadExam."
+msgid ""
+"Cette page externe présente une transcription textuelle ; aucun PDF original"
+" n'est hébergé sur TchadExam."
+msgstr ""
+"This external page provides a text transcription; no original PDF is hosted "
+"on TchadExam."
 
 msgid "Voir le corrigé"
 msgstr "View the solution"
@@ -316,8 +343,13 @@ msgstr "title, file name or collection"
 msgid "Type de document"
 msgstr "Document type"
 
-msgid "Le document est référencé au catalogue, mais son PDF n’est pas publié. Il ne peut être mis à disposition qu’après confirmation de l’autorisation de diffusion."
-msgstr "This document is listed in the catalogue, but its PDF is not published. It can only be made available after distribution rights have been confirmed."
+msgid ""
+"Le document est référencé au catalogue, mais son PDF n’est pas publié. Il ne"
+" peut être mis à disposition qu’après confirmation de l’autorisation de "
+"diffusion."
+msgstr ""
+"This document is listed in the catalogue, but its PDF is not published. It "
+"can only be made available after distribution rights have been confirmed."
 
 msgid "Collection"
 msgstr "Collection"
@@ -385,8 +417,11 @@ msgstr "Find past papers and solutions by category and organization."
 msgid "Aucun sujet de concours publié pour cette catégorie"
 msgstr "No competition papers published for this category"
 
-msgid "Les sujets et corrigés apparaîtront ici après leur ajout dans l’administration."
-msgstr "Papers and solutions will appear here after they are added in the admin."
+msgid ""
+"Les sujets et corrigés apparaîtront ici après leur ajout dans "
+"l’administration."
+msgstr ""
+"Papers and solutions will appear here after they are added in the admin."
 
 msgid "Visualiser le sujet"
 msgstr "View paper"
@@ -487,7 +522,9 @@ msgstr "Learn at your own pace"
 msgid "Nos formations"
 msgstr "Our courses"
 
-msgid "Des parcours clairs et pratiques pour développer tes connaissances et tes compétences."
+msgid ""
+"Des parcours clairs et pratiques pour développer tes connaissances et tes "
+"compétences."
 msgstr "Clear, practical learning paths to build your knowledge and skills."
 
 msgid "Rechercher une formation"
@@ -613,13 +650,17 @@ msgstr "Choose this plan"
 msgid "Les formules arrivent bientôt"
 msgstr "Plans are coming soon"
 
-msgid "Tu peux déjà profiter des ressources gratuites disponibles sur la plateforme."
+msgid ""
+"Tu peux déjà profiter des ressources gratuites disponibles sur la "
+"plateforme."
 msgstr "You can already use the free resources available on the platform."
 
 msgid "Paiement"
 msgstr "Payment"
 
-msgid "Les paiements en ligne ne sont pas encore activés. Aucun montant ne sera prélevé."
+msgid ""
+"Les paiements en ligne ne sont pas encore activés. Aucun montant ne sera "
+"prélevé."
 msgstr "Online payments are not enabled yet. You will not be charged."
 
 msgid "Retour aux formules"
@@ -693,3 +734,87 @@ msgstr "First name"
 
 msgid "Nom"
 msgstr "Last name"
+
+msgid "Payer par Mobile Money ou carte"
+msgstr "Pay with Mobile Money or card"
+
+msgid "Se connecter pour s’abonner"
+msgstr "Log in to subscribe"
+
+#, python-format
+msgid "Ton abonnement %(plan)s est actif jusqu’au %(date)s."
+msgstr "Your %(plan)s subscription is active until %(date)s."
+
+msgid "Le paiement en ligne sera ouvert très bientôt."
+msgstr "Online payment will open very soon."
+
+#, python-format
+msgid "Le paiement n’a pas pu démarrer : %(error)s"
+msgstr "The payment could not start: %(error)s"
+
+msgid "Paiement en cours"
+msgstr "Payment in progress"
+
+msgid "Paiement en cours de confirmation"
+msgstr "Payment awaiting confirmation"
+
+msgid ""
+"Valide la demande sur ton téléphone si ce n’est pas déjà fait. Ton "
+"abonnement s’activera dès que l’opérateur aura confirmé le paiement."
+msgstr ""
+"Approve the request on your phone if you have not done so yet. Your "
+"subscription will start as soon as the operator confirms the payment."
+
+msgid "Référence :"
+msgstr "Reference:"
+
+msgid "Actualiser"
+msgstr "Refresh"
+
+msgid "Paiement non abouti"
+msgstr "Payment not completed"
+
+msgid "Le paiement n’a pas abouti"
+msgstr "The payment was not completed"
+
+msgid ""
+"Aucun abonnement n’a été activé. Tu peux réessayer ou choisir un autre moyen"
+" de paiement."
+msgstr ""
+"No subscription was activated. You can try again or choose another payment "
+"method."
+
+msgid "Informations légales"
+msgstr "Legal information"
+
+msgid "Dernière mise à jour : 4 décembre 2026"
+msgstr "Last updated: 4 December 2026"
+
+msgid "Mentions légales"
+msgstr "Legal notice"
+
+msgid "Conditions d’utilisation"
+msgstr "Terms of use"
+
+msgid "Politique de confidentialité"
+msgstr "Privacy policy"
+
+msgid "Source :"
+msgstr "Source:"
+
+msgid ""
+"Document retranscrit par un site tiers : vérifie l’énoncé officiel en cas de"
+" doute."
+msgstr ""
+"Document transcribed by a third-party site: check the official paper if in "
+"doubt."
+
+#, python-format
+msgid "%(title)s : sujet PDF gratuit à consulter et télécharger (%(exam)s)."
+msgstr "%(title)s: free PDF exam paper to view and download (%(exam)s)."
+
+#, python-format
+msgid "%(count)s sujet trouvé"
+msgid_plural "%(count)s sujets trouvés"
+msgstr[0] "%(count)s paper found"
+msgstr[1] "%(count)s papers found"

@@ -4,9 +4,11 @@
 {% block content %}
 <section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Choisis ton accès" %}</span><h1>{% translate "Nos abonnements" %}</h1><p>{% translate "Des formules simples pour soutenir ton apprentissage." %}</p></div></section>
 <section class="section container">
+  {% if subscription %}<p class="resource-notice">{% blocktranslate with plan=subscription.plan.name date=subscription.ends_at|date:"d/m/Y" %}Ton abonnement {{ plan }} est actif jusqu’au {{ date }}.{% endblocktranslate %}</p>{% endif %}
+  {% if plans and not payments_enabled %}<p class="resource-notice">{% translate "Le paiement en ligne sera ouvert très bientôt." %}</p>{% endif %}
   {% if plans %}
     <div class="card-grid">{% for plan in plans %}
-      <article class="content-card"><span class="card-kicker">{% blocktranslate with days=plan.duration_days %}{{ days }} jours{% endblocktranslate %}</span><h2>{{ plan.name }}</h2><p>{{ plan.description }}</p><div class="plan-price">{{ plan.price }} <small>XAF</small></div><a class="button button-outline" href="{% url 'accounts:register' %}">{% translate "Choisir cette formule" %}</a></article>
+      <article class="content-card"><span class="card-kicker">{% blocktranslate with days=plan.duration_days %}{{ days }} jours{% endblocktranslate %}</span><h2>{{ plan.name }}</h2><p>{{ plan.description }}</p><div class="plan-price">{{ plan.price }} <small>XAF</small></div>{% if user.is_authenticated %}<form method="post" action="{% url 'payments:checkout' plan.pk %}">{% csrf_token %}<button class="button button-outline" type="submit">{% translate "Payer par Mobile Money ou carte" %}</button></form>{% else %}<a class="button button-outline" href="{% url 'accounts:login' %}?next={{ request.path|urlencode }}">{% translate "Se connecter pour s’abonner" %}</a>{% endif %}</article>
     {% endfor %}</div>
   {% else %}
     <div class="empty-state"><h2>{% translate "Les formules arrivent bientôt" %}</h2><p>{% translate "Tu peux déjà profiter des ressources gratuites disponibles sur la plateforme." %}</p><a class="button" href="{% url 'exams:list' %}">{% translate "Explorer les annales" %}</a></div>

@@ -1,0 +1,75 @@
+# Mise en ligne et configuration de production
+
+Le site est déployé sur Vercel ([vercel.json](../vercel.json)). Chaque déploiement installe les dépendances, applique les migrations, charge les contenus (`seed_bac_d_papers`, `import_banque_sujets`, `seed_study_resources`, `seed_formations`) puis collecte les fichiers statiques. Toutes ces commandes peuvent être relancées sans créer de doublons.
+
+Les variables ci-dessous se règlent dans Vercel › Project › Settings › Environment Variables, puis un nouveau déploiement les applique.
+
+## 1. Base de données (obligatoire)
+
+Sans `DATABASE_URL`, le site utilise SQLite. Sur Vercel, ce fichier n'est pas conservé : comptes, progression et paiements sont perdus. Le journal de build affiche alors l'avertissement `core.W001`.
+
+1. Crée une base PostgreSQL gratuite sur [Neon](https://neon.tech) (région Europe, la plus proche du Tchad).
+2. Copie l'URL de connexion (`postgresql://…`) dans `DATABASE_URL`.
+3. Redéploie : les migrations et les contenus sont créés automatiquement.
+4. Crée le compte administrateur depuis ton poste, avec la même `DATABASE_URL` dans `.env` : `python manage.py createsuperuser`.
+
+## 2. Fichiers téléversés depuis l'admin
+
+Les sujets, ressources et formations intégrés au dépôt (`static/`) n'en ont pas besoin. Les fichiers ajoutés plus tard dans l'admin (PDF, couvertures, photos de profil) doivent aller dans un stockage S3 compatible, sinon ils disparaissent (avertissement `core.W002`). Avec Cloudflare R2 (10 Go gratuits) :
+
+| Variable | Valeur |
+| --- | --- |
+| `AWS_STORAGE_BUCKET_NAME` | nom du bucket |
+| `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY` | jeton d'API R2 |
+| `AWS_S3_ENDPOINT_URL` | `https://<id-compte>.r2.cloudflarestorage.com` |
+| `AWS_S3_CUSTOM_DOMAIN` | domaine public du bucket (ex. `fichiers.tchadexam.com`) |
+
+## 3. Paiement CinetPay
+
+1. Ouvre un compte marchand sur [cinetpay.com](https://cinetpay.com) et vérifie que les moyens de paiement du Tchad (Airtel Money, Moov Money) et la devise XAF sont activés pour ton compte.
+2. Renseigne `CINETPAY_API_KEY`, `CINETPAY_SITE_ID` et `CINETPAY_SECRET_KEY`.
+3. Crée les formules dans l'admin (Paiements › Plans) : nom, prix en XAF (multiple de 5), durée.
+4. Fais un paiement test avec un petit montant.
+
+Déroulé : l'élève connecté choisit une formule, il est envoyé sur la page CinetPay, puis CinetPay prévient le site (`/abonnements/notification/`). Le site relit toujours le statut auprès de CinetPay avant d'activer l'abonnement. Il vérifie aussi le montant et le jeton `x-token`. Un réabonnement prolonge l'abonnement en cours. Les transactions et abonnements se consultent dans l'admin.
+
+Tant que les clés ne sont pas définies, la page des formules indique que le paiement ouvre bientôt et aucun montant n'est demandé.
+
+> Les abonnements sont activés et enregistrés, mais aucun contenu n'est encore réservé aux abonnés. Il reste à décider ce qui devient payant.
+
+## 4. E-mails
+
+Sans `EMAIL_HOST`, les e-mails (dont « mot de passe oublié ») sont seulement écrits dans les journaux Vercel. Pour les envoyer réellement, renseigne `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD` et `DEFAULT_FROM_EMAIL` (Brevo propose 300 e-mails/jour gratuits).
+
+## 5. Nom de domaine
+
+1. Ajoute le domaine dans Vercel › Project › Domains et suis les instructions DNS.
+2. Mets à jour `DJANGO_ALLOWED_HOSTS` (ex. `tchadexam.com,www.tchadexam.com,.vercel.app`) et `DJANGO_CSRF_TRUSTED_ORIGINS` (ex. `https://tchadexam.com,https://www.tchadexam.com`).
+3. Déclare le site dans Google Search Console avec le plan du site `https://<domaine>/sitemap.xml`.
+
+## 6. Mentions légales et suivi
+
+- `LEGAL_PUBLISHER` : nom de l'éditeur (personne ou entreprise) affiché dans les mentions légales.
+- `CONTACT_EMAIL` : adresse de contact affichée dans les pages légales.
+- `SENTRY_DSN` (facultatif) : signale automatiquement les erreurs du site sur [sentry.io](https://sentry.io).
+
+Les textes légaux sont dans `templates/core/`. Fais-les relire avant l'ouverture au public.
+
+## 7. Banque de sujets
+
+Les 165 PDF collectés sont copiés dans `static/papers/banque/` avec leur inventaire. Après une nouvelle collecte dans `Sujets/` :
+
+```powershell
+python manage.py import_banque_sujets --sync
+```
+
+Cette commande recopie les fichiers puis les importe. Il faut ensuite commiter `static/papers/banque/`. Les sujets marqués « non vérifié » dans l'inventaire sont importés sans être publiés : relis-les dans l'admin (Examens › Sujets d'examen) et coche « publié ».
+
+## Vérifications
+
+```powershell
+python manage.py check --deploy --settings=config.settings.prod
+pytest
+```
+
+Les SMS/WhatsApp et les tâches Celery ne tournent pas sur Vercel (pas de worker). Ils nécessiteraient un hébergement séparé avec Redis.

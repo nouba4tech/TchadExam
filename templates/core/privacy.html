@@ -1,0 +1,22 @@
+{% extends "core/legal_base.html" %}
+{% load i18n %}
+{% block legal_title %}{% translate "Politique de confidentialité" %}{% endblock %}
+{% block legal_heading %}{% translate "Politique de confidentialité" %}{% endblock %}
+{% block legal_body %}
+<h2>Données collectées</h2>
+<ul>
+  <li>À l’inscription : nom d’utilisateur, adresse e-mail, mot de passe (stocké chiffré), et si tu les renseignes, ton nom, ton téléphone et ta photo.</li>
+  <li>Pendant l’utilisation : formations suivies, progression, résultats aux quiz, favoris.</li>
+  <li>Lors d’un paiement : formule choisie, montant, référence et statut de la transaction. Les informations de paiement elles-mêmes sont saisies chez CinetPay.</li>
+</ul>
+<h2>Utilisation</h2>
+<p>Ces données servent uniquement à faire fonctionner ton compte, suivre ta progression, activer ton abonnement et te contacter au sujet de ton compte. Elles ne sont ni vendues ni louées.</p>
+<h2>Destinataires</h2>
+<p>Seuls l’équipe {{ SITE_NAME }} et ses prestataires techniques (hébergement, base de données, envoi d’e-mails, paiement) y ont accès, dans la limite de leur mission.</p>
+<h2>Durée de conservation</h2>
+<p>Les données du compte sont conservées tant que le compte existe. Les traces de paiement sont gardées le temps requis par les obligations comptables.</p>
+<h2>Tes droits</h2>
+<p>Conformément à la législation tchadienne sur la protection des données à caractère personnel, tu peux demander l’accès, la rectification ou la suppression de tes données, en nous écrivant.</p>
+<h2>Cookies</h2>
+<p>Le site utilise uniquement les cookies nécessaires à son fonctionnement : session de connexion, protection contre les requêtes frauduleuses (CSRF) et choix de la langue. Aucun cookie publicitaire n’est déposé.</p>
+{% endblock %}

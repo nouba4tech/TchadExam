@@ -1,0 +1,16 @@
+{% extends "core/legal_base.html" %}
+{% load i18n %}
+{% block legal_title %}{% translate "Mentions légales" %}{% endblock %}
+{% block legal_heading %}{% translate "Mentions légales" %}{% endblock %}
+{% block legal_body %}
+<h2>Éditeur du site</h2>
+<p>Le site {{ SITE_NAME }} est édité par {{ publisher }}{% if contact_email %}, joignable à l’adresse <a href="mailto:{{ contact_email }}">{{ contact_email }}</a>{% endif %}.</p>
+<h2>Hébergement</h2>
+<p>Le site est hébergé par {{ hosting }}.</p>
+<h2>Contenus et sources</h2>
+<p>Les sujets d’examen proposés sont des documents publics d’examens nationaux. Une partie provient de retranscriptions publiées par des sites tiers, dont la source est indiquée sur la page de chaque sujet. Ces retranscriptions ne sont pas des documents officiels de l’ONECS ni du ministère : en cas de doute, l’énoncé officiel fait foi.</p>
+<h2>Signalement et retrait</h2>
+<p>Si tu es titulaire de droits sur un document publié ici et que tu souhaites son retrait ou une correction de l’attribution, écris-nous en précisant le lien de la page concernée. Le document sera examiné et, si la demande est fondée, retiré dans les meilleurs délais.</p>
+<h2>Propriété intellectuelle</h2>
+<p>La présentation du site, son logo et les formations vendues sur la plateforme appartiennent à leur éditeur. Toute reproduction des formations payantes sans autorisation est interdite.</p>
+{% endblock %}

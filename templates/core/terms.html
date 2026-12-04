@@ -1,0 +1,18 @@
+{% extends "core/legal_base.html" %}
+{% load i18n %}
+{% block legal_title %}{% translate "Conditions d’utilisation" %}{% endblock %}
+{% block legal_heading %}{% translate "Conditions d’utilisation" %}{% endblock %}
+{% block legal_body %}
+<h2>Objet</h2>
+<p>{{ SITE_NAME }} met à disposition des annales d’examens, des ressources de révision, des informations sur les concours et des formations. L’utilisation du site implique l’acceptation des présentes conditions.</p>
+<h2>Compte</h2>
+<p>La création d’un compte est gratuite. Tu es responsable de la confidentialité de ton mot de passe et des activités réalisées depuis ton compte. Un compte utilisé de manière abusive peut être suspendu.</p>
+<h2>Abonnements et paiements</h2>
+<p>Les abonnements donnent accès aux contenus indiqués sur la page des formules, pour la durée affichée. Le paiement est traité par notre prestataire CinetPay (Mobile Money ou carte) ; {{ SITE_NAME }} ne reçoit ni ne conserve tes données de carte ou ton code Mobile Money. L’abonnement est activé dès la confirmation du paiement par l’opérateur. Un nouvel achat prolonge l’abonnement en cours. Un contenu numérique dont l’accès a commencé n’est pas remboursable, sauf erreur de facturation ou impossibilité technique d’y accéder de notre fait.</p>
+<h2>Utilisation des contenus</h2>
+<p>Les ressources sont destinées à un usage personnel de révision. Leur revente ou leur republication en masse est interdite. Les sujets proviennent de sources publiques ou de retranscriptions : ils sont fournis tels quels, sans garantie d’exactitude, et ne remplacent pas les documents officiels.</p>
+<h2>Responsabilité</h2>
+<p>{{ SITE_NAME }} s’efforce d’assurer la disponibilité du site mais ne peut garantir un accès sans interruption. Les résultats obtenus aux examens restent de la seule responsabilité du candidat.</p>
+<h2>Modifications</h2>
+<p>Ces conditions peuvent évoluer. La date de dernière mise à jour figure en haut de la page.</p>
+{% endblock %}

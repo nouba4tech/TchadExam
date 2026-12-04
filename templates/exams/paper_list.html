@@ -19,6 +19,7 @@
   </form>
   {% if filter_form.errors %}<div class="form-errors" role="alert">{% translate "Vérifie les filtres sélectionnés." %}</div>{% endif %}
   {% if papers %}
+    <p class="muted">{% blocktranslate count count=total_count %}{{ count }} sujet trouvé{% plural %}{{ count }} sujets trouvés{% endblocktranslate %}</p>
     {% regroup papers by exam.level as level_groups %}
     {% for group in level_groups %}
       <div class="section-heading level-heading">
@@ -52,6 +53,7 @@
         {% endfor %}
       </div>
     {% endfor %}
+    {% include "partials/pagination.html" %}
   {% else %}
     <div class="empty-state">
       <div class="empty-icon">▤</div>

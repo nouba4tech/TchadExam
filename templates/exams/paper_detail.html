@@ -1,6 +1,8 @@
 {% extends "base.html" %}
 {% load i18n static %}
 {% block title %}{{ paper.title }} — {{ SITE_NAME }}{% endblock %}
+{% block og_title %}{{ paper.title }}{% endblock %}
+{% block meta_description %}{% blocktranslate with title=paper.title exam=paper.exam.title %}{{ title }} : sujet PDF gratuit à consulter et télécharger ({{ exam }}).{% endblocktranslate %}{% endblock %}
 {% block content %}
 <section class="section container">
   <a class="back-link" href="{% url 'exams:papers' %}">← {% translate "Tous les sujets" %}</a>
@@ -17,15 +19,16 @@
   </section>
   {% endif %}
   <div class="detail-actions">
-    {% if paper.bundled_file and not paper.file %}
-    <a class="button" href="{% static paper.bundled_file %}" download>{% translate "Télécharger le sujet PDF" %} ↓</a>
-    {% elif paper.file %}
+    {% if paper.file or paper.bundled_file %}
     <a class="button" href="{% url 'exams:download' paper.pk %}">{% translate "Télécharger le sujet PDF" %} ↓</a>
     {% endif %}
-    {% if paper.correction %}<a class="button button-outline" href="{% url 'exams:correction_download' paper.pk %}">{% translate "Télécharger le corrigé" %}</a>{% endif %}
+    {% if paper.correction or paper.bundled_correction %}<a class="button button-outline" href="{% url 'exams:correction_download' paper.pk %}">{% translate "Télécharger le corrigé" %}</a>{% endif %}
   </div>
   {% if paper.file or paper.bundled_file %}
   <p class="muted">{% blocktranslate count count=paper.download_count %}{{ count }} téléchargement{% plural %}{{ count }} téléchargements{% endblocktranslate %}</p>
+  {% endif %}
+  {% if paper.source_url %}
+  <p class="muted">{% translate "Source :" %} <a href="{{ paper.source_url }}" rel="noopener nofollow" target="_blank">{{ paper.source_url|cut:"https://"|truncatechars:60 }}</a>. {% translate "Document retranscrit par un site tiers : vérifie l’énoncé officiel en cas de doute." %}</p>
   {% endif %}
   {% if suggested_courses %}
   <h2 class="subheading">{% translate "Pour aller plus loin le jour de l'examen" %}</h2>

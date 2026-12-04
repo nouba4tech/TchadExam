@@ -3,6 +3,7 @@ import re
 from textwrap import wrap
 from types import SimpleNamespace
 
+from django.core.paginator import Paginator
 from django.http import FileResponse, Http404, HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.template.loader import render_to_string
@@ -14,6 +15,7 @@ from .forms import ExamArchiveFilterForm, ExamFilterForm, StudyResourceFilterFor
 from .models import Exam, ExamPaper, StudyResource
 from .services import increment_download_count
 
+PAPERS_PER_PAGE = 30
 SUGGESTED_COURSE_SLUGS = ["art-oratoire", "ia-au-quotidien", "prompt-engineering"]
 
 
@@ -124,12 +126,20 @@ def paper_list(request):
             papers = papers.filter(exam=filters["exam"])
 
     external_papers = []
+    # Les sujets déjà importés dans la banque remplacent les liens externes.
+    imported_bac_d = set(
+        ExamPaper.objects.filter(
+            is_published=True, exam__is_published=True, exam__series__name="D"
+        ).values_list("subject__slug", "exam__year")
+    )
     if not filters.get("exam"):
         level_matches = not filters.get("level") or filters["level"].name == "Terminale"
         series_matches = not filters.get("series") or filters["series"].name == "D"
         subject_slug = filters["subject"].slug if filters.get("subject") else None
         if level_matches and series_matches and subject_slug in (None, "mathematiques"):
             for year, source_url in PUBLIC_BAC_D_TEXT_SOURCES.items():
+                if ("mathematiques", year) in imported_bac_d:
+                    continue
                 title = f"Sujet de mathématiques — Bac D Tchad {year}"
                 if filters.get("year") and filters["year"] != year:
                     continue
@@ -158,6 +168,9 @@ def paper_list(request):
                 if subject_slug not in (None, subject_code):
                     continue
                 for year, source in catalog["papers"].items():
+                    db_slug = "biologie-svt" if subject_code == "biologie" else subject_code
+                    if (db_slug, year) in imported_bac_d:
+                        continue
                     title = f"Sujet de {catalog['subject_name']} — Bac D Tchad {year}"
                     if filters.get("year") and filters["year"] != year:
                         continue
@@ -192,7 +205,12 @@ def paper_list(request):
             paper.subject.name,
         )
     )
-    return render(request, "exams/paper_list.html", {"papers": papers, "filter_form": filter_form})
+    page_obj = Paginator(papers, PAPERS_PER_PAGE).get_page(request.GET.get("page"))
+    return render(
+        request,
+        "exams/paper_list.html",
+        {"papers": page_obj.object_list, "page_obj": page_obj, "total_count": len(papers), "filter_form": filter_form},
+    )
 
 
 def paper_detail(request, pk):
@@ -221,6 +239,7 @@ def paper_download(request, pk):
         exam__is_published=True,
     )
     if paper.bundled_file and not paper.file:
+        increment_download_count(paper.pk)
         return redirect(static(paper.bundled_file))
     if not paper.file:
         raise Http404("Aucun fichier n'est publié pour ce sujet.")
@@ -238,8 +257,7 @@ def paper_preview(request, pk):
         exam__is_published=True,
     )
     if paper.bundled_file and not paper.file:
-        filename = paper.bundled_file.rsplit("/", 1)[-1]
-        response = redirect(static(f"papers/{filename}"))
+        response = redirect(static(paper.bundled_file))
         response["X-Frame-Options"] = "SAMEORIGIN"
         return response
     if not paper.file:
@@ -262,6 +280,8 @@ def paper_correction_download(request, pk):
         is_published=True,
         exam__is_published=True,
     )
+    if paper.bundled_correction and not paper.correction:
+        return redirect(static(paper.bundled_correction))
     if not paper.correction:
         raise Http404("Aucun corrigé n'est publié pour ce sujet.")
     filename = paper.correction.name.rsplit("/", 1)[-1]

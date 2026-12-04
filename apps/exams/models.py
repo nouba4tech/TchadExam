@@ -40,6 +40,13 @@ class ExamPaper(TimeStampedModel):
     correction = models.FileField(
         "corrigé PDF", upload_to="corrections/%Y/", blank=True, validators=[validate_upload(30)]
     )
+    bundled_correction = models.CharField(
+        "corrigé statique",
+        max_length=255,
+        blank=True,
+        help_text="Chemin relatif sous static/, pour un corrigé intégré au déploiement.",
+    )
+    source_url = models.URLField("lien vers la source", blank=True)
     download_count = models.PositiveIntegerField("téléchargements", default=0)
     is_published = models.BooleanField("publié", default=False)
 

@@ -12,6 +12,11 @@
       <a href="{% url 'courses:list' %}">{% translate "Formations" %}</a>
       <a href="/api/v1/">{% translate "API développeurs" %}</a>
     </div>
+    <div class="footer-links footer-legal">
+      <a href="{% url 'core:legal' %}">{% translate "Mentions légales" %}</a>
+      <a href="{% url 'core:terms' %}">{% translate "Conditions d’utilisation" %}</a>
+      <a href="{% url 'core:privacy' %}">{% translate "Politique de confidentialité" %}</a>
+    </div>
     <p class="copyright">© {% now "Y" %} TchadExam. {% translate "Apprendre ouvre des portes." %}</p>
   </div>
 </footer>

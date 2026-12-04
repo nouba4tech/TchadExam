@@ -21,6 +21,7 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    "django.contrib.sitemaps",
     "rest_framework",
     "django_filters",
     "apps.core",
@@ -120,6 +121,9 @@ LOGIN_URL = "accounts:login"
 LOGIN_REDIRECT_URL = "accounts:profile"
 LOGOUT_REDIRECT_URL = "home"
 SITE_NAME = os.getenv("SITE_NAME", "TchadExam")
+# Identité affichée dans les mentions légales (à compléter avant l'ouverture).
+LEGAL_PUBLISHER = os.getenv("LEGAL_PUBLISHER", "TchadExam")
+CONTACT_EMAIL = os.getenv("CONTACT_EMAIL", "").strip()
 
 EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
 EMAIL_HOST = os.getenv("EMAIL_HOST", "")
@@ -138,3 +142,11 @@ REST_FRAMEWORK = {
     "DEFAULT_PAGINATION_CLASS": "apps.api.pagination.StandardResultsSetPagination",
     "PAGE_SIZE": 20,
 }
+
+# --- Paiements -------------------------------------------------------------------
+PAYMENT_PROVIDER = os.getenv("PAYMENT_PROVIDER", "apps.payments.providers.cinetpay.CinetPayProvider")
+CINETPAY_API_KEY = os.getenv("CINETPAY_API_KEY", "").strip()
+CINETPAY_SITE_ID = os.getenv("CINETPAY_SITE_ID", "").strip()
+CINETPAY_SECRET_KEY = os.getenv("CINETPAY_SECRET_KEY", "").strip()
+CINETPAY_CURRENCY = os.getenv("CINETPAY_CURRENCY", "XAF")
+CINETPAY_CHANNELS = os.getenv("CINETPAY_CHANNELS", "ALL")

@@ -21,6 +21,15 @@ class Subscription(TimeStampedModel):
     starts_at = models.DateTimeField("commence le")
     ends_at = models.DateTimeField("se termine le")
     is_active = models.BooleanField("actif", default=False)
+    transaction = models.OneToOneField(
+        "Transaction", on_delete=models.SET_NULL, null=True, blank=True, related_name="subscription"
+    )
+
+    class Meta:
+        ordering = ["-ends_at"]
+
+    def __str__(self):
+        return f"{self.user} — {self.plan} (jusqu'au {self.ends_at:%d/%m/%Y})"
 
 
 class Transaction(TimeStampedModel):
@@ -33,8 +42,12 @@ class Transaction(TimeStampedModel):
     plan = models.ForeignKey(Plan, on_delete=models.PROTECT, related_name="transactions")
     amount = models.DecimalField("montant (XAF)", max_digits=10, decimal_places=0)
     provider = models.CharField("prestataire", max_length=40)
-    provider_reference = models.CharField("référence prestataire", max_length=120, blank=True)
+    provider_reference = models.CharField("référence prestataire", max_length=120, blank=True, db_index=True)
     status = models.CharField("statut", max_length=12, choices=Status.choices, default=Status.PENDING)
+    paid_at = models.DateTimeField("payée le", null=True, blank=True)
 
     class Meta:
         ordering = ["-created_at"]
+
+    def __str__(self):
+        return f"{self.provider_reference or self.pk} — {self.amount} XAF ({self.get_status_display()})"

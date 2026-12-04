@@ -1,3 +1,4 @@
+#
 msgid ""
 msgstr ""
 "Language: ar\n"
@@ -79,8 +80,12 @@ msgstr "كل نجاح يبدأ بـ"
 msgid "une bonne préparation."
 msgstr "الاستعداد الجيد."
 
-msgid "Retrouve les annales, prépare les concours et développe tes compétences avec des formations pensées pour toi."
-msgstr "اكتشف مواضيع الامتحانات السابقة، واستعد للمسابقات، وطوّر مهاراتك بدورات صُممت من أجلك."
+msgid ""
+"Retrouve les annales, prépare les concours et développe tes compétences avec"
+" des formations pensées pour toi."
+msgstr ""
+"اكتشف مواضيع الامتحانات السابقة، واستعد للمسابقات، وطوّر مهاراتك بدورات "
+"صُممت من أجلك."
 
 msgid "Explorer les annales"
 msgstr "استكشف مواضيع الامتحانات"
@@ -130,7 +135,9 @@ msgstr "عرض المواضيع"
 msgid "Les annales arrivent bientôt"
 msgstr "مواضيع الامتحانات ستتوفر قريبًا"
 
-msgid "Les sujets publiés apparaîtront ici. En attendant, découvre les formations disponibles."
+msgid ""
+"Les sujets publiés apparaîtront ici. En attendant, découvre les formations "
+"disponibles."
 msgstr "ستظهر المواضيع المنشورة هنا. في هذه الأثناء، اكتشف الدورات المتاحة."
 
 msgid "Voir les formations"
@@ -172,7 +179,8 @@ msgstr "هل أنت مستعد للبدء؟"
 msgid "Fais de cette année ton année."
 msgstr "اجعل هذا العام عام نجاحك."
 
-msgid "Crée ton compte pour sauvegarder tes ressources et suivre ta progression."
+msgid ""
+"Crée ton compte pour sauvegarder tes ressources et suivre ta progression."
 msgstr "أنشئ حسابًا لحفظ الموارد ومتابعة تقدمك."
 
 msgid "Mon espace"
@@ -187,7 +195,9 @@ msgstr "استعد لامتحاناتك"
 msgid "Annales & sujets"
 msgstr "الامتحانات السابقة والمواضيع"
 
-msgid "Entraîne-toi avec les sujets des années précédentes et aborde tes examens avec confiance."
+msgid ""
+"Entraîne-toi avec les sujets des années précédentes et aborde tes examens "
+"avec confiance."
 msgstr "تدرّب على مواضيع السنوات السابقة وأقبل على امتحاناتك بثقة."
 
 msgid "Rechercher"
@@ -214,8 +224,12 @@ msgstr "موارد المراجعة"
 msgid "Anciens sujets par niveau"
 msgstr "مواضيع الامتحانات السابقة حسب المستوى"
 
-msgid "Filtre les annales par niveau, série, matière ou année pour retrouver rapidement un sujet."
-msgstr "صفِّ مواضيع الامتحانات حسب المستوى أو الشعبة أو المادة أو السنة للعثور عليها بسرعة."
+msgid ""
+"Filtre les annales par niveau, série, matière ou année pour retrouver "
+"rapidement un sujet."
+msgstr ""
+"صفِّ مواضيع الامتحانات حسب المستوى أو الشعبة أو المادة أو السنة للعثور عليها"
+" بسرعة."
 
 msgid "Recherche"
 msgstr "بحث"
@@ -268,13 +282,18 @@ msgstr "معاينة موضوع الامتحان"
 msgid "Aperçu"
 msgstr "معاينة"
 
-msgid "Choisis « Aperçu » pour consulter le PDF avant de décider de le télécharger."
+msgid ""
+"Choisis « Aperçu » pour consulter le PDF avant de décider de le télécharger."
 msgstr "اختر « معاينة » للاطلاع على ملف PDF قبل أن تقرر تنزيله."
 
-msgid "Tu peux parcourir le sujet dans l’aperçu, puis le télécharger si tu le souhaites."
+msgid ""
+"Tu peux parcourir le sujet dans l’aperçu, puis le télécharger si tu le "
+"souhaites."
 msgstr "يمكنك تصفح موضوع الامتحان في المعاينة ثم تنزيله إذا رغبت."
 
-msgid "Transcription textuelle à consulter sur le site source ; le PDF original n’est pas hébergé ici."
+msgid ""
+"Transcription textuelle à consulter sur le site source ; le PDF original "
+"n’est pas hébergé ici."
 msgstr "نسخة نصية متاحة على الموقع المصدر؛ ملف PDF الأصلي غير مستضاف هنا."
 
 msgid "Détails"
@@ -286,8 +305,12 @@ msgstr "عرض في المصدر"
 msgid "Version consultable à la source"
 msgstr "نسخة متاحة في المصدر"
 
-msgid "Cette page externe présente une transcription textuelle ; aucun PDF original n'est hébergé sur TchadExam."
-msgstr "تعرض هذه الصفحة الخارجية تفريغًا نصيًا؛ ولا توجد نسخة PDF أصلية مستضافة على TchadExam."
+msgid ""
+"Cette page externe présente une transcription textuelle ; aucun PDF original"
+" n'est hébergé sur TchadExam."
+msgstr ""
+"تعرض هذه الصفحة الخارجية تفريغًا نصيًا؛ ولا توجد نسخة PDF أصلية مستضافة على "
+"TchadExam."
 
 msgid "Voir le corrigé"
 msgstr "عرض الحل"
@@ -325,8 +348,13 @@ msgstr "العنوان أو اسم الملف أو المجموعة"
 msgid "Type de document"
 msgstr "نوع المستند"
 
-msgid "Le document est référencé au catalogue, mais son PDF n’est pas publié. Il ne peut être mis à disposition qu’après confirmation de l’autorisation de diffusion."
-msgstr "هذا المستند مُدرج في الفهرس، لكن ملف PDF غير منشور. لا يمكن إتاحته إلا بعد التحقق من الإذن بالتوزيع."
+msgid ""
+"Le document est référencé au catalogue, mais son PDF n’est pas publié. Il ne"
+" peut être mis à disposition qu’après confirmation de l’autorisation de "
+"diffusion."
+msgstr ""
+"هذا المستند مُدرج في الفهرس، لكن ملف PDF غير منشور. لا يمكن إتاحته إلا بعد "
+"التحقق من الإذن بالتوزيع."
 
 msgid "Collection"
 msgstr "المجموعة"
@@ -394,7 +422,9 @@ msgstr "اعثر على المواضيع والحلول مصنفة حسب الف
 msgid "Aucun sujet de concours publié pour cette catégorie"
 msgstr "لا توجد مواضيع مسابقات منشورة لهذه الفئة"
 
-msgid "Les sujets et corrigés apparaîtront ici après leur ajout dans l’administration."
+msgid ""
+"Les sujets et corrigés apparaîtront ici après leur ajout dans "
+"l’administration."
 msgstr "ستظهر المواضيع والحلول هنا بعد إضافتها في لوحة الإدارة."
 
 msgid "Visualiser le sujet"
@@ -493,7 +523,9 @@ msgstr "اعثر على مواضيع الامتحانات التي حفظتها.
 msgid "Nos formations"
 msgstr "دوراتنا"
 
-msgid "Des parcours clairs et pratiques pour développer tes connaissances et tes compétences."
+msgid ""
+"Des parcours clairs et pratiques pour développer tes connaissances et tes "
+"compétences."
 msgstr "مسارات واضحة وعملية لتطوير معارفك ومهاراتك."
 
 msgid "Rechercher une formation"
@@ -619,13 +651,17 @@ msgstr "اختيار هذه الباقة"
 msgid "Les formules arrivent bientôt"
 msgstr "الباقات ستتوفر قريبًا"
 
-msgid "Tu peux déjà profiter des ressources gratuites disponibles sur la plateforme."
+msgid ""
+"Tu peux déjà profiter des ressources gratuites disponibles sur la "
+"plateforme."
 msgstr "يمكنك الاستفادة الآن من الموارد المجانية المتاحة على المنصة."
 
 msgid "Paiement"
 msgstr "الدفع"
 
-msgid "Les paiements en ligne ne sont pas encore activés. Aucun montant ne sera prélevé."
+msgid ""
+"Les paiements en ligne ne sont pas encore activés. Aucun montant ne sera "
+"prélevé."
 msgstr "الدفع عبر الإنترنت غير متاح حاليًا. لن يتم خصم أي مبلغ."
 
 msgid "Retour aux formules"
@@ -696,3 +732,88 @@ msgstr "الاسم الأول"
 
 msgid "Nom"
 msgstr "اسم العائلة"
+
+msgid "Payer par Mobile Money ou carte"
+msgstr "ادفع عبر الهاتف المحمول أو بالبطاقة"
+
+msgid "Se connecter pour s’abonner"
+msgstr "سجّل الدخول للاشتراك"
+
+#, python-format
+msgid "Ton abonnement %(plan)s est actif jusqu’au %(date)s."
+msgstr "اشتراكك %(plan)s ساري حتى %(date)s."
+
+msgid "Le paiement en ligne sera ouvert très bientôt."
+msgstr "سيُفتح الدفع الإلكتروني قريبًا جدًا."
+
+#, python-format
+msgid "Le paiement n’a pas pu démarrer : %(error)s"
+msgstr "تعذّر بدء الدفع: %(error)s"
+
+msgid "Paiement en cours"
+msgstr "الدفع قيد المعالجة"
+
+msgid "Paiement en cours de confirmation"
+msgstr "الدفع في انتظار التأكيد"
+
+msgid ""
+"Valide la demande sur ton téléphone si ce n’est pas déjà fait. Ton "
+"abonnement s’activera dès que l’opérateur aura confirmé le paiement."
+msgstr ""
+"وافق على الطلب في هاتفك إن لم تفعل بعد. سيتم تفعيل اشتراكك فور تأكيد المشغّل"
+" للدفع."
+
+msgid "Référence :"
+msgstr "المرجع:"
+
+msgid "Actualiser"
+msgstr "تحديث"
+
+msgid "Paiement non abouti"
+msgstr "لم يكتمل الدفع"
+
+msgid "Le paiement n’a pas abouti"
+msgstr "لم يكتمل الدفع"
+
+msgid ""
+"Aucun abonnement n’a été activé. Tu peux réessayer ou choisir un autre moyen"
+" de paiement."
+msgstr ""
+"لم يتم تفعيل أي اشتراك. يمكنك المحاولة مجددًا أو اختيار وسيلة دفع أخرى."
+
+msgid "Informations légales"
+msgstr "معلومات قانونية"
+
+msgid "Dernière mise à jour : 4 décembre 2026"
+msgstr "آخر تحديث: 4 ديسمبر 2026"
+
+msgid "Mentions légales"
+msgstr "الإشعار القانوني"
+
+msgid "Conditions d’utilisation"
+msgstr "شروط الاستخدام"
+
+msgid "Politique de confidentialité"
+msgstr "سياسة الخصوصية"
+
+msgid "Source :"
+msgstr "المصدر:"
+
+msgid ""
+"Document retranscrit par un site tiers : vérifie l’énoncé officiel en cas de"
+" doute."
+msgstr "وثيقة منقولة من موقع آخر: راجع النص الرسمي عند الشك."
+
+#, python-format
+msgid "%(title)s : sujet PDF gratuit à consulter et télécharger (%(exam)s)."
+msgstr "%(title)s: موضوع امتحان PDF مجاني للاطلاع والتنزيل (%(exam)s)."
+
+#, python-format
+msgid "%(count)s sujet trouvé"
+msgid_plural "%(count)s sujets trouvés"
+msgstr[0] "تم العثور على %(count)s مواضيع"
+msgstr[1] "تم العثور على %(count)s موضوع"
+msgstr[2] "تم العثور على %(count)s مواضيع"
+msgstr[3] "تم العثور على %(count)s مواضيع"
+msgstr[4] "تم العثور على %(count)s مواضيع"
+msgstr[5] "تم العثور على %(count)s مواضيع"

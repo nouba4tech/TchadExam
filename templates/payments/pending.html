@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Paiement en cours" %} — {{ SITE_NAME }}{% endblock %}
+{% block content %}<section class="section container empty-state"><span class="eyebrow">{% translate "Paiement" %}</span><h1>{% translate "Paiement en cours de confirmation" %}</h1><p>{% translate "Valide la demande sur ton téléphone si ce n’est pas déjà fait. Ton abonnement s’activera dès que l’opérateur aura confirmé le paiement." %}</p><p class="muted">{% translate "Référence :" %} {{ transaction.provider_reference }}</p><a class="button" href="{{ request.path }}">{% translate "Actualiser" %}</a></section>{% endblock %}
