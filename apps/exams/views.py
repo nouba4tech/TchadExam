@@ -14,6 +14,7 @@ from apps.courses.models import Course
 from .forms import ExamArchiveFilterForm, ExamFilterForm, StudyResourceFilterForm
 from .models import Exam, ExamPaper, StudyResource
 from .services import increment_download_count
+from apps.payments.access import has_premium_access, premium_required_response
 
 PAPERS_PER_PAGE = 30
 SUGGESTED_COURSE_SLUGS = ["art-oratoire", "ia-au-quotidien", "prompt-engineering"]
@@ -280,6 +281,8 @@ def paper_correction_download(request, pk):
         is_published=True,
         exam__is_published=True,
     )
+    if paper.correction_is_premium and not has_premium_access(request.user):
+        return premium_required_response(request)
     if paper.bundled_correction and not paper.correction:
         return redirect(static(paper.bundled_correction))
     if not paper.correction:
@@ -412,6 +415,8 @@ def resource_download(request, pk):
         pk=pk,
         is_published=True,
     )
+    if resource.is_premium and not has_premium_access(request.user):
+        return premium_required_response(request)
     if resource.bundled_file and not resource.file:
         return redirect(static(resource.bundled_file))
     if not resource.file:
@@ -422,6 +427,8 @@ def resource_download(request, pk):
 
 def resource_preview(request, pk):
     resource = get_object_or_404(StudyResource, pk=pk, is_published=True)
+    if resource.is_premium and not has_premium_access(request.user):
+        return premium_required_response(request)
     if resource.bundled_file and not resource.file:
         return redirect(static(resource.bundled_file))
     if not resource.file:

@@ -818,3 +818,19 @@ msgid "%(count)s sujet trouvé"
 msgid_plural "%(count)s sujets trouvés"
 msgstr[0] "%(count)s paper found"
 msgstr[1] "%(count)s papers found"
+
+msgid ""
+"Ce contenu est réservé aux abonnés. Choisis une formule pour y accéder."
+msgstr "This content is for subscribers. Choose a plan to access it."
+
+msgid "Corrigé réservé aux abonnés"
+msgstr "Answer key for subscribers"
+
+msgid "Ce document est réservé aux abonnés."
+msgstr "This document is for subscribers."
+
+msgid "Voir les abonnements"
+msgstr "See subscriptions"
+
+msgid "Réservé aux abonnés"
+msgstr "Subscribers only"

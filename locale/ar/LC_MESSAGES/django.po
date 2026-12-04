@@ -817,3 +817,19 @@ msgstr[2] "تم العثور على %(count)s مواضيع"
 msgstr[3] "تم العثور على %(count)s مواضيع"
 msgstr[4] "تم العثور على %(count)s مواضيع"
 msgstr[5] "تم العثور على %(count)s مواضيع"
+
+msgid ""
+"Ce contenu est réservé aux abonnés. Choisis une formule pour y accéder."
+msgstr "هذا المحتوى مخصص للمشتركين. اختر باقة للوصول إليه."
+
+msgid "Corrigé réservé aux abonnés"
+msgstr "التصحيح مخصص للمشتركين"
+
+msgid "Ce document est réservé aux abonnés."
+msgstr "هذه الوثيقة مخصصة للمشتركين."
+
+msgid "Voir les abonnements"
+msgstr "عرض الاشتراكات"
+
+msgid "Réservé aux abonnés"
+msgstr "للمشتركين فقط"

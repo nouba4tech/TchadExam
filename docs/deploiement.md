@@ -35,7 +35,16 @@ Déroulé : l'élève connecté choisit une formule, il est envoyé sur la page 
 
 Tant que les clés ne sont pas définies, la page des formules indique que le paiement ouvre bientôt et aucun montant n'est demandé.
 
-> Les abonnements sont activés et enregistrés, mais aucun contenu n'est encore réservé aux abonnés. Il reste à décider ce qui devient payant.
+### Contenus réservés aux abonnés
+
+Rien n'est payant par défaut. Dans l'admin :
+
+- **Sujets d'examen** : coche « corrigé réservé aux abonnés », ou sélectionne plusieurs sujets et utilise l'action « Réserver le corrigé aux abonnés ». Le sujet reste gratuit, seul le corrigé est verrouillé.
+- **Ressources documentaires** : coche « réservé aux abonnés » directement dans la liste. La fiche reste visible (utile pour Google), mais l'aperçu et le téléchargement sont verrouillés.
+
+Les visiteurs sans abonnement actif sont renvoyés vers la page des formules. Les membres de l'équipe (`is_staff`) y ont toujours accès.
+
+> Limite : un PDF intégré au dépôt (`static/`) reste accessible à quiconque connaît son adresse exacte. Pour un contenu payant réellement protégé, téléverse le fichier dans l'admin (champ « corrigé PDF » ou « document PDF ») avec un bucket privé (`AWS_QUERYSTRING_AUTH=true`) plutôt que de l'intégrer au dépôt.
 
 ## 4. E-mails
 

@@ -47,6 +47,11 @@ class ExamPaper(TimeStampedModel):
         help_text="Chemin relatif sous static/, pour un corrigé intégré au déploiement.",
     )
     source_url = models.URLField("lien vers la source", blank=True)
+    correction_is_premium = models.BooleanField(
+        "corrigé réservé aux abonnés",
+        default=False,
+        help_text="Le sujet reste gratuit ; seul le corrigé demande un abonnement actif.",
+    )
     download_count = models.PositiveIntegerField("téléchargements", default=0)
     is_published = models.BooleanField("publié", default=False)
 
@@ -101,6 +106,11 @@ class StudyResource(TimeStampedModel):
     source_url = models.URLField("lien vers la source", blank=True)
     external_pdf_url = models.URLField("lien direct vers le sujet PDF", blank=True)
     is_published = models.BooleanField("visible dans le catalogue", default=False)
+    is_premium = models.BooleanField(
+        "réservé aux abonnés",
+        default=False,
+        help_text="La fiche reste visible ; l’aperçu et le téléchargement demandent un abonnement actif.",
+    )
 
     class Meta:
         ordering = ["subject__name", "level__order", "title"]

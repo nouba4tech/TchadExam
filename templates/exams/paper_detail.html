@@ -22,7 +22,7 @@
     {% if paper.file or paper.bundled_file %}
     <a class="button" href="{% url 'exams:download' paper.pk %}">{% translate "Télécharger le sujet PDF" %} ↓</a>
     {% endif %}
-    {% if paper.correction or paper.bundled_correction %}<a class="button button-outline" href="{% url 'exams:correction_download' paper.pk %}">{% translate "Télécharger le corrigé" %}</a>{% endif %}
+    {% if paper.correction or paper.bundled_correction %}{% if paper.correction_is_premium and not has_premium_access %}<a class="button button-outline" href="{% url 'payments:plans' %}">🔒 {% translate "Corrigé réservé aux abonnés" %}</a>{% else %}<a class="button button-outline" href="{% url 'exams:correction_download' paper.pk %}">{% translate "Télécharger le corrigé" %}</a>{% endif %}{% endif %}
   </div>
   {% if paper.file or paper.bundled_file %}
   <p class="muted">{% blocktranslate count count=paper.download_count %}{{ count }} téléchargement{% plural %}{{ count }} téléchargements{% endblocktranslate %}</p>
