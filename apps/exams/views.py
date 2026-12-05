@@ -246,16 +246,18 @@ def correction(request, pk):
             user=request.user, paper__in=paper.sibling_papers(), status=CorrectionPurchase.Status.PENDING
         ).first()
     preview_lines = [line for line in paper.correction_text.splitlines() if line.strip()][:2]
+    online_enabled = get_provider().is_configured
     response = render(
         request,
         "exams/correction_locked.html",
         {
             "paper": paper,
             "price": settings.CORRECTION_PRICE,
-            "accounts": MobileMoneyAccount.objects.filter(is_active=True),
+            # Paiement automatique actif : pas de transfert manuel (aucun contact élève/propriétaire).
+            "accounts": MobileMoneyAccount.objects.none() if online_enabled else MobileMoneyAccount.objects.filter(is_active=True),
             "form": ManualPaymentForm(),
             "pending": pending,
-            "online_enabled": get_provider().is_configured,
+            "online_enabled": online_enabled,
             "preview_html": mark_safe(render_correction("\n\n".join(preview_lines))),
         },
     )

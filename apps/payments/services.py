@@ -85,7 +85,16 @@ def confirm_correction_purchase(purchase, provider):
             else:
                 locked.status = CorrectionPurchase.Status.FAILED
             locked.save(update_fields=["status", "validated_at", "updated_at"])
+            changed = True
+        else:
+            changed = False
     purchase.refresh_from_db()
+    if changed:
+        # Paiement automatique : le propriétaire est prévenu, l'élève aussi, sans intervention.
+        succeeded = purchase.status == CorrectionPurchase.Status.SUCCEEDED
+        alert_online_payment(purchase, succeeded)
+        if succeeded:
+            _notify_buyer(purchase, accepted=True)
     return purchase.status
 
 
@@ -130,6 +139,28 @@ def _notify_buyer(purchase, accepted):
             "Vérifie la référence reçue par SMS et refais la demande."
         )
     send_mail(subject, body, None, [purchase.user.email], fail_silently=True)
+
+
+def alert_online_payment(purchase, succeeded):
+    """E-mail au propriétaire après un paiement en ligne (réussi ou échoué)."""
+    from django.conf import settings
+    from django.core.mail import send_mail
+
+    if not settings.PAYMENT_ALERT_EMAIL:
+        return
+    state = "réussi" if succeeded else "échoué"
+    send_mail(
+        f"Paiement {state} : {purchase.amount} F — {purchase.reference}",
+        (
+            f"Paiement {state}.\nÉlève : {purchase.user} ({purchase.user.email})\n"
+            f"Montant : {purchase.amount} F\nCorrigé : {purchase.paper.title}\n"
+            f"Référence : {purchase.reference}\n"
+            + ("Le corrigé a été débloqué automatiquement." if succeeded else "Aucun accès n'a été donné.")
+        ),
+        None,
+        [settings.PAYMENT_ALERT_EMAIL],
+        fail_silently=True,
+    )
 
 
 def alert_new_manual_payment(purchase):

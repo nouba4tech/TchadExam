@@ -158,3 +158,19 @@ def test_formulas_are_kept_for_katex(client, papers, staff):
     content = client.get(correction_url(papers[0])).content.decode()
     assert '<span class="arithmatex">\\(f(x)=e^x\\)</span>' in content
     assert '<div class="arithmatex">\\[' in content
+
+
+def test_online_payment_emails_owner_and_hides_manual_option(client, papers, account, user, settings, mailoutbox):
+    settings.CINETPAY_API_KEY, settings.CINETPAY_SITE_ID, settings.CINETPAY_SECRET_KEY = "k", "1", ""
+    settings.PAYMENT_ALERT_EMAIL = "proprio@example.com"
+    client.force_login(user)
+    page = client.get(correction_url(papers[0])).content
+    assert b"66000000" not in page  # pas de numéro à contacter
+    with mock.patch.object(CinetPayProvider, "_post", return_value={"code": "201", "data": {"payment_url": "https://pay/x"}}):
+        client.post(reverse("payments:buy_correction_online", args=[papers[0].pk]))
+    purchase = CorrectionPurchase.objects.get()
+    with mock.patch.object(CinetPayProvider, "_post", return_value={"code": "00", "data": {"status": "ACCEPTED", "amount": "500"}}):
+        client.post(reverse("payments:notify"), {"cpm_trans_id": purchase.reference})
+        client.post(reverse("payments:notify"), {"cpm_trans_id": purchase.reference})  # pas de double e-mail
+    owner = [m for m in mailoutbox if m.to == ["proprio@example.com"]]
+    assert len(owner) == 1 and "réussi" in owner[0].subject
