@@ -3,7 +3,7 @@
 {% block title %}{% translate "Mes favoris" %} — {{ SITE_NAME }}{% endblock %}
 {% block content %}
 <section class="section container">
-  <span class="eyebrow">{% translate "Mon espace" %}</span><h1>{% translate "Mes favoris" %}</h1>
+  <span class="eyebrow">{% translate "Mon espace" %}</span><h1 class="title-with-icon"><span class="title-icon">{% icon "heart" 28 %}</span><span>{% translate "Mes favoris" %}</span></h1>
   <p class="section-lead">{% translate "Les sujets enregistrés pour les retrouver facilement." %}</p>
   {% if favorites %}
     <div class="list-stack">

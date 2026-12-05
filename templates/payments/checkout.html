@@ -1,4 +1,4 @@
 {% extends "base.html" %}
 {% load i18n %}
 {% block title %}{% translate "Paiement" %} — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="section container"><div class="empty-state"><h1>{% translate "Paiement" %}</h1><p>{% translate "Les paiements en ligne ne sont pas encore activés. Aucun montant ne sera prélevé." %}</p><a class="button" href="{% url 'payments:plans' %}">{% translate "Retour aux formules" %}</a></div></section>{% endblock %}
+{% block content %}<section class="section container"><div class="empty-state"><h1 class="title-with-icon"><span class="title-icon">{% icon "credit-card" 28 %}</span><span>{% translate "Paiement" %}</span></h1><p>{% translate "Les paiements en ligne ne sont pas encore activés. Aucun montant ne sera prélevé." %}</p><a class="button" href="{% url 'payments:plans' %}">{% translate "Retour aux formules" %}</a></div></section>{% endblock %}

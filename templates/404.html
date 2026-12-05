@@ -1,4 +1,4 @@
 {% extends "base.html" %}
 {% load i18n %}
 {% block title %}{% translate "Page introuvable" %} — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="section container empty-state"><span class="error-code">404</span><h1>{% translate "Cette page est introuvable." %}</h1><p>{% translate "Le lien a peut-être changé ou la page n’existe plus." %}</p><a class="button" href="{% url 'home' %}">{% translate "Retour à l’accueil" %}</a></section>{% endblock %}
+{% block content %}<section class="section container empty-state"><span class="error-code">404</span><h1 class="title-with-icon"><span class="title-icon">{% icon "search-x" 28 %}</span><span>{% translate "Cette page est introuvable." %}</span></h1><p>{% translate "Le lien a peut-être changé ou la page n’existe plus." %}</p><a class="button" href="{% url 'home' %}">{% translate "Retour à l’accueil" %}</a></section>{% endblock %}

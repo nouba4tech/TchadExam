@@ -6,7 +6,7 @@
   <a class="back-link" href="{% url 'courses:list' %}">{% icon "arrow-left" 16 %} {% translate "Toutes les formations" %}</a>
   <div class="detail-card">
     <span class="eyebrow">{{ course.category.name }}</span>
-    <h1>{{ course.title }}</h1>
+    <h1 class="title-with-icon"><span class="title-icon">{% icon "book-open" 28 %}</span><span>{{ course.title }}</span></h1>
     <p class="section-lead">{{ course.summary }}</p>
     <p>{{ course.description }}</p>
     <div class="course-meta">

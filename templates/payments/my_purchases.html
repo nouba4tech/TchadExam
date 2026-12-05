@@ -2,7 +2,7 @@
 {% load i18n %}
 {% block title %}{% translate "Mes corrigés" %} — {{ SITE_NAME }}{% endblock %}
 {% block content %}
-<section class="page-hero"><div class="container"><h1>{% translate "Mes corrigés" %}</h1></div></section>
+<section class="page-hero"><div class="container"><h1 class="title-with-icon"><span class="title-icon">{% icon "file-check" 28 %}</span><span>{% translate "Mes corrigés" %}</span></h1></div></section>
 <section class="section container">
   {% if purchases %}
   <div class="list-stack">{% for purchase in purchases %}

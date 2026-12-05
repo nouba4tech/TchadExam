@@ -6,7 +6,7 @@
   <a class="back-link" href="{% url 'competitions:list' %}">{% icon "arrow-left" 16 %} {% translate "Tous les concours" %}</a>
   <div class="detail-card">
     <span class="eyebrow">{{ competition.get_scope_display }}{% if competition.year %} · {{ competition.year }}{% endif %}{% if competition.country %} · {{ competition.country.name }}{% endif %}</span>
-    <h1>{{ competition.title }}</h1>
+    <h1 class="title-with-icon"><span class="title-icon">{% icon "trophy" 28 %}</span><span>{{ competition.title }}</span></h1>
     <p class="section-lead">{{ competition.organization.name }}{% if competition.level %} · {{ competition.level }}{% endif %}</p>
     {% if competition.description %}<p>{{ competition.description }}</p>{% else %}<p>{% translate "Retrouve ici les sujets disponibles pour ce concours." %}</p>{% endif %}
     {% if competition.fields_of_study or competition.age_conditions or competition.application_fee_min or competition.application_fee_max or competition.official_notice_url %}

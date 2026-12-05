@@ -2,7 +2,7 @@
 {% load i18n %}
 {% block title %}{% translate "Concours" %} — {{ SITE_NAME }}{% endblock %}
 {% block content %}
-<section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Prépare ton prochain défi" %}</span><h1>{% translate "Anciens sujets de concours" %}</h1><p>{% translate "Retrouve les sujets et corrigés classés par catégorie et organisme." %}</p></div></section>
+<section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Prépare ton prochain défi" %}</span><h1 class="title-with-icon"><span class="title-icon">{% icon "trophy" 28 %}</span><span>{% translate "Anciens sujets de concours" %}</span></h1><p>{% translate "Retrouve les sujets et corrigés classés par catégorie et organisme." %}</p></div></section>
 <section class="section container">
   <form class="search-form competition-search" method="get">
     {% for field in filter_form %}<label>{{ field.label }}{{ field }}</label>{% endfor %}

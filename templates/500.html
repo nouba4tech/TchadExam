@@ -1,4 +1,4 @@
 {% extends "base.html" %}
 {% load i18n %}
 {% block title %}{% translate "Erreur" %} — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="section container empty-state"><span class="error-code">{% translate "Oups !" %}</span><h1>{% translate "Un problème est survenu." %}</h1><p>{% translate "Notre équipe a été informée. Réessaie dans quelques instants." %}</p><a class="button" href="{% url 'home' %}">{% translate "Retour à l’accueil" %}</a></section>{% endblock %}
+{% block content %}<section class="section container empty-state"><span class="error-code">{% translate "Oups !" %}</span><h1 class="title-with-icon"><span class="title-icon">{% icon "circle-alert" 28 %}</span><span>{% translate "Un problème est survenu." %}</span></h1><p>{% translate "Notre équipe a été informée. Réessaie dans quelques instants." %}</p><a class="button" href="{% url 'home' %}">{% translate "Retour à l’accueil" %}</a></section>{% endblock %}

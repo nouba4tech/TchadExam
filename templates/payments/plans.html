@@ -2,7 +2,7 @@
 {% load i18n %}
 {% block title %}{% translate "Abonnements" %} — {{ SITE_NAME }}{% endblock %}
 {% block content %}
-<section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Choisis ton accès" %}</span><h1>{% translate "Nos abonnements" %}</h1><p>{% translate "Des formules simples pour soutenir ton apprentissage." %}</p></div></section>
+<section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Choisis ton accès" %}</span><h1 class="title-with-icon"><span class="title-icon">{% icon "badge-check" 28 %}</span><span>{% translate "Nos abonnements" %}</span></h1><p>{% translate "Des formules simples pour soutenir ton apprentissage." %}</p></div></section>
 <section class="section container">
   {% if subscription %}<p class="resource-notice">{% blocktranslate with plan=subscription.plan.name date=subscription.ends_at|date:"d/m/Y" %}Ton abonnement {{ plan }} est actif jusqu’au {{ date }}.{% endblocktranslate %}</p>{% endif %}
   {% if plans and not payments_enabled %}<p class="resource-notice">{% translate "Le paiement en ligne sera ouvert très bientôt." %}</p>{% endif %}

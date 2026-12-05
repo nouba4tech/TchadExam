@@ -8,7 +8,7 @@
   <a class="back-link" href="{% url 'exams:papers' %}">{% icon "arrow-left" 16 %} {% translate "Tous les sujets" %}</a>
   <div class="detail-card">
     <span class="eyebrow">{{ paper.subject }} · {{ paper.exam.year }}</span>
-    <h1>{{ paper.title }}</h1>
+    <h1 class="title-with-icon"><span class="title-icon">{% icon "file-text" 28 %}</span><span>{{ paper.title }}</span></h1>
     <p class="section-lead">{{ paper.exam.title }} · {{ paper.exam.level }}{% if paper.exam.series %} · {% translate "Série" %} {{ paper.exam.series.name }}{% endif %}</p>
   </div>
   {% if paper.file or paper.bundled_file %}

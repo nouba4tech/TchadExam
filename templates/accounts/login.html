@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load i18n %}
 {% block title %}{% translate "Connexion" %} — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="form-section"><div class="form-card"><span class="eyebrow">{% translate "Content de te revoir" %}</span><h1>{% translate "Connexion" %}</h1><p class="form-intro">{% translate "Connecte-toi pour retrouver ton espace d’apprentissage." %}</p>
+{% block content %}<section class="form-section"><div class="form-card"><span class="eyebrow">{% translate "Content de te revoir" %}</span><h1 class="title-with-icon"><span class="title-icon">{% icon "log-in" 28 %}</span><span>{% translate "Connexion" %}</span></h1><p class="form-intro">{% translate "Connecte-toi pour retrouver ton espace d’apprentissage." %}</p>
 <form method="post">{% csrf_token %}{% if form.non_field_errors %}<div class="form-errors">{{ form.non_field_errors }}</div>{% endif %}
 {% for field in form %}<label class="form-field">{{ field.label }}{{ field }}{% if field.errors %}<span class="field-error">{{ field.errors|join:", " }}</span>{% endif %}</label>{% endfor %}
 <button class="button button-wide" type="submit">{% translate "Se connecter" %} {% icon "arrow-right" 16 %}</button></form>

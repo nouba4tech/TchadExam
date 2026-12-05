@@ -2,7 +2,7 @@
 {% load i18n %}
 {% block title %}{% block legal_title %}{% endblock %} — {{ SITE_NAME }}{% endblock %}
 {% block content %}
-<section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Informations légales" %}</span><h1>{% block legal_heading %}{% endblock %}</h1><p class="muted">{% translate "Dernière mise à jour : 4 décembre 2026" %}</p></div></section>
+<section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Informations légales" %}</span><h1 class="title-with-icon"><span class="title-icon">{% icon "scale" 28 %}</span><span>{% block legal_heading %}{% endblock %}</span></h1><p class="muted">{% translate "Dernière mise à jour : 4 décembre 2026" %}</p></div></section>
 <section class="section container legal-text" lang="fr" dir="ltr">
   {% block legal_body %}{% endblock %}
   <p>{% if contact_email %}Pour toute question : <a href="mailto:{{ contact_email }}">{{ contact_email }}</a>.{% else %}Pour toute question, utilise les coordonnées indiquées dans les <a href="{% url 'core:legal' %}">mentions légales</a>.{% endif %}</p>

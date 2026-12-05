@@ -309,3 +309,13 @@ html[dir="rtl"] .card-icon { margin-inline-end: 0; }
 .button:hover .icon-arrow-right, .text-link:hover .icon-arrow-right, .card-link:hover .icon-arrow-right { transform: translateX(2px); }
 .card-icon .icon, .empty-icon .icon, .art-cap .icon, .note-icon .icon { vertical-align: middle; }
 .course-cover-placeholder .icon { color: var(--blue-600); }
+
+/* Icône des grands titres */
+.title-with-icon { display: flex; align-items: center; gap: 18px; }
+.title-icon { display: grid; flex-shrink: 0; place-items: center; width: 58px; height: 58px; border-radius: 14px; background: var(--blue-100); color: var(--blue-700); }
+.title-icon .icon { width: 28px; height: 28px; }
+@media (max-width: 640px) {
+  .title-with-icon { gap: 12px; }
+  .title-icon { width: 44px; height: 44px; border-radius: 11px; }
+  .title-icon .icon { width: 22px; height: 22px; }
+}

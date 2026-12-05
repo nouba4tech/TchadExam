@@ -1,4 +1,4 @@
 {% extends "base.html" %}
 {% load i18n %}
 {% block title %}{% translate "Paiement confirmé" %} — {{ SITE_NAME }}{% endblock %}
-{% block content %}<section class="section container empty-state"><span class="eyebrow">{% translate "Paiement" %}</span><h1>{% translate "Paiement confirmé" %}</h1><p>{% translate "Merci ! Ton abonnement est maintenant actif." %}</p><a class="button" href="{% url 'home' %}">{% translate "Retour à l’accueil" %}</a></section>{% endblock %}
+{% block content %}<section class="section container empty-state"><span class="eyebrow">{% translate "Paiement" %}</span><h1 class="title-with-icon"><span class="title-icon">{% icon "circle-check" 28 %}</span><span>{% translate "Paiement confirmé" %}</span></h1><p>{% translate "Merci ! Ton abonnement est maintenant actif." %}</p><a class="button" href="{% url 'home' %}">{% translate "Retour à l’accueil" %}</a></section>{% endblock %}

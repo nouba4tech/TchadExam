@@ -7,7 +7,7 @@
   <a class="back-link" href="{{ paper.get_absolute_url }}">{% icon "arrow-left" 16 %} {% translate "Retour au sujet" %}</a>
   <div class="detail-card">
     <span class="eyebrow">{% icon "lock" 15 %} {% translate "Corrigé détaillé" %} · {{ paper.subject }} · {{ paper.exam.year }}</span>
-    <h1>{{ paper.title }}</h1>
+    <h1 class="title-with-icon"><span class="title-icon">{% icon "lock" 28 %}</span><span>{{ paper.title }}</span></h1>
     <p class="section-lead">{% blocktranslate %}Toutes les questions corrigées pas à pas, avec la méthode et les résultats.{% endblocktranslate %}</p>
     <div class="correction-teaser">{{ preview_html }}<p class="muted">…</p></div>
     <div class="plan-price">{{ price }} <small>F CFA</small></div>
