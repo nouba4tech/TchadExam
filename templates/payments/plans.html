@@ -1,14 +1,34 @@
 {% extends "base.html" %}
-{% load i18n %}
+{% load i18n core_tags %}
 {% block title %}{% translate "Abonnements" %} — {{ SITE_NAME }}{% endblock %}
 {% block content %}
-<section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Choisis ton accès" %}</span><h1 class="title-with-icon"><span class="title-icon">{% icon "badge-check" 28 %}</span><span>{% translate "Nos abonnements" %}</span></h1><p>{% translate "Des formules simples pour soutenir ton apprentissage." %}</p></div></section>
+<section class="page-hero"><div class="container"><span class="eyebrow">{% translate "Accès complet" %}</span><h1 class="title-with-icon"><span class="title-icon">{% icon "badge-check" 28 %}</span><span>{% translate "Nos abonnements" %}</span></h1><p>{% translate "Un seul paiement débloque tous les corrigés et ressources de la plateforme." %}</p></div></section>
 <section class="section container">
-  {% if subscription %}<p class="resource-notice">{% blocktranslate with plan=subscription.plan.name date=subscription.ends_at|date:"d/m/Y" %}Ton abonnement {{ plan }} est actif jusqu’au {{ date }}.{% endblocktranslate %}</p>{% endif %}
-  {% if plans and not payments_enabled %}<p class="resource-notice">{% translate "Le paiement en ligne sera ouvert très bientôt." %}</p>{% endif %}
+  {% if subscription %}<p class="resource-notice">{% icon "circle-check" 16 %} {% blocktranslate with plan=subscription.plan.name date=subscription.ends_at|date:"d/m/Y" %}Ton abonnement {{ plan }} est actif jusqu’au {{ date }}.{% endblocktranslate %}</p>{% endif %}
+  {% if plans and not payments_enabled %}<p class="resource-notice">{% icon "clock" 16 %} {% translate "Le paiement en ligne ouvre très bientôt." %}</p>{% endif %}
+
+  <ul class="plan-benefits">
+    <li>{% icon "file-check" 18 %} {% blocktranslate count n=correction_count %}{{ n }} corrigé détaillé{% plural %}{{ n }} corrigés détaillés{% endblocktranslate %}</li>
+    <li>{% icon "library" 18 %} {% translate "Ressources réservées aux abonnés" %}</li>
+    <li>{% icon "layers" 18 %} {% translate "Nouveaux corrigés inclus" %}</li>
+    <li>{% icon "smartphone" 18 %} {% translate "Paiement Mobile Money" %}</li>
+  </ul>
+
   {% if plans %}
-    <div class="card-grid">{% for plan in plans %}
-      <article class="content-card"><span class="card-kicker">{% blocktranslate with days=plan.duration_days %}{{ days }} jours{% endblocktranslate %}</span><h2>{{ plan.name }}</h2><p>{{ plan.description }}</p><div class="plan-price">{{ plan.price }} <small>XAF</small></div>{% if user.is_authenticated %}<form method="post" action="{% url 'payments:checkout' plan.pk %}">{% csrf_token %}<button class="button button-outline" type="submit">{% translate "Payer par Mobile Money ou carte" %}</button></form>{% else %}<a class="button button-outline" href="{% url 'accounts:login' %}?next={{ request.path|urlencode }}">{% translate "Se connecter pour s’abonner" %}</a>{% endif %}</article>
+    <div class="plan-grid">{% for plan in plans %}
+      <article class="plan-card{% if forloop.last %} plan-card-featured{% endif %}">
+        {% if forloop.last %}<span class="plan-flag">{% translate "Meilleur prix" %}</span>{% endif %}
+        <h2>{{ plan.name }}</h2>
+        <div class="plan-price">{{ plan.price|french_number }} <small>F</small></div>
+        <p class="plan-monthly">{% if plan.duration_days > 31 %}{% blocktranslate with m=plan.monthly|french_number %}soit {{ m }} F par mois{% endblocktranslate %}{% else %}{% translate "sans engagement" %}{% endif %}</p>
+        {% if plan.saving %}<p class="plan-saving">{% blocktranslate with s=plan.saving|french_number %}{{ s }} F d’économie{% endblocktranslate %}</p>{% endif %}
+        <p class="plan-desc">{{ plan.description }}</p>
+        {% if user.is_authenticated %}
+          <form method="post" action="{% url 'payments:checkout' plan.pk %}">{% csrf_token %}<button class="button{% if not forloop.last %} button-outline{% endif %} button-wide" type="submit">{% translate "S’abonner" %}</button></form>
+        {% else %}
+          <a class="button{% if not forloop.last %} button-outline{% endif %} button-wide" href="{% url 'accounts:login' %}?next={{ request.path|urlencode }}">{% translate "S’abonner" %}</a>
+        {% endif %}
+      </article>
     {% endfor %}</div>
   {% else %}
     <div class="empty-state"><h2>{% translate "Les formules arrivent bientôt" %}</h2><p>{% translate "Tu peux déjà profiter des ressources gratuites disponibles sur la plateforme." %}</p><a class="button" href="{% url 'exams:list' %}">{% translate "Explorer les annales" %}</a></div>

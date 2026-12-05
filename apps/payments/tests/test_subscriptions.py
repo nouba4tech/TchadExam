@@ -105,3 +105,20 @@ def test_renewal_extends_current_subscription(client, user, plan, cinetpay):
             client.post(reverse("payments:notify"), {"cpm_trans_id": ref})
     first, second = Subscription.objects.order_by("starts_at")
     assert second.starts_at == first.ends_at
+
+
+def test_default_plans_created_and_listed_with_monthly_price(client, db):
+    from django.core.management import call_command
+
+    from apps.payments.models import Plan
+
+    call_command("setup_production")
+    call_command("setup_production")
+    assert list(Plan.objects.order_by("duration_days").values_list("name", "price", "duration_days")) == [
+        ("Mensuel", 2000, 30), ("3 mois", 5000, 90), ("6 mois", 9000, 180), ("1 an", 15000, 365),
+    ]
+    from apps.core.templatetags.core_tags import french_number
+
+    content = client.get("/abonnements/").content.decode()
+    assert french_number(15000) in content and "Meilleur prix" in content
+    assert f"{french_number(1250)} F par mois" in content

@@ -32,11 +32,19 @@ logger = logging.getLogger(__name__)
 
 def plans(request):
     provider = get_provider()
+    plan_list = list(Plan.objects.filter(is_active=True).order_by("duration_days", "price"))
+    base = next((p for p in plan_list if p.duration_days <= 31), None)
+    for plan in plan_list:
+        months = max(1, round(plan.duration_days / 30))  # 30, 90, 180, 365 jours -> 1, 3, 6, 12 mois
+        plan.monthly = round(plan.price / months)
+        full = base.price * months if base else 0
+        plan.saving = round(full - plan.price) if base and full > plan.price else 0
     return render(
         request,
         "payments/plans.html",
         {
-            "plans": Plan.objects.filter(is_active=True).order_by("price"),
+            "plans": plan_list,
+            "correction_count": ExamPaper.objects.filter(is_published=True).exclude(correction_text="").count(),
             "payments_enabled": provider.is_configured,
             "subscription": active_subscription(request.user),
         },

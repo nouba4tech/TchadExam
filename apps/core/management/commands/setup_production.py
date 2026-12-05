@@ -15,7 +15,15 @@ import os
 from django.contrib.auth import get_user_model
 from django.core.management.base import BaseCommand
 
-from apps.payments.models import MobileMoneyAccount
+from apps.payments.models import MobileMoneyAccount, Plan
+
+# Formules créées une seule fois ; prix et textes restent modifiables dans l'admin.
+DEFAULT_PLANS = [
+    ("Mensuel", 2000, 30, "Tous les corrigés et ressources pendant 1 mois."),
+    ("3 mois", 5000, 90, "Un trimestre complet de révision."),
+    ("6 mois", 9000, 180, "Toute l’année scolaire jusqu’à l’examen."),
+    ("1 an", 15000, 365, "Le meilleur prix : un an d’accès complet."),
+]
 
 
 def parse_accounts(raw):
@@ -37,6 +45,7 @@ class Command(BaseCommand):
     def handle(self, *args, **options):
         self.setup_admin()
         self.setup_mobile_money()
+        self.setup_plans()
 
     def setup_admin(self):
         username = os.getenv("ADMIN_USERNAME", "").strip()
@@ -72,3 +81,12 @@ class Command(BaseCommand):
             kept.append(account.pk)
         MobileMoneyAccount.objects.exclude(pk__in=kept).update(is_active=False)
         self.stdout.write(self.style.SUCCESS(f"{len(kept)} compte(s) Mobile Money actif(s)."))
+
+    def setup_plans(self):
+        created = 0
+        for name, price, days, description in DEFAULT_PLANS:
+            _, was_created = Plan.objects.get_or_create(
+                name=name, defaults={"price": price, "duration_days": days, "description": description}
+            )
+            created += was_created
+        self.stdout.write(f"Abonnements : {created} formule(s) créée(s), {Plan.objects.filter(is_active=True).count()} active(s).")

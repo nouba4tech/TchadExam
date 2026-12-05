@@ -11,6 +11,7 @@
     <p class="section-lead">{% blocktranslate %}Toutes les questions corrigées pas à pas, avec la méthode et les résultats.{% endblocktranslate %}</p>
     <div class="correction-teaser">{{ preview_html }}<p class="muted">…</p></div>
     <div class="plan-price">{{ price }} <small>F CFA</small></div>
+    <p class="subscribe-hint">{% icon "badge-check" 16 %} {% translate "Tu révises plusieurs matières ?" %} <a href="{% url 'payments:plans' %}">{% translate "Abonne-toi : tous les corrigés dès 2 000 F par mois" %} {% icon "arrow-right" 14 %}</a></p>
   </div>
 
   {% if pending %}
