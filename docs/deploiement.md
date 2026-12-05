@@ -1,6 +1,6 @@
 # Mise en ligne et configuration de production
 
-Le site est déployé sur Vercel ([vercel.json](../vercel.json)). Chaque déploiement installe les dépendances, applique les migrations, prépare l'administrateur et les numéros Mobile Money (`setup_production`), charge les contenus (`seed_bac_d_papers`, `import_banque_sujets`, `import_corrections`, `seed_study_resources`, `seed_formations`) puis collecte les fichiers statiques. Toutes ces commandes peuvent être relancées sans créer de doublons.
+Le site est déployé sur Vercel ([vercel.json](../vercel.json), qui lance [scripts/vercel_build.sh](../scripts/vercel_build.sh)). Chaque déploiement installe les dépendances, applique les migrations, prépare l'administrateur et les numéros Mobile Money (`setup_production`), charge les contenus (`seed_bac_d_papers`, `import_banque_sujets`, `import_corrections`, `seed_study_resources`, `seed_formations`) puis collecte les fichiers statiques. Toutes ces commandes peuvent être relancées sans créer de doublons.
 
 Les variables ci-dessous se règlent dans Vercel › Project › Settings › Environment Variables, puis un nouveau déploiement les applique.
 

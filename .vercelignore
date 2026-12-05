@@ -1,3 +1,11 @@
 Sujets/
 produits/formations/contenu/
 produits/formations/dist/
+
+# Jamais envoyés à Vercel : corrigés en clair, clé, secrets, bases locales
+corrections/
+.corrections.key
+.env
+.venv/
+venv/
+staticfiles/

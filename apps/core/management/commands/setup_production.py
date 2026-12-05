@@ -48,7 +48,9 @@ class Command(BaseCommand):
         if User.objects.filter(username=username).exists():
             self.stdout.write(f"Administrateur « {username} » déjà présent.")
             return
-        User.objects.create_superuser(username=username, email=os.getenv("ADMIN_EMAIL", "").strip(), password=password)
+        # L'e-mail est obligatoire : adresse de repli, à corriger ensuite dans l'admin.
+        email = os.getenv("ADMIN_EMAIL", "").strip() or f"{username}@tchadexam.invalid"
+        User.objects.create_superuser(username=username, email=email, password=password)
         self.stdout.write(self.style.SUCCESS(f"Administrateur « {username} » créé."))
 
     def setup_mobile_money(self):
