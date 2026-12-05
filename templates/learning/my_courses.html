@@ -13,13 +13,13 @@
           <h2>{{ enrollment.course.title }}</h2>
           <div class="progress-track"><span style="width:{{ enrollment.progress_percent }}%"></span></div>
           <p>{% blocktranslate with progress=enrollment.progress_percent %}{{ progress }} % terminé{% endblocktranslate %}</p>
-          <a class="card-link" href="{{ enrollment.course.get_absolute_url }}">{% translate "Continuer" %} <span>→</span></a>
-          {% if enrollment.certificate.file %}<a class="text-link" href="{% url 'learning:certificate_download' enrollment.certificate.pk %}">{% translate "Télécharger le certificat" %} ↓</a>{% endif %}
+          <a class="card-link" href="{{ enrollment.course.get_absolute_url }}">{% translate "Continuer" %} {% icon "arrow-right" 16 %}</a>
+          {% if enrollment.certificate.file %}<a class="text-link" href="{% url 'learning:certificate_download' enrollment.certificate.pk %}">{% translate "Télécharger le certificat" %} {% icon "download" 16 %}</a>{% endif %}
         </article>
       {% endfor %}
     </div>
   {% else %}
-    <div class="empty-state"><div class="empty-icon">▣</div><h2>{% translate "Ton parcours commence ici" %}</h2><p>{% translate "Tu n’es inscrit à aucune formation pour le moment." %}</p><a class="button" href="{% url 'courses:list' %}">{% translate "Explorer les formations" %}</a></div>
+    <div class="empty-state"><div class="empty-icon">{% icon "book-open" 26 %}</div><h2>{% translate "Ton parcours commence ici" %}</h2><p>{% translate "Tu n’es inscrit à aucune formation pour le moment." %}</p><a class="button" href="{% url 'courses:list' %}">{% translate "Explorer les formations" %}</a></div>
   {% endif %}
 </section>
 {% endblock %}

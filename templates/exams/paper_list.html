@@ -29,7 +29,7 @@
       <div class="list-stack">
         {% for paper in group.list %}
           <article class="list-card">
-            <div class="card-icon">{% if paper.is_external and not paper.is_external_pdf %}WEB{% else %}PDF{% endif %}</div>
+            <div class="card-icon">{% if paper.is_external and not paper.is_external_pdf %}{% icon "globe" 20 %}{% else %}{% icon "file-text" 20 %}{% endif %}</div>
             <div class="list-card-main">
               <span class="card-kicker">{{ paper.exam.year }} · {{ paper.exam.country.name }} · {{ paper.exam.title }}</span>
               <h2>{{ paper.title }}{% if paper.has_corr %} <span class="badge-correction">{% translate "Corrigé" %}</span>{% endif %}</h2>
@@ -39,14 +39,14 @@
             </div>
             <div class="list-actions">
               {% if paper.is_external_pdf %}
-              <a class="button button-outline button-small" href="{{ paper.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Aperçu" %} ↗</a>
+              <a class="button button-outline button-small" href="{{ paper.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Aperçu" %} {% icon "arrow-up-right" 16 %}</a>
               {% elif not paper.is_external %}<a class="button button-outline button-small" href="{% url 'exams:paper_detail' paper.pk %}">{% translate "Aperçu" %}</a>{% endif %}
               {% if paper.bundled_file and not paper.file %}
               <a class="button button-small" href="{% static paper.bundled_file %}" download>{% translate "Télécharger" %}</a>
               {% elif paper.file %}
               <a class="button button-small" href="{% url 'exams:download' paper.pk %}">{% translate "Télécharger" %}</a>
               {% elif paper.is_external %}
-              <a class="button button-small" href="{{ paper.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Consulter à la source" %} ↗</a>
+              <a class="button button-small" href="{{ paper.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Consulter à la source" %} {% icon "arrow-up-right" 16 %}</a>
               {% endif %}
             </div>
           </article>
@@ -56,7 +56,7 @@
     {% include "partials/pagination.html" %}
   {% else %}
     <div class="empty-state">
-      <div class="empty-icon">▤</div>
+      <div class="empty-icon">{% icon "file-text" 26 %}</div>
       <h2>{% translate "Aucun sujet ne correspond à ces filtres" %}</h2>
       <p>{% translate "Choisis un autre niveau ou une autre matière, ou reviens bientôt." %}</p>
       <a class="button button-outline" href="{% url 'exams:papers' %}">{% translate "Effacer les filtres" %}</a>

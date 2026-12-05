@@ -21,23 +21,23 @@
     {% for group in level_groups %}
       <div class="section-heading level-heading">
         <div><span class="eyebrow">{% translate "Niveau scolaire" %}</span><h2>{{ group.grouper }}</h2></div>
-        <a class="text-link" href="{% url 'exams:papers' %}?level={{ group.grouper.pk }}">{% translate "Voir tous les sujets de ce niveau" %} <span>→</span></a>
+        <a class="text-link" href="{% url 'exams:papers' %}?level={{ group.grouper.pk }}">{% translate "Voir tous les sujets de ce niveau" %} {% icon "arrow-right" 16 %}</a>
       </div>
       <div class="card-grid level-exams">
         {% for exam in group.list %}
           <article class="content-card">
-            <div class="card-icon">▤</div>
+            <div class="card-icon">{% icon "graduation-cap" 20 %}</div>
             <span class="card-kicker">{{ exam.year }} · {{ exam.country.name }}</span>
             <h3>{{ exam.title }}</h3>
             <p>{{ exam.level }}{% if exam.series %} · {% translate "Série" %} {{ exam.series.name }}{% endif %}</p>
-            <a class="card-link" href="{% url 'exams:papers' %}?exam={{ exam.pk }}">{% translate "Voir les sujets" %} <span>→</span></a>
+            <a class="card-link" href="{% url 'exams:papers' %}?exam={{ exam.pk }}">{% translate "Voir les sujets" %} {% icon "arrow-right" 16 %}</a>
           </article>
         {% endfor %}
       </div>
     {% endfor %}
   {% else %}
     <div class="empty-state">
-      <div class="empty-icon">▤</div>
+      <div class="empty-icon">{% icon "graduation-cap" 26 %}</div>
       <h2>{% translate "Aucun examen publié pour le moment" %}</h2>
       <p>{% translate "Les annales seront ajoutées ici dès qu’elles seront disponibles." %}</p>
     </div>

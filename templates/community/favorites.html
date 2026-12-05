@@ -8,14 +8,14 @@
   {% if favorites %}
     <div class="list-stack">
       {% for favorite in favorites %}
-        <article class="list-card"><div class="card-icon">♡</div><div class="list-card-main">
+        <article class="list-card"><div class="card-icon">{% icon "heart" 20 %}</div><div class="list-card-main">
           <span class="card-kicker">{{ favorite.paper.subject }} · {{ favorite.paper.exam.year }}</span>
           <h2>{{ favorite.paper.title }}</h2><p>{{ favorite.paper.exam.title }}</p>
         </div><a class="button button-outline" href="{% url 'exams:paper_detail' favorite.paper.pk %}">{% translate "Consulter" %}</a></article>
       {% endfor %}
     </div>
   {% else %}
-    <div class="empty-state"><div class="empty-icon">♡</div><h2>{% translate "Aucun favori pour l’instant" %}</h2><p>{% translate "Explore les annales pour trouver des sujets à garder." %}</p><a class="button" href="{% url 'exams:papers' %}">{% translate "Voir les sujets" %}</a></div>
+    <div class="empty-state"><div class="empty-icon">{% icon "heart" 26 %}</div><h2>{% translate "Aucun favori pour l’instant" %}</h2><p>{% translate "Explore les annales pour trouver des sujets à garder." %}</p><a class="button" href="{% url 'exams:papers' %}">{% translate "Voir les sujets" %}</a></div>
   {% endif %}
 </section>
 {% endblock %}

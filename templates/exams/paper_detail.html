@@ -5,7 +5,7 @@
 {% block meta_description %}{% blocktranslate with title=paper.title exam=paper.exam.title %}{{ title }} : sujet PDF gratuit à consulter et télécharger ({{ exam }}).{% endblocktranslate %}{% endblock %}
 {% block content %}
 <section class="section container">
-  <a class="back-link" href="{% url 'exams:papers' %}">← {% translate "Tous les sujets" %}</a>
+  <a class="back-link" href="{% url 'exams:papers' %}">{% icon "arrow-left" 16 %} {% translate "Tous les sujets" %}</a>
   <div class="detail-card">
     <span class="eyebrow">{{ paper.subject }} · {{ paper.exam.year }}</span>
     <h1>{{ paper.title }}</h1>
@@ -22,14 +22,14 @@
   <div class="correction-cta detail-card">
     <span class="eyebrow">{% translate "Corrigé détaillé disponible" %}</span>
     <p>{% translate "Chaque question corrigée pas à pas, avec la méthode." %}</p>
-    <a class="button" href="{% url 'exams:correction' paper.pk %}">{% if paper.correction_is_premium %}🔒 {% blocktranslate with price=CORRECTION_PRICE %}Voir le corrigé — {{ price }} F{% endblocktranslate %}{% else %}{% translate "Voir le corrigé" %}{% endif %}</a>
+    <a class="button" href="{% url 'exams:correction' paper.pk %}">{% if paper.correction_is_premium %}{% icon "lock" 15 %} {% blocktranslate with price=CORRECTION_PRICE %}Voir le corrigé — {{ price }} F{% endblocktranslate %}{% else %}{% translate "Voir le corrigé" %}{% endif %}</a>
   </div>
   {% endif %}
   <div class="detail-actions">
     {% if paper.file or paper.bundled_file %}
-    <a class="button" href="{% url 'exams:download' paper.pk %}">{% translate "Télécharger le sujet PDF" %} ↓</a>
+    <a class="button" href="{% url 'exams:download' paper.pk %}">{% translate "Télécharger le sujet PDF" %} {% icon "download" 16 %}</a>
     {% endif %}
-    {% if paper.correction or paper.bundled_correction %}{% if paper.correction_is_premium and not has_premium_access %}<a class="button button-outline" href="{% url 'payments:plans' %}">🔒 {% translate "Corrigé réservé aux abonnés" %}</a>{% else %}<a class="button button-outline" href="{% url 'exams:correction_download' paper.pk %}">{% translate "Télécharger le corrigé" %}</a>{% endif %}{% endif %}
+    {% if paper.correction or paper.bundled_correction %}{% if paper.correction_is_premium and not has_premium_access %}<a class="button button-outline" href="{% url 'payments:plans' %}">{% icon "lock" 15 %} {% translate "Corrigé réservé aux abonnés" %}</a>{% else %}<a class="button button-outline" href="{% url 'exams:correction_download' paper.pk %}">{% translate "Télécharger le corrigé" %}</a>{% endif %}{% endif %}
   </div>
   {% if paper.file or paper.bundled_file %}
   <p class="muted">{% blocktranslate count count=paper.download_count %}{{ count }} téléchargement{% plural %}{{ count }} téléchargements{% endblocktranslate %}</p>
@@ -46,7 +46,7 @@
       <span class="card-kicker">{{ course.category.name }}</span><h3>{{ course.title }}</h3>
       <p>{{ course.summary }}</p>
       <div class="course-meta"><span>{% translate "Guide PDF" %}</span><strong>{{ course.price }} XAF</strong></div>
-      <a class="card-link" href="{{ course.get_absolute_url }}">{% translate "Lire l'extrait gratuit" %} <span>→</span></a>
+      <a class="card-link" href="{{ course.get_absolute_url }}">{% translate "Lire l'extrait gratuit" %} {% icon "arrow-right" 16 %}</a>
     </article>
     {% endfor %}
   </div>

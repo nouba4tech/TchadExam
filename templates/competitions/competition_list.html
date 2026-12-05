@@ -20,14 +20,14 @@
     <div class="card-grid">
       {% for competition in competitions %}
         <article class="content-card">
-          <div class="card-icon">✦</div><span class="card-kicker">{{ competition.get_scope_display }}{% if competition.year %} · {{ competition.year }}{% endif %}{% if competition.country %} · {{ competition.country.name }}{% endif %}</span>
+          <div class="card-icon">{% icon "trophy" 20 %}</div><span class="card-kicker">{{ competition.get_scope_display }}{% if competition.year %} · {{ competition.year }}{% endif %}{% if competition.country %} · {{ competition.country.name }}{% endif %}</span>
           <h2>{{ competition.title }}</h2><p>{{ competition.organization.name }}{% if competition.level %} · {{ competition.level }}{% endif %}</p>
-          <a class="card-link" href="{% url 'competitions:detail' competition.pk %}">{% translate "Découvrir" %} <span>→</span></a>
+          <a class="card-link" href="{% url 'competitions:detail' competition.pk %}">{% translate "Découvrir" %} {% icon "arrow-right" 16 %}</a>
         </article>
       {% endfor %}
     </div>
   {% else %}
-    <div class="empty-state"><div class="empty-icon">✦</div><h2>{% translate "Aucun sujet de concours publié pour cette catégorie" %}</h2><p>{% translate "Les sujets et corrigés apparaîtront ici après leur ajout dans l’administration." %}</p></div>
+    <div class="empty-state"><div class="empty-icon">{% icon "trophy" 26 %}</div><h2>{% translate "Aucun sujet de concours publié pour cette catégorie" %}</h2><p>{% translate "Les sujets et corrigés apparaîtront ici après leur ajout dans l’administration." %}</p></div>
   {% endif %}
 </section>
 {% endblock %}

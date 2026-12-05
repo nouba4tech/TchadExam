@@ -8,7 +8,7 @@
 {% endblock %}
 {% block content %}
 <section class="section container">
-  <a class="back-link" href="{{ paper.get_absolute_url }}">← {% translate "Retour au sujet" %}</a>
+  <a class="back-link" href="{{ paper.get_absolute_url }}">{% icon "arrow-left" 16 %} {% translate "Retour au sujet" %}</a>
   <div class="detail-card">
     <span class="eyebrow">{% translate "Corrigé détaillé" %} · {{ paper.subject }} · {{ paper.exam.year }}</span>
     <h1>{{ paper.title }}</h1>

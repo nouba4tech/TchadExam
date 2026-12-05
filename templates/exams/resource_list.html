@@ -21,7 +21,7 @@
             {% translate "Série" %} {{ option.series.name }} <span>{{ option.count }}</span>
           </a>
           <a class="resource-series-archive" href="{% url 'exams:papers' %}?series={{ option.series.pk }}">
-            {% translate "Sujets d’examen" %} →
+            {% translate "Sujets d’examen" %} {% icon "arrow-right" 16 %}
           </a>
         </div>
       {% endfor %}
@@ -54,17 +54,17 @@
             </div>
             <div class="list-actions">
               {% if resource.is_premium and not has_premium_access and resource.file or resource.is_premium and not has_premium_access and resource.bundled_file %}
-                <a class="button button-small" href="{{ resource.get_absolute_url }}">🔒 {% translate "Réservé aux abonnés" %}</a>
+                <a class="button button-small" href="{{ resource.get_absolute_url }}">{% icon "lock" 15 %} {% translate "Réservé aux abonnés" %}</a>
               {% elif resource.file or resource.bundled_file %}
                 <a class="button button-small" href="{{ resource.get_absolute_url }}">{% translate "Visualiser le PDF" %}</a>
                 <a class="text-link" href="{% url 'exams:resource_download' resource.pk %}">{% translate "Télécharger" %}</a>
               {% elif resource.external_pdf_url %}
                 <a class="button button-small" href="{{ resource.get_absolute_url }}">{% translate "Visualiser le sujet" %}</a>
-                <a class="text-link" href="{{ resource.external_pdf_url }}" target="_blank" rel="noopener noreferrer">{% translate "Ouvrir le PDF" %} ↗</a>
+                <a class="text-link" href="{{ resource.external_pdf_url }}" target="_blank" rel="noopener noreferrer">{% translate "Ouvrir le PDF" %} {% icon "arrow-up-right" 16 %}</a>
               {% elif resource.source_url %}
-                <a class="button button-small" href="{{ resource.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Consulter la source" %} ↗</a>
+                <a class="button button-small" href="{{ resource.source_url }}" target="_blank" rel="noopener noreferrer">{% translate "Consulter la source" %} {% icon "arrow-up-right" 16 %}</a>
               {% else %}
-                <a class="text-link" href="{{ resource.get_absolute_url }}">{% translate "Détails" %} <span>→</span></a>
+                <a class="text-link" href="{{ resource.get_absolute_url }}">{% translate "Détails" %} {% icon "arrow-right" 16 %}</a>
               {% endif %}
             </div>
           </div>
@@ -73,7 +73,7 @@
     </div>
   {% else %}
     <div class="empty-state">
-      <div class="empty-icon">▤</div>
+      <div class="empty-icon">{% icon "library" 26 %}</div>
       <h2>{% translate "Aucun document ne correspond à ces filtres" %}</h2>
       <p>{% translate "Essaie un autre titre ou niveau." %}</p>
       <a class="button button-outline" href="{% url 'exams:resources' %}">{% translate "Afficher toutes les ressources" %}</a>

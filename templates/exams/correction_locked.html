@@ -4,9 +4,9 @@
 {% block meta_description %}{% blocktranslate with title=paper.title price=price %}Corrigé détaillé de « {{ title }} » : débloque-le pour {{ price }} F CFA par Mobile Money.{% endblocktranslate %}{% endblock %}
 {% block content %}
 <section class="section container">
-  <a class="back-link" href="{{ paper.get_absolute_url }}">← {% translate "Retour au sujet" %}</a>
+  <a class="back-link" href="{{ paper.get_absolute_url }}">{% icon "arrow-left" 16 %} {% translate "Retour au sujet" %}</a>
   <div class="detail-card">
-    <span class="eyebrow">🔒 {% translate "Corrigé détaillé" %} · {{ paper.subject }} · {{ paper.exam.year }}</span>
+    <span class="eyebrow">{% icon "lock" 15 %} {% translate "Corrigé détaillé" %} · {{ paper.subject }} · {{ paper.exam.year }}</span>
     <h1>{{ paper.title }}</h1>
     <p class="section-lead">{% blocktranslate %}Toutes les questions corrigées pas à pas, avec la méthode et les résultats.{% endblocktranslate %}</p>
     <div class="correction-teaser">{{ preview_html }}<p class="muted">…</p></div>
@@ -15,7 +15,7 @@
 
   {% if pending %}
     <div class="resource-notice" role="status">
-      ⏳ {% blocktranslate with ref=pending.reference %}Ton paiement (référence {{ ref }}) est en cours de vérification. Le corrigé s’ouvrira ici dès qu’il sera validé.{% endblocktranslate %}
+      {% icon "clock" 16 %} {% blocktranslate with ref=pending.reference %}Ton paiement (référence {{ ref }}) est en cours de vérification. Le corrigé s’ouvrira ici dès qu’il sera validé.{% endblocktranslate %}
       <a href="{{ request.path }}">{% translate "Actualiser" %}</a>
     </div>
   {% elif not user.is_authenticated %}

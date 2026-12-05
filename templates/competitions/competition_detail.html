@@ -3,7 +3,7 @@
 {% block title %}{{ competition.title }} — {{ SITE_NAME }}{% endblock %}
 {% block content %}
 <section class="section container">
-  <a class="back-link" href="{% url 'competitions:list' %}">← {% translate "Tous les concours" %}</a>
+  <a class="back-link" href="{% url 'competitions:list' %}">{% icon "arrow-left" 16 %} {% translate "Tous les concours" %}</a>
   <div class="detail-card">
     <span class="eyebrow">{{ competition.get_scope_display }}{% if competition.year %} · {{ competition.year }}{% endif %}{% if competition.country %} · {{ competition.country.name }}{% endif %}</span>
     <h1>{{ competition.title }}</h1>
@@ -14,7 +14,7 @@
         {% if competition.fields_of_study %}<div><dt>{% translate "Filières" %}</dt><dd>{{ competition.fields_of_study|linebreaksbr }}</dd></div>{% endif %}
         {% if competition.age_conditions %}<div><dt>{% translate "Conditions d’âge" %}</dt><dd>{{ competition.age_conditions }}</dd></div>{% endif %}
         {% if competition.application_fee_min or competition.application_fee_max %}<div><dt>{% translate "Frais de dossier" %}</dt><dd>{% if competition.application_fee_min %}{{ competition.application_fee_min }}{% endif %}{% if competition.application_fee_min and competition.application_fee_max %}–{% endif %}{% if competition.application_fee_max %}{{ competition.application_fee_max }}{% endif %} FCFA</dd></div>{% endif %}
-        {% if competition.official_notice_url %}<div><dt>{% translate "Avis officiel" %}</dt><dd><a class="text-link" href="{{ competition.official_notice_url }}" target="_blank" rel="noopener">{% translate "Consulter l’avis officiel" %} ↗</a></dd></div>{% endif %}
+        {% if competition.official_notice_url %}<div><dt>{% translate "Avis officiel" %}</dt><dd><a class="text-link" href="{{ competition.official_notice_url }}" target="_blank" rel="noopener">{% translate "Consulter l’avis officiel" %} {% icon "arrow-up-right" 16 %}</a></dd></div>{% endif %}
       </dl>
     {% endif %}
   </div>
@@ -24,7 +24,7 @@
       {% for paper in competition.papers.all %}
         {% if paper.is_published %}
           <article class="list-card">
-            <div class="card-icon">PDF</div>
+            <div class="card-icon">{% icon "file-text" 20 %}</div>
             <div class="list-card-main"><h3>{{ paper.title }}</h3><p>{{ paper.subject }}</p></div>
             <div class="list-actions">
               <a class="text-link" href="{% url 'competitions:paper_preview' paper.pk %}">{% translate "Visualiser le sujet" %}</a>
@@ -33,7 +33,7 @@
             {% if paper.correction %}
               <div class="correction-actions">
                 <a class="text-link" href="{% url 'competitions:correction_preview' paper.pk %}">{% translate "Visualiser le corrigé" %}</a>
-                <a class="text-link" href="{% url 'competitions:correction_download' paper.pk %}">{% translate "Télécharger le corrigé" %} ↓</a>
+                <a class="text-link" href="{% url 'competitions:correction_download' paper.pk %}">{% translate "Télécharger le corrigé" %} {% icon "download" 16 %}</a>
               </div>
             {% endif %}
           </article>

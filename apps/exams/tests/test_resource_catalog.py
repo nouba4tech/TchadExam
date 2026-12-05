@@ -376,7 +376,7 @@ def test_external_paper_links_to_transcription_without_pdf_preview(client):
     assert "Choisis « Aperçu »".encode() in listing.content
     assert "Transcription textuelle à consulter".encode() in listing.content
     assert source_url.encode() in listing.content
-    assert b"WEB" in listing.content
+    assert b"icon-globe" in listing.content
     assert b"target=\"_blank\" rel=\"noopener noreferrer\"" in listing.content
     assert b"Sujet de math\xc3\xa9matiques" in listing.content
     assert b"2016" in listing.content
@@ -408,7 +408,7 @@ def test_public_physics_pdfs_are_listed_with_source_preview_links(client):
     )
     assert b'href="https://tchadeducation.com/wp-content/uploads/2022/03/' in response.content
     assert b'href="https://tchadeducation.com/download/physique-chimie-sujet-bac-tchad-serie-d-20019/"' in response.content
-    assert b">Aper\xc3\xa7u \xe2\x86\x97</a>" in response.content
+    assert 'Aperçu <svg class="icon icon-arrow-up-right'.encode() in response.content
 
 
 @pytest.mark.django_db

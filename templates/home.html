@@ -5,25 +5,22 @@
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-copy">
-      <span class="eyebrow"><span class="eyebrow-dot"></span> {% translate "L’éducation à portée de clic" %}</span>
+      <span class="eyebrow">{% translate "L’éducation à portée de clic" %}</span>
       <h1>{% translate "Chaque réussite commence par" %} <span>{% translate "une bonne préparation." %}</span></h1>
       <p>{% translate "Retrouve les annales, prépare les concours et développe tes compétences avec des formations pensées pour toi." %}</p>
       <div class="hero-actions">
-        <a class="button" href="{% url 'exams:list' %}">{% translate "Explorer les annales" %} <span aria-hidden="true">→</span></a>
+        <a class="button" href="{% url 'exams:list' %}">{% translate "Explorer les annales" %} {% icon "arrow-right" 16 %}</a>
         <a class="button button-white" href="{% url 'courses:list' %}">{% translate "Découvrir les formations" %}</a>
       </div>
-      <div class="hero-proof"><span class="proof-icon">✓</span> {% translate "Des ressources accessibles pour chaque étape de ton parcours" %}</div>
+      <div class="hero-proof"><span class="proof-icon">{% icon "circle-check" 18 %}</span> {% translate "Des ressources accessibles pour chaque étape de ton parcours" %}</div>
     </div>
     <div class="hero-art" aria-hidden="true">
-      <div class="art-glow"></div>
       <div class="art-card art-card-main">
-        <div class="art-cap">🎓</div>
+        <div class="art-cap">{% icon "graduation-cap" 52 %}</div>
         <div class="art-lines"><i></i><i></i><i></i></div>
-        <div class="art-success"><span>✓</span> {% translate "Objectif réussite" %}</div>
+        <div class="art-success"><span>{% icon "check" 13 %}</span> {% translate "Objectif réussite" %}</div>
       </div>
-      <div class="art-card art-card-note"><span class="note-icon">✦</span><strong>{% translate "Ton avenir" %}</strong><small>{% translate "se construit ici" %}</small></div>
-      <div class="art-sparkle sparkle-one">✦</div><div class="art-sparkle sparkle-two">✦</div>
-      <div class="art-dots"></div>
+      <div class="art-card art-card-note"><span class="note-icon">{% icon "target" 18 %}</span><strong>{% translate "Ton avenir" %}</strong><small>{% translate "se construit ici" %}</small></div>
     </div>
   </div>
 </section>
@@ -38,49 +35,48 @@
 <section class="section container">
   <div class="section-heading">
     <div><span class="eyebrow">{% translate "Révise intelligemment" %}</span><h2>{% translate "Les examens à explorer" %}</h2></div>
-    <a class="text-link" href="{% url 'exams:list' %}">{% translate "Toutes les annales" %} <span>→</span></a>
+    <a class="text-link" href="{% url 'exams:list' %}">{% translate "Toutes les annales" %} {% icon "arrow-right" 16 %}</a>
   </div>
   {% if recent_exams %}
     <div class="card-grid">
       {% for exam in recent_exams %}
       <article class="content-card">
-        <div class="card-icon">▤</div><span class="card-kicker">{{ exam.year }} · {{ exam.country.name }}</span>
+        <div class="card-icon">{% icon "graduation-cap" 20 %}</div><span class="card-kicker">{{ exam.year }} · {{ exam.country.name }}</span>
         <h3>{{ exam.title }}</h3><p>{{ exam.level }}{% if exam.series %} · {% translate "Série" %} {{ exam.series.name }}{% endif %}</p>
-        <a class="card-link" href="{% url 'exams:papers' %}?exam={{ exam.pk }}">{% translate "Voir les sujets" %} <span>→</span></a>
+        <a class="card-link" href="{% url 'exams:papers' %}?exam={{ exam.pk }}">{% translate "Voir les sujets" %} {% icon "arrow-right" 16 %}</a>
       </article>
       {% endfor %}
     </div>
   {% else %}
-    <div class="empty-state"><div class="empty-icon">▤</div><h3>{% translate "Les annales arrivent bientôt" %}</h3><p>{% translate "Les sujets publiés apparaîtront ici. En attendant, découvre les formations disponibles." %}</p><a class="button button-outline" href="{% url 'courses:list' %}">{% translate "Voir les formations" %}</a></div>
+    <div class="empty-state"><div class="empty-icon">{% icon "graduation-cap" 26 %}</div><h3>{% translate "Les annales arrivent bientôt" %}</h3><p>{% translate "Les sujets publiés apparaîtront ici. En attendant, découvre les formations disponibles." %}</p><a class="button button-outline" href="{% url 'courses:list' %}">{% translate "Voir les formations" %}</a></div>
   {% endif %}
 </section>
 <section class="section section-tint">
   <div class="container">
     <div class="section-heading">
       <div><span class="eyebrow">{% translate "Apprends à ton rythme" %}</span><h2>{% translate "Des formations pour avancer" %}</h2></div>
-      <a class="text-link" href="{% url 'courses:list' %}">{% translate "Toutes les formations" %} <span>→</span></a>
+      <a class="text-link" href="{% url 'courses:list' %}">{% translate "Toutes les formations" %} {% icon "arrow-right" 16 %}</a>
     </div>
     {% if featured_courses %}
     <div class="card-grid">
       {% for course in featured_courses %}
       <article class="content-card course-card">
-        {% if course.cover_src %}<img class="course-cover" src="{{ course.cover_src }}" alt="">{% else %}<div class="course-cover course-cover-placeholder">✦</div>{% endif %}
+        {% if course.cover_src %}<img class="course-cover" src="{{ course.cover_src }}" alt="">{% else %}<div class="course-cover course-cover-placeholder">{% icon "book-open" 36 %}</div>{% endif %}
         <span class="card-kicker">{{ course.category.name }}</span><h3>{{ course.title }}</h3>
         <p>{{ course.summary }}</p><div class="course-meta"><span>{% blocktranslate count count=course.lesson_count %}{{ count }} leçon{% plural %}{{ count }} leçons{% endblocktranslate %}</span><strong>{% if course.price %}{{ course.price }} XAF{% else %}{% translate "Gratuit" %}{% endif %}</strong></div>
-        <a class="card-link" href="{{ course.get_absolute_url }}">{% translate "Découvrir" %} <span>→</span></a>
+        <a class="card-link" href="{{ course.get_absolute_url }}">{% translate "Découvrir" %} {% icon "arrow-right" 16 %}</a>
       </article>
       {% endfor %}
     </div>
     {% else %}
-    <div class="empty-state"><div class="empty-icon">✦</div><h3>{% translate "De nouvelles formations se préparent" %}</h3><p>{% translate "Reviens bientôt pour découvrir nos premiers parcours d’apprentissage." %}</p></div>
+    <div class="empty-state"><div class="empty-icon">{% icon "book-open" 26 %}</div><h3>{% translate "De nouvelles formations se préparent" %}</h3><p>{% translate "Reviens bientôt pour découvrir nos premiers parcours d’apprentissage." %}</p></div>
     {% endif %}
   </div>
 </section>
 <section class="section container">
   <div class="cta-panel">
     <div><span class="eyebrow eyebrow-light">{% translate "Prêt à commencer ?" %}</span><h2>{% translate "Fais de cette année ton année." %}</h2><p>{% translate "Crée ton compte pour sauvegarder tes ressources et suivre ta progression." %}</p></div>
-    <a class="button button-white" href="{% if user.is_authenticated %}{% url 'learning:my_courses' %}{% else %}{% url 'accounts:register' %}{% endif %}">{% if user.is_authenticated %}{% translate "Mon espace" %}{% else %}{% translate "Rejoindre TchadExam" %}{% endif %} <span>→</span></a>
-    <div class="cta-orb" aria-hidden="true"></div>
+    <a class="button button-white" href="{% if user.is_authenticated %}{% url 'learning:my_courses' %}{% else %}{% url 'accounts:register' %}{% endif %}">{% if user.is_authenticated %}{% translate "Mon espace" %}{% else %}{% translate "Rejoindre TchadExam" %}{% endif %} {% icon "arrow-right" 16 %}</a>
   </div>
 </section>
 {% endblock %}

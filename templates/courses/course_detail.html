@@ -3,7 +3,7 @@
 {% block title %}{{ course.title }} — {{ SITE_NAME }}{% endblock %}
 {% block content %}
 <section class="section container">
-  <a class="back-link" href="{% url 'courses:list' %}">← {% translate "Toutes les formations" %}</a>
+  <a class="back-link" href="{% url 'courses:list' %}">{% icon "arrow-left" 16 %} {% translate "Toutes les formations" %}</a>
   <div class="detail-card">
     <span class="eyebrow">{{ course.category.name }}</span>
     <h1>{{ course.title }}</h1>
@@ -14,7 +14,7 @@
       <strong>{% if course.price %}{{ course.price }} XAF{% else %}{% translate "Gratuit" %}{% endif %}</strong>
     </div>
     {% if course.external_url %}
-      <p><a class="button" href="{{ course.external_url }}" target="_blank" rel="noopener">{% translate "Acheter la formation" %} →</a></p>
+      <p><a class="button" href="{{ course.external_url }}" target="_blank" rel="noopener">{% translate "Acheter la formation" %} {% icon "arrow-right" 16 %}</a></p>
       <p class="muted">{% translate "Paiement sécurisé par Mobile Money ou carte sur notre boutique Maketou. Le guide PDF est envoyé immédiatement après l'achat." %}</p>
     {% endif %}
   </div>
@@ -30,7 +30,7 @@
             <details class="lesson-preview"><summary>{% translate "Lire l'extrait gratuit" %}</summary>{{ lesson.content|linebreaks }}</details>
           {% endif %}
           {% if lesson.resource and lesson.is_preview or lesson.resource and has_course_access %}
-            <a class="text-link" href="{% url 'courses:lesson_download' lesson.pk %}">{% translate "Télécharger le document" %} ↓</a>
+            <a class="text-link" href="{% url 'courses:lesson_download' lesson.pk %}">{% translate "Télécharger le document" %} {% icon "download" 16 %}</a>
           {% endif %}
         </div>
       {% empty %}
