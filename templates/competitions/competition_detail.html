@@ -19,10 +19,12 @@
     {% endif %}
   </div>
   <h2 class="subheading">{% translate "Sujets disponibles" %}</h2>
-  {% if competition.papers.all %}
-    <div class="doc-list" data-show-more="4">
-      {% for paper in competition.papers.all %}
-        {% if paper.is_published and paper.has_document %}
+  {% if papers %}
+    {% regroup papers by section as sections %}
+    {% for group in sections %}
+      {% if group.grouper %}<h3 class="doc-section">{{ group.grouper }} <span>{{ group.list|length }}</span></h3>{% endif %}
+      <div class="doc-list" data-show-more="4">
+        {% for paper in group.list %}
           <article class="doc-card">
             {% if paper.cover %}<img class="doc-cover" src="{% static paper.cover %}" alt="" loading="lazy" width="120" height="160">{% else %}<div class="card-icon">{% icon "file-text" 20 %}</div>{% endif %}
             <div class="doc-main">
@@ -35,9 +37,9 @@
               </div>
             </div>
           </article>
-        {% endif %}
-      {% endfor %}
-    </div>
+        {% endfor %}
+      </div>
+    {% endfor %}
   {% else %}
     <p class="muted">{% translate "Aucun sujet n’est encore disponible." %}</p>
   {% endif %}

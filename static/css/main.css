@@ -401,3 +401,5 @@ html[dir="rtl"] .card-icon { margin-inline-end: 0; }
 .doc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: auto; }
 .doc-actions .button-small { min-height: 36px; padding-inline: 12px; gap: 6px; font-size: .85rem; }
 @media (max-width: 760px) { .doc-list { grid-template-columns: 1fr; } }
+.doc-section { display: flex; align-items: center; gap: 10px; margin: 30px 0 14px; font-size: 1.15rem; color: var(--blue-950); } .doc-section span { padding: 2px 9px; border-radius: 99px; background: var(--blue-100); color: var(--blue-800); font-size: .78rem; font-weight: 700; }
+.scope-title { margin: 34px 0 16px; font-size: 1.35rem; text-transform: none; } .card-muted { opacity: .72; } .card-muted:hover { opacity: 1; }

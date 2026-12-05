@@ -56,6 +56,7 @@ class CompetitionPaper(TimeStampedModel):
     bundled_file = models.CharField("document intégré", max_length=255, blank=True)
     bundled_correction = models.CharField("corrigé intégré", max_length=255, blank=True)
     cover = models.CharField("couverture (chemin static)", max_length=255, blank=True)
+    section = models.CharField("rubrique", max_length=120, blank=True, help_text="Ex. ISE option Économie.")
     order = models.PositiveSmallIntegerField("ordre", default=0)
     is_published = models.BooleanField("publié", default=False)
 

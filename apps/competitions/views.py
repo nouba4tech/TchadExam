@@ -1,6 +1,8 @@
+from django.db.models import Count, Q
 from django.http import FileResponse, Http404
 from django.shortcuts import get_object_or_404, redirect, render
 from django.templatetags.static import static
+from django.utils.translation import gettext as _
 
 from .forms import CompetitionFilterForm
 from .models import Competition, CompetitionPaper, Organization
@@ -18,12 +20,23 @@ def competition_list(request):
             competitions = competitions.filter(
                 organization=filter_form.cleaned_data["organization"]
             )
-    organizations = Organization.objects.order_by("name")
+    competitions = competitions.annotate(
+        doc_count=Count("papers", filter=Q(papers__is_published=True))
+    ).order_by("-doc_count", "title")
+    scope_groups = [
+        (label, [c for c in competitions if c.scope == value])
+        for value, label in (
+            (Competition.Scope.INTERNATIONAL, _("Concours internationaux")),
+            (Competition.Scope.NATIONAL, _("Concours nationaux")),
+        )
+    ]
+    organizations = Organization.objects.filter(competitions__is_published=True).distinct().order_by("name")
     return render(
         request,
         "competitions/competition_list.html",
         {
             "competitions": competitions,
+            "scope_groups": [(label, items) for label, items in scope_groups if items],
             "filter_form": filter_form,
             "organizations": organizations,
         },
@@ -36,7 +49,9 @@ def competition_detail(request, pk):
         pk=pk,
         is_published=True,
     )
-    return render(request, "competitions/competition_detail.html", {"competition": competition})
+    papers = [p for p in competition.papers.all() if p.is_published and p.has_document]
+    papers.sort(key=lambda p: (p.order, p.id))
+    return render(request, "competitions/competition_detail.html", {"competition": competition, "papers": papers})
 
 
 def paper_download(request, pk):
