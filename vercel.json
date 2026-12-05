@@ -1,27 +1,15 @@
 {
-  "buildCommand": "bash scripts/vercel_build.sh",
   "framework": null,
-  "builds": [
-    {
-      "src": "static/**",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "api/index.py",
-      "use": "@vercel/python",
-      "config": {
-        "excludeFiles": "{static/**,staticfiles/**,Sujets/**,produits/**,docs/**,data/**,scripts/**,locale/**/*.po,**/tests/**,**/__pycache__/**}"
-      }
+  "installCommand": "echo 'dépendances installées par le script de build'",
+  "buildCommand": "bash scripts/vercel_build.sh",
+  "outputDirectory": "public",
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 30,
+      "excludeFiles": "{static/**,staticfiles/**,public/**,Sujets/**,produits/**,docs/**,data/**,scripts/**,corrections/**,db.sqlite3,**/tests/**,**/__pycache__/**}"
     }
-  ],
-  "routes": [
-    {
-      "src": "/static/(.*)",
-      "dest": "/static/$1"
-    },
-    {
-      "src": "/(.*)",
-      "dest": "api/index.py"
-    }
+  },
+  "rewrites": [
+    { "source": "/((?!static/).*)", "destination": "/api/index" }
   ]
 }

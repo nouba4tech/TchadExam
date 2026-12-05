@@ -20,3 +20,4 @@ media/
 
 # Clé de chiffrement des corrigés (à mettre aussi dans CORRECTIONS_KEY sur Vercel)
 .corrections.key
+public/

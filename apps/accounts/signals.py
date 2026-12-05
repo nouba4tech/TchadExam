@@ -6,6 +6,7 @@ from .models import Profile
 
 
 @receiver(post_save, sender=settings.AUTH_USER_MODEL)
-def create_user_profile(sender, instance, created, **kwargs):
-    if created:
+def create_user_profile(sender, instance, created, raw=False, **kwargs):
+    # raw : chargement de données (loaddata), le profil est importé avec l'utilisateur.
+    if created and not raw:
         Profile.objects.get_or_create(user=instance)

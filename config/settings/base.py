@@ -75,6 +75,7 @@ ASGI_APPLICATION = "config.asgi.application"
 DATABASE_URL = os.getenv("DATABASE_URL", "").strip()
 if DATABASE_URL.startswith("postgres://") or DATABASE_URL.startswith("postgresql://"):
     import re
+    from urllib.parse import unquote
 
     match = re.match(
         r"postgres(?:ql)?://(?P<user>[^:]+):(?P<password>[^@]*)@(?P<host>[^:/]+)"
@@ -88,7 +89,7 @@ if DATABASE_URL.startswith("postgres://") or DATABASE_URL.startswith("postgresql
             "ENGINE": "django.db.backends.postgresql",
             "NAME": match.group("name"),
             "USER": match.group("user"),
-            "PASSWORD": match.group("password"),
+            "PASSWORD": unquote(match.group("password")),
             "HOST": match.group("host"),
             "PORT": match.group("port") or "5432",
         }

@@ -40,6 +40,8 @@ if _csrf_origins:
 if DATABASES["default"]["ENGINE"] == "django.db.backends.postgresql":  # noqa: F405
     DATABASES["default"]["CONN_MAX_AGE"] = int(os.getenv("DB_CONN_MAX_AGE", "60"))  # noqa: F405
     DATABASES["default"]["OPTIONS"] = {"sslmode": os.getenv("DB_SSLMODE", "require")}  # noqa: F405
+    # Pool de connexions Neon (PgBouncer) : pas de curseurs côté serveur.
+    DATABASES["default"]["DISABLE_SERVER_SIDE_CURSORS"] = True  # noqa: F405
 
 # --- Fichiers téléversés (admin) ----------------------------------------------
 # Stockage S3 compatible (Cloudflare R2, Backblaze, AWS, Supabase Storage…).
