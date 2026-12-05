@@ -29,7 +29,7 @@ else
   $PY manage.py import_corrections
   $PY manage.py seed_study_resources
   $PY manage.py seed_formations
-  $PY manage.py seed_concours_capesa
+  $PY manage.py seed_concours
 fi
 
 # Fichiers statiques servis directement par Vercel depuis public/static/.

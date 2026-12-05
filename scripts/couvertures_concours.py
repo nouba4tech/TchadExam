@@ -13,7 +13,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE))
-from apps.competitions.capesa import documents  # noqa: E402  (module sans Django)
+from apps.competitions import capesa, eamac  # noqa: E402  (modules sans Django)
 
 OUT = BASE / "static" / "img" / "concours"
 EDGE = [
@@ -28,7 +28,7 @@ ICONS = {
 }
 
 
-def cover_html(contest, label, main, icon):
+def cover_html(contest, label, main, icon, foot):
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{{margin:0;width:600px;height:800px;overflow:hidden}}
 body{{font-family:'Segoe UI',Arial,sans-serif;background:#eaf3ff;color:#09245d;box-sizing:border-box;
@@ -45,7 +45,7 @@ h1{{font-size:78px;line-height:1.02;margin:10px 0 0;font-weight:800;letter-spaci
 <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round"
 stroke-linejoin="round">{ICONS[icon]}</svg></div>
 <div class="label">{html.escape(label)}</div><h1>{html.escape(main)}</h1></div>
-<div class="foot">CAPESA · ENSEA · ENSAE · ISSEA · ENEAM<br><strong>TchadExam</strong></div>
+<div class="foot">{html.escape(foot)}<br><strong>TchadExam</strong></div>
 </body></html>"""
 
 
@@ -54,9 +54,10 @@ def main():
     if not edge:
         raise SystemExit("Microsoft Edge introuvable.")
     with tempfile.TemporaryDirectory() as tmp:
-        for doc in documents():
+        for doc in capesa.documents() + eamac.documents():
             page = Path(tmp) / "cover.html"
-            page.write_text(cover_html(doc["short"], doc["label"], doc["main"], doc["icon"]), "utf-8")
+            foot = "ASECNA · Niamey" if doc["cover"].startswith("img/concours/eamac") else "CAPESA · ENSEA · ENSAE · ISSEA · ENEAM"
+            page.write_text(cover_html(doc["short"], doc["label"], doc["main"], doc["icon"], foot), "utf-8")
             name = doc["cover"].removeprefix("img/concours/")
             target = OUT / name
             target.parent.mkdir(parents=True, exist_ok=True)
