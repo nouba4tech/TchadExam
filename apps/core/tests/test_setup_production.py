@@ -30,3 +30,12 @@ def test_setup_without_variables_does_nothing(db, monkeypatch):
         monkeypatch.delenv(name, raising=False)
     call_command("setup_production")
     assert not User.objects.exists() and not MobileMoneyAccount.objects.exists()
+
+
+def test_icons_are_single_closed_svg():
+    from apps.core.icons import ICONS
+    from apps.core.templatetags.core_tags import icon
+
+    for name in ICONS:
+        html = str(icon(name))
+        assert html.count("<svg") == 1 and html.count("</svg>") == 1, name

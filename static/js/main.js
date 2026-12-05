@@ -16,6 +16,13 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  // Ferme les menus déroulants de l'en-tête au clic extérieur.
+  document.addEventListener("click", function (event) {
+    document.querySelectorAll(".nav-menu[open]").forEach(function (menu) {
+      if (!menu.contains(event.target)) menu.removeAttribute("open");
+    });
+  });
+
   var languageSelect = document.querySelector("#language-select");
   if (languageSelect) {
     languageSelect.addEventListener("change", function () {

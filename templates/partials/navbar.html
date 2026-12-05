@@ -1,38 +1,75 @@
 {% load static i18n %}
+{% with path=request.path %}
 <header class="site-header">
   <nav class="nav container" aria-label="{% translate 'Navigation principale' %}">
     <a class="brand" href="{% url 'home' %}" aria-label="{% translate 'Accueil TchadExam' %}">
-      <img src="{% static 'img/logo.jpg' %}" alt="Tchad Exam" width="188" height="63">
+      <img src="{% static 'img/logo.jpg' %}" alt="Tchad Exam" width="132" height="44">
     </a>
+
+    <form class="nav-search" action="{% url 'exams:papers' %}" method="get" role="search">
+      {% icon "search" 18 %}
+      <label class="visually-hidden" for="nav-search-input">{% translate "Rechercher" %}</label>
+      <input id="nav-search-input" type="search" name="q" placeholder="{% translate 'Rechercher un sujet, une matière…' %}" value="{{ request.GET.q|default:'' }}">
+    </form>
+
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="{% translate 'Ouvrir le menu' %}">
-      <span></span><span></span><span></span>
+      {% icon "menu" 24 %}
     </button>
+
     <div class="nav-links" id="nav-links">
-      <a href="{% url 'exams:list' %}">{% translate "Examens" %}</a>
-      <a href="{% url 'exams:resources' %}">{% translate "Ressources" %}</a>
-      <a href="{% url 'competitions:list' %}">{% translate "Concours" %}</a>
-      <a href="{% url 'courses:list' %}">{% translate "Formations" %}</a>
+      <a class="nav-item{% if path == '/' %} is-active{% endif %}" href="{% url 'home' %}">{% icon "house" 22 %}<span>{% translate "Accueil" %}</span></a>
+      <a class="nav-item{% if '/examens/' in path and '/ressources/' not in path %} is-active{% endif %}" href="{% url 'exams:list' %}">{% icon "graduation-cap" 22 %}<span>{% translate "Examens" %}</span></a>
+      <a class="nav-item{% if '/ressources/' in path %} is-active{% endif %}" href="{% url 'exams:resources' %}">{% icon "library" 22 %}<span>{% translate "Ressources" %}</span></a>
+      <a class="nav-item{% if '/concours/' in path %} is-active{% endif %}" href="{% url 'competitions:list' %}">{% icon "trophy" 22 %}<span>{% translate "Concours" %}</span></a>
+      <a class="nav-item{% if '/formations/' in path %} is-active{% endif %}" href="{% url 'courses:list' %}">{% icon "book-open" 22 %}<span>{% translate "Formations" %}</span></a>
       {% if user.is_authenticated %}
-        <a href="{% url 'learning:my_courses' %}">{% translate "Mon apprentissage" %}</a>
-        <a href="{% url 'payments:my_purchases' %}">{% translate "Mes corrigés" %}</a>
-        <a class="button button-small button-outline" href="{% url 'accounts:profile' %}">{% translate "Mon compte" %}</a>
-        <form class="inline-form" action="{% url 'accounts:logout' %}" method="post">
-          {% csrf_token %}<button class="nav-logout" type="submit">{% translate "Déconnexion" %}</button>
-        </form>
+      <a class="nav-item{% if 'corriges' in path %} is-active{% endif %}" href="{% url 'payments:my_purchases' %}">{% icon "file-check" 22 %}<span>{% translate "Mes corrigés" %}</span></a>
+      {% endif %}
+
+      <details class="nav-menu">
+        <summary class="nav-item">{% icon "menu" 22 %}<span>{% translate "Plus" %} {% icon "chevron-down" 12 "nav-caret" %}</span></summary>
+        <div class="nav-dropdown">
+          {% if user.is_authenticated %}
+          <a href="{% url 'learning:my_courses' %}">{% icon "notebook-pen" 18 %} {% translate "Mon apprentissage" %}</a>
+          <a href="{% url 'community:favorites' %}">{% icon "heart" 18 %} {% translate "Mes favoris" %}</a>
+          {% endif %}
+          <a href="{% url 'payments:plans' %}">{% icon "badge-check" 18 %} {% translate "Abonnements" %}</a>
+          <form class="nav-language" action="{% url 'set_language' %}" method="post">
+            {% csrf_token %}
+            <input type="hidden" name="next" value="{{ request.get_full_path }}">
+            {% icon "languages" 18 %}
+            <label class="visually-hidden" for="language-select">{% translate "Langue" %}</label>
+            <select id="language-select" name="language" aria-label="{% translate 'Langue' %}">
+              {% for code, language in LANGUAGES %}
+                <option value="{{ code }}" lang="{{ code }}" {% if code == LANGUAGE_CODE %}selected{% endif %}>{{ language }}</option>
+              {% endfor %}
+            </select>
+          </form>
+        </div>
+      </details>
+
+      {% if user.is_authenticated %}
+      <details class="nav-menu nav-user">
+        <summary>
+          <span class="nav-avatar">{{ user.first_name|default:user.username|slice:":1"|upper }}</span>
+          <span class="nav-username">{{ user.first_name|default:user.username|upper }}</span>
+          {% icon "chevron-down" 16 "nav-caret" %}
+        </summary>
+        <div class="nav-dropdown nav-dropdown-right">
+          <a href="{% url 'accounts:profile' %}">{% icon "user-round" 18 %} {% translate "Mon compte" %}</a>
+          <a href="{% url 'learning:my_courses' %}">{% icon "notebook-pen" 18 %} {% translate "Mon apprentissage" %}</a>
+          <a href="{% url 'payments:my_purchases' %}">{% icon "file-check" 18 %} {% translate "Mes corrigés" %}</a>
+          {% if user.is_staff %}<a href="{% url 'admin:index' %}">{% icon "settings" 18 %} {% translate "Administration" %}</a>{% endif %}
+          <form action="{% url 'accounts:logout' %}" method="post">
+            {% csrf_token %}<button class="nav-logout" type="submit">{% icon "log-out" 18 %} {% translate "Déconnexion" %}</button>
+          </form>
+        </div>
+      </details>
       {% else %}
-        <a class="nav-login" href="{% url 'accounts:login' %}">{% translate "Connexion" %}</a>
-        <a class="button button-small" href="{% url 'accounts:register' %}">{% translate "Créer un compte" %}</a>
+      <a class="nav-item{% if '/connexion/' in path %} is-active{% endif %}" href="{% url 'accounts:login' %}">{% icon "log-in" 22 %}<span>{% translate "Connexion" %}</span></a>
+      <a class="button button-small nav-register" href="{% url 'accounts:register' %}">{% icon "user-plus" 18 %} {% translate "Créer un compte" %}</a>
       {% endif %}
     </div>
-    <form class="language-switch" action="{% url 'set_language' %}" method="post">
-      {% csrf_token %}
-      <input type="hidden" name="next" value="{{ request.get_full_path }}">
-      <label class="visually-hidden" for="language-select">{% translate "Langue" %}</label>
-      <select id="language-select" name="language" aria-label="{% translate 'Langue' %}">
-        {% for code, language in LANGUAGES %}
-          <option value="{{ code }}" lang="{{ code }}" {% if code == LANGUAGE_CODE %}selected{% endif %}>{{ language }}</option>
-        {% endfor %}
-      </select>
-    </form>
   </nav>
 </header>
+{% endwith %}
