@@ -246,11 +246,11 @@ def banner_html(meta):
     icon = COVER_ICONS.get(meta["slug"], "")
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{{margin:0;width:1200px;height:480px;overflow:hidden}}
-body{{font-family:'Segoe UI',Arial,sans-serif;background:#0b1730;color:#fff;box-sizing:border-box;
+body{{font-family:'Segoe UI',Arial,sans-serif;background:#eaf3ff;color:#09245d;box-sizing:border-box;
 padding:0 80px;display:flex;align-items:center;gap:56px}}
 .tile{{flex-shrink:0;display:grid;place-items:center;width:180px;height:180px;border-radius:32px;background:#1762d1}}
 .tile svg{{width:100px;height:100px}}
-.cat{{font-size:30px;font-weight:600;color:#9fb6d9;margin-bottom:14px}}
+.cat{{font-size:30px;font-weight:700;color:#1762d1;margin-bottom:14px}}
 h1{{font-size:76px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-1px}}
 </style></head><body>
 <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round"

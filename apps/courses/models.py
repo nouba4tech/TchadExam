@@ -57,7 +57,8 @@ class Course(TimeStampedModel):
         if self.cover:
             return self.cover.url
         if self.external_url:
-            return static(f"img/formations/{self.slug}.png")
+            # ?v= : force le rechargement quand les visuels sont régénérés.
+            return static(f"img/formations/{self.slug}.png") + "?v=3"
         return ""
 
 
