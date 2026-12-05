@@ -1,6 +1,6 @@
 # Mise en ligne et configuration de production
 
-Le site est déployé sur Vercel ([vercel.json](../vercel.json)). Chaque déploiement installe les dépendances, applique les migrations, charge les contenus (`seed_bac_d_papers`, `import_banque_sujets`, `seed_study_resources`, `seed_formations`) puis collecte les fichiers statiques. Toutes ces commandes peuvent être relancées sans créer de doublons.
+Le site est déployé sur Vercel ([vercel.json](../vercel.json)). Chaque déploiement installe les dépendances, applique les migrations, prépare l'administrateur et les numéros Mobile Money (`setup_production`), charge les contenus (`seed_bac_d_papers`, `import_banque_sujets`, `import_corrections`, `seed_study_resources`, `seed_formations`) puis collecte les fichiers statiques. Toutes ces commandes peuvent être relancées sans créer de doublons.
 
 Les variables ci-dessous se règlent dans Vercel › Project › Settings › Environment Variables, puis un nouveau déploiement les applique.
 
@@ -11,7 +11,27 @@ Sans `DATABASE_URL`, le site utilise SQLite. Sur Vercel, ce fichier n'est pas co
 1. Crée une base PostgreSQL gratuite sur [Neon](https://neon.tech) (région Europe, la plus proche du Tchad).
 2. Copie l'URL de connexion (`postgresql://…`) dans `DATABASE_URL`.
 3. Redéploie : les migrations et les contenus sont créés automatiquement.
-4. Crée le compte administrateur depuis ton poste, avec la même `DATABASE_URL` dans `.env` : `python manage.py createsuperuser`.
+4. Le compte administrateur est créé au déploiement si `ADMIN_USERNAME`, `ADMIN_EMAIL` et `ADMIN_PASSWORD` sont définis (commande `setup_production`). Il n'est créé qu'une fois : change ensuite le mot de passe depuis l'admin si besoin.
+
+## 1 bis. Corrigés payants (500 F) et Mobile Money
+
+Les corrigés rédigés sont dans `corrections/`, qui n'est jamais committé : le dépôt est public. Ils sont publiés sous forme chiffrée dans `data/corrections.enc`, et le déploiement les déchiffre puis les importe avec la clé `CORRECTIONS_KEY`.
+
+| Variable | Valeur |
+| --- | --- |
+| `CORRECTIONS_KEY` | contenu du fichier `.corrections.key` à la racine du projet (sur ton poste uniquement) |
+| `MOBILE_MONEY_ACCOUNTS` | numéros qui reçoivent les 500 F, ex. `Airtel Money\|66xxxxxx\|Nom du titulaire\|*211# puis Transfert ; Moov Money\|99xxxxxx\|Nom du titulaire` |
+
+Après avoir modifié un corrigé :
+
+```powershell
+python manage.py pack_corrections   # rechiffre data/corrections.enc
+git add data/corrections.enc; git commit -m "Met à jour les corrigés"; git push
+```
+
+**Ne perds pas `.corrections.key`** : sans elle, le paquet ne peut plus être déchiffré. Garde une copie du dossier `corrections/` et de la clé hors de ton ordinateur. Sans `CORRECTIONS_KEY` (ou avec une mauvaise clé), le site se déploie quand même, mais sans corrigés.
+
+Validation des paiements : l'élève envoie 500 F sur un des numéros, saisit la référence du SMS, puis tu valides dans l'admin (Paiements › Achats de corrigés › action « Valider »). Le corrigé est alors débloqué pour toutes les séries qui partagent le sujet.
 
 ## 2. Fichiers téléversés depuis l'admin
 

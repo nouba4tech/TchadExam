@@ -17,3 +17,6 @@ media/
 
 # Corrigés payants : jamais dans le dépôt public
 /corrections/
+
+# Clé de chiffrement des corrigés (à mettre aussi dans CORRECTIONS_KEY sur Vercel)
+.corrections.key
