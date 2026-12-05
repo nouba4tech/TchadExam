@@ -29,4 +29,52 @@ document.addEventListener("DOMContentLoaded", function () {
       languageSelect.form.submit();
     });
   }
+
+  // Mot de passe : afficher/masquer et proposition d'un mot de passe sûr.
+  var passwordField = document.querySelector("[data-password-field]");
+  if (passwordField) {
+    var toggleButton = document.querySelector("[data-toggle-password]");
+    var generateButton = document.querySelector("[data-generate-password]");
+    var copyButton = document.querySelector("[data-copy-password]");
+    var setVisible = function (visible) {
+      passwordField.type = visible ? "text" : "password";
+      if (toggleButton) toggleButton.setAttribute("aria-pressed", String(visible));
+    };
+    if (toggleButton) {
+      toggleButton.addEventListener("click", function () {
+        setVisible(passwordField.type === "password");
+      });
+    }
+    var generatePassword = function () {
+      // Sans caractères ambigus (0/O, 1/l/I) pour pouvoir le recopier facilement.
+      var sets = ["ABCDEFGHJKLMNPQRSTUVWXYZ", "abcdefghijkmnopqrstuvwxyz", "23456789", "!@#$%*?-_"];
+      var all = sets.join("");
+      var random = new Uint32Array(16);
+      window.crypto.getRandomValues(random);
+      var chars = sets.map(function (set, i) { return set[random[i] % set.length]; });
+      for (var i = sets.length; i < 16; i++) chars.push(all[random[i] % all.length]);
+      var order = new Uint32Array(chars.length);
+      window.crypto.getRandomValues(order);
+      for (var j = chars.length - 1; j > 0; j--) {
+        var k = order[j] % (j + 1);
+        var tmp = chars[j]; chars[j] = chars[k]; chars[k] = tmp;
+      }
+      return chars.join("");
+    };
+    if (generateButton) {
+      generateButton.addEventListener("click", function () {
+        passwordField.value = generatePassword();
+        setVisible(true);
+        passwordField.dispatchEvent(new Event("input", { bubbles: true }));
+        if (copyButton) copyButton.hidden = false;
+      });
+    }
+    if (copyButton && navigator.clipboard) {
+      copyButton.addEventListener("click", function () {
+        navigator.clipboard.writeText(passwordField.value).then(function () {
+          copyButton.querySelector("span").textContent = copyButton.dataset.copied || "Copié";
+        });
+      });
+    }
+  }
 });

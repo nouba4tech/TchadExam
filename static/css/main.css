@@ -354,3 +354,13 @@ html[dir="rtl"] .card-icon { margin-inline-end: 0; }
   .brand img { height: 32px; }
   .nav-search input { height: 38px; font-size: .85rem; }
 }
+
+/* Mot de passe : affichage et générateur */
+.password-input { position: relative; }
+.password-input input { padding-right: 46px; }
+.password-toggle { position: absolute; top: 50%; right: 6px; display: grid; place-items: center; width: 34px; height: 34px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; transform: translateY(-50%); }
+.password-toggle:hover, .password-toggle[aria-pressed="true"] { background: var(--blue-50); color: var(--blue-700); }
+.password-tools { display: flex; flex-wrap: wrap; gap: 8px; }
+.password-generate, .password-copy { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border: 1px solid #c9dcf9; border-radius: 8px; background: var(--blue-50); color: var(--blue-800); font-size: .82rem; font-weight: 700; cursor: pointer; }
+.password-generate:hover, .password-copy:hover { background: var(--blue-100); }
+.password-copy[hidden] { display: none; }

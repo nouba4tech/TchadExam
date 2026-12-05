@@ -155,3 +155,7 @@ CINETPAY_CHANNELS = os.getenv("CINETPAY_CHANNELS", "ALL")
 CORRECTION_PRICE = int(os.getenv("CORRECTION_PRICE", "500"))
 # Adresse prévenue à chaque nouvelle demande de validation de paiement.
 PAYMENT_ALERT_EMAIL = os.getenv("PAYMENT_ALERT_EMAIL", "").strip()
+
+# Session conservée 90 jours : l’élève reste connecté sans retaper son mot de passe.
+SESSION_COOKIE_AGE = 60 * 60 * 24 * 90
+SESSION_EXPIRE_AT_BROWSER_CLOSE = False
