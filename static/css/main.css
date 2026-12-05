@@ -364,3 +364,4 @@ html[dir="rtl"] .card-icon { margin-inline-end: 0; }
 .password-generate, .password-copy { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border: 1px solid #c9dcf9; border-radius: 8px; background: var(--blue-50); color: var(--blue-800); font-size: .82rem; font-weight: 700; cursor: pointer; }
 .password-generate:hover, .password-copy:hover { background: var(--blue-100); }
 .password-copy[hidden] { display: none; }
+.course-cover { object-position: center; }

@@ -202,21 +202,61 @@ les fonctionnalités et les tarifs sur leurs sites officiels.</p>
 </body></html>"""
 
 
+# Icônes Lucide (https://lucide.dev, licence ISC) affichées sur les couvertures.
+COVER_ICONS = {
+    'ia-au-quotidien': '<path d="M12 13h4" /> <path d="M12 18h6a2 2 0 0 1 2 2v1" /> <path d="M12 8h8" /> <path d="M12 9a4.17 4.17 0 0 1-3 4" /> <path d="M16 8V5a2 2 0 0 1 2-2" /> <path d="M6 18a4 4 0 0 1-2-7.465" /> <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /> <path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" /> <circle cx="16" cy="13" r=".5" fill="currentColor" /> <circle cx="18" cy="3" r=".5" fill="currentColor" /> <circle cx="20" cy="21" r=".5" fill="currentColor" /> <circle cx="20" cy="8" r=".5" fill="currentColor" />',
+    'prompt-engineering': '<path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /> <path d="M7 11h10" /> <path d="M7 15h6" /> <path d="M7 7h8" />',
+    'maitriser-claude': '<path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" />',
+    'art-oratoire': '<path d="M12 19v3" /> <path d="M19 10v2a7 7 0 0 1-14 0v-2" /> <rect x="9" y="2" width="6" height="13" rx="3" />',
+    'ecommerce-afrique': '<path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" /> <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" /> <circle cx="18" cy="20" r="2" /> <circle cx="8" cy="20" r="2" />',
+    'dropshipping-afrique': '<path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /> <path d="M12 22V12" /> <polyline points="3.29 7 12 12 20.71 7" /> <path d="m7.5 4.27 9 5.15" />',
+    'growth-hacking': '<path d="M16 7h6v6" /> <path d="m22 7-8.5 8.5-5-5L2 17" />',
+    'cybersecurite-essentielle': '<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" />',
+    'canva-zero-a-pro': '<path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /> <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /> <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /> <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /> <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />',
+    'capcut-montage-video': '<path d="m12.296 3.464 3.02 3.956" /> <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" /> <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /> <path d="m6.18 5.276 3.1 3.899" />',
+}
+
+
 def cover_html(meta):
+    """Couverture sobre aux couleurs de TchadExam : fond uni, icône, typographie nette."""
+    icon = COVER_ICONS.get(meta["slug"], "")
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{{margin:0;width:1200px;height:1200px;overflow:hidden}}
-body{{font-family:'Segoe UI',Arial,sans-serif;color:#fff;
-background:radial-gradient(circle at 80% 15%, rgba(255,255,255,.18) 0 160px, transparent 161px),
-linear-gradient(150deg,{meta['couleur']} 0%,#0b1220 85%);display:flex;flex-direction:column;justify-content:space-between;
-padding:90px;box-sizing:border-box}}
-.cat{{font-size:30px;letter-spacing:.25em;text-transform:uppercase;opacity:.9}}
-h1{{font-size:88px;line-height:1.05;margin:0 0 30px;font-weight:800}}
-.acc{{font-size:38px;line-height:1.3;opacity:.95}}
-.foot{{display:flex;justify-content:space-between;align-items:center;font-size:30px}}
-.badge{{background:#fff;color:#0b1220;border-radius:60px;padding:18px 38px;font-weight:800;font-size:36px}}
-</style></head><body><div class="cat">Formation · {html.escape(meta['categorie'])}</div>
-<div><h1>{html.escape(meta.get('titre_court', meta['titre']))}</h1><div class="acc">{html.escape(meta['accroche'])}</div></div>
-<div class="foot"><span>{AUTEUR}</span><span class="badge">Guide PDF</span></div></body></html>"""
+body{{font-family:'Segoe UI',Arial,sans-serif;background:#0b1730;color:#fff;box-sizing:border-box;
+padding:96px;display:flex;flex-direction:column;justify-content:space-between}}
+.top{{display:flex;align-items:center;gap:22px;font-size:30px;font-weight:600;color:#9fb6d9}}
+.tile{{display:grid;place-items:center;width:150px;height:150px;border-radius:28px;background:#1762d1}}
+.tile svg{{width:84px;height:84px}}
+h1{{font-size:96px;line-height:1.04;margin:56px 0 28px;font-weight:800;letter-spacing:-1px}}
+.acc{{font-size:38px;line-height:1.35;color:#c7d2e3;max-width:960px}}
+.foot{{display:flex;justify-content:space-between;align-items:center;padding-top:36px;border-top:2px solid rgba(255,255,255,.14);
+font-size:30px;color:#c7d2e3}}
+.foot strong{{color:#fff}}
+.badge{{border:2px solid #fff;color:#fff;border-radius:12px;padding:14px 30px;font-weight:700;font-size:32px}}
+</style></head><body>
+<div><div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round"
+stroke-linejoin="round">{icon}</svg></div>
+<h1>{html.escape(meta.get('titre_court', meta['titre']))}</h1><div class="acc">{html.escape(meta['accroche'])}</div></div>
+<div class="foot"><span><strong>TchadExam</strong> · {html.escape(meta['categorie'])} · {AUTEUR}</span><span class="badge">Guide PDF</span></div>
+</body></html>"""
+
+
+def banner_html(meta):
+    """Bandeau des cartes du site (format 1200x480) : icône, titre court, catégorie."""
+    icon = COVER_ICONS.get(meta["slug"], "")
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{{margin:0;width:1200px;height:480px;overflow:hidden}}
+body{{font-family:'Segoe UI',Arial,sans-serif;background:#0b1730;color:#fff;box-sizing:border-box;
+padding:0 80px;display:flex;align-items:center;gap:56px}}
+.tile{{flex-shrink:0;display:grid;place-items:center;width:180px;height:180px;border-radius:32px;background:#1762d1}}
+.tile svg{{width:100px;height:100px}}
+.cat{{font-size:30px;font-weight:600;color:#9fb6d9;margin-bottom:14px}}
+h1{{font-size:76px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-1px}}
+</style></head><body>
+<div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.75" stroke-linecap="round"
+stroke-linejoin="round">{icon}</svg></div>
+<div><div class="cat">{html.escape(meta['categorie'])}</div><h1>{html.escape(meta.get('titre_court', meta['titre']))}</h1></div>
+</body></html>"""
 
 
 def edge():
@@ -233,6 +273,7 @@ def run_edge(args):
 
 
 def main():
+    only_covers = "--couvertures" in sys.argv
     (DIST / "couvertures").mkdir(parents=True, exist_ok=True)
     tmp = DIST / "_html"
     tmp.mkdir(exist_ok=True)
@@ -246,15 +287,18 @@ def main():
         c.write_text(cover_html(meta), "utf-8")
         pdf = DIST / f"{slug}.pdf"
         png = DIST / "couvertures" / f"{slug}.png"
-        run_edge(["--no-pdf-header-footer", f"--print-to-pdf={pdf}", g.as_uri()])
+        if not only_covers:
+            run_edge(["--no-pdf-header-footer", f"--print-to-pdf={pdf}", g.as_uri()])
         run_edge([f"--screenshot={png}", "--window-size=1200,1200", "--hide-scrollbars", c.as_uri()])
         if not pdf.exists() or pdf.read_bytes()[:5] != b"%PDF-":
             sys.exit(f"échec PDF : {slug}")
         if not png.exists():
             sys.exit(f"échec couverture : {slug}")
-        static_dir = BASE.parents[1] / "static" / "img" / "formations"  # servi par le site
+        static_dir = BASE.parents[1] / "static" / "img" / "formations"  # bandeaux des cartes du site
         static_dir.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(png, static_dir / f"{slug}.png")
+        b = tmp / f"{slug}_banner.html"
+        b.write_text(banner_html(meta), "utf-8")
+        run_edge([f"--screenshot={static_dir / f'{slug}.png'}", "--window-size=1200,480", "--hide-scrollbars", b.as_uri()])
         mods = programme(body)
         mots = len(re.sub(r"[#*`>-]", " ", body).split())
         catalogue.append({**{k: meta[k] for k in ("titre", "slug", "categorie", "prix", "resume", "description")},
