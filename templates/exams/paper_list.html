@@ -26,7 +26,7 @@
         <div><span class="eyebrow">{% translate "Niveau scolaire" %}</span><h2>{{ group.grouper }}</h2></div>
         <span class="muted">{% blocktranslate count count=group.list|length %}{{ count }} sujet{% plural %}{{ count }} sujets{% endblocktranslate %}</span>
       </div>
-      <div class="list-stack">
+      <div class="list-stack" data-show-more="5">
         {% for paper in group.list %}
           <article class="list-card">
             <div class="card-icon">{% if paper.is_external and not paper.is_external_pdf %}{% icon "globe" 20 %}{% else %}{% icon "file-text" 20 %}{% endif %}</div>

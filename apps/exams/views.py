@@ -3,6 +3,13 @@ import re
 from textwrap import wrap
 from types import SimpleNamespace
 
+
+class _Named(SimpleNamespace):
+    """Objet léger affiché par son nom dans les gabarits (sujets externes)."""
+
+    def __str__(self):
+        return self.name
+
 from django.core.paginator import Paginator
 from django.db.models import Q
 from django.http import FileResponse, Http404, HttpResponse
@@ -136,6 +143,7 @@ def paper_list(request):
             is_published=True, exam__is_published=True, exam__series__name="D"
         ).values_list("subject__slug", "exam__year")
     )
+    terminale = Level.objects.filter(name="Terminale").first() or _Named(name="Terminale", order=2)
     if not filters.get("exam"):
         level_matches = not filters.get("level") or filters["level"].name == "Terminale"
         series_matches = not filters.get("series") or filters["series"].name == "D"
@@ -155,11 +163,11 @@ def paper_list(request):
                         exam=SimpleNamespace(
                             title=f"Baccalauréat Tchad — Série D ({year})",
                             year=year,
-                            country=SimpleNamespace(name="Tchad"),
-                            level=SimpleNamespace(name="Terminale", order=2),
-                            series=SimpleNamespace(name="D"),
+                            country=_Named(name="Tchad"),
+                            level=terminale,
+                            series=_Named(name="D"),
                         ),
-                        subject=SimpleNamespace(name="Mathématiques"),
+                        subject=_Named(name="Mathématiques"),
                         file=None,
                         bundled_file="",
                         source_url=source_url,
@@ -186,11 +194,11 @@ def paper_list(request):
                             exam=SimpleNamespace(
                                 title=f"Baccalauréat Tchad — Série D ({year})",
                                 year=year,
-                                country=SimpleNamespace(name="Tchad"),
-                                level=SimpleNamespace(name="Terminale", order=2),
-                                series=SimpleNamespace(name="D"),
+                                country=_Named(name="Tchad"),
+                                level=terminale,
+                                series=_Named(name="D"),
                             ),
-                            subject=SimpleNamespace(name=catalog["subject_name"]),
+                            subject=_Named(name=catalog["subject_name"]),
                             file=None,
                             bundled_file="",
                             source_url=source["url"],

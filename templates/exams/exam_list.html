@@ -23,7 +23,7 @@
         <div><span class="eyebrow">{% translate "Niveau scolaire" %}</span><h2>{{ group.grouper }}</h2></div>
         <a class="text-link" href="{% url 'exams:papers' %}?level={{ group.grouper.pk }}">{% translate "Voir tous les sujets de ce niveau" %} {% icon "arrow-right" 16 %}</a>
       </div>
-      <div class="card-grid level-exams">
+      <div class="card-grid level-exams" data-show-more="6">
         {% for exam in group.list %}
           <article class="content-card">
             <div class="card-icon">{% icon "graduation-cap" 20 %}</div>

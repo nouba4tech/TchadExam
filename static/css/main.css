@@ -385,3 +385,19 @@ html[dir="rtl"] .card-icon { margin-inline-end: 0; }
 @media (max-width: 980px) { .plan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .plan-grid { grid-template-columns: 1fr; } }
 .subscribe-hint { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: -8px 0 18px; color: var(--muted); font-size: .9rem; } .subscribe-hint a { display: inline-flex; align-items: center; gap: 4px; color: var(--blue-700); font-weight: 700; } .subscribe-hint > .icon { color: var(--blue-700); }
+
+/* « Voir plus » */
+.is-collapsed { display: none !important; }
+.show-more { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; max-width: 320px; margin: 22px auto 0; padding: 11px 18px; border: 1px solid #c9dcf9; border-radius: 10px; background: var(--white); color: var(--blue-800); font-size: .92rem; font-weight: 700; cursor: pointer; }
+.show-more:hover { background: var(--blue-50); }
+
+/* Documents avec couverture (concours) */
+.doc-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.doc-card { display: flex; gap: 18px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--white); }
+.doc-cover { flex-shrink: 0; width: 96px; height: 128px; border: 1px solid var(--line); border-radius: 8px; object-fit: cover; }
+.doc-main { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.doc-main h3 { margin: 2px 0 4px; font-size: 1rem; }
+.doc-main p { margin: 0 0 12px; color: var(--muted); font-size: .85rem; }
+.doc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: auto; }
+.doc-actions .button-small { min-height: 36px; padding-inline: 12px; gap: 6px; font-size: .85rem; }
+@media (max-width: 760px) { .doc-list { grid-template-columns: 1fr; } }

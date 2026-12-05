@@ -1,5 +1,6 @@
 from django.http import FileResponse, Http404
-from django.shortcuts import get_object_or_404, render
+from django.shortcuts import get_object_or_404, redirect, render
+from django.templatetags.static import static
 
 from .forms import CompetitionFilterForm
 from .models import Competition, CompetitionPaper, Organization
@@ -61,7 +62,10 @@ def _paper_file_response(pk, field_name, *, as_attachment):
         is_published=True,
         competition__is_published=True,
     )
+    bundled = paper.bundled_file if field_name == "file" else paper.bundled_correction
     document = getattr(paper, field_name)
+    if bundled and not document:
+        return redirect(static(bundled))
     if not document:
         raise Http404("Aucun fichier publié pour ce document.")
     filename = document.name.rsplit("/", 1)[-1]

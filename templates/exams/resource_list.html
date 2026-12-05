@@ -36,7 +36,7 @@
   </form>
   {% if filter_form.errors %}<div class="form-errors" role="alert">{% translate "Vérifie les filtres sélectionnés." %}</div>{% endif %}
   {% if resources %}
-    <div class="card-grid">
+    <div class="card-grid" data-show-more="9">
       {% for resource in resources %}
         <article class="content-card resource-card">
           <a class="resource-cover-link" href="{{ resource.get_absolute_url }}" aria-label="{{ resource.title }}">

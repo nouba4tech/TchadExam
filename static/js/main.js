@@ -77,4 +77,24 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     }
   }
+
+  // « Voir plus » : n'affiche que les premiers éléments des listes longues.
+  document.querySelectorAll("[data-show-more]").forEach(function (list) {
+    var limit = parseInt(list.getAttribute("data-show-more"), 10) || 6;
+    var items = Array.prototype.filter.call(list.children, function (el) { return el.nodeType === 1; });
+    if (items.length <= limit) return;
+    items.slice(limit).forEach(function (el) { el.classList.add("is-collapsed"); });
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "show-more";
+    var hidden = items.length - limit;
+    button.innerHTML = '<span>' + (document.documentElement.lang === "en" ? "Show more" : "Voir plus") +
+      " (" + hidden + ")</span>" +
+      '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+    button.addEventListener("click", function () {
+      items.forEach(function (el) { el.classList.remove("is-collapsed"); });
+      button.remove();
+    });
+    list.insertAdjacentElement("afterend", button);
+  });
 });

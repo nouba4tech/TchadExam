@@ -48,11 +48,27 @@ class CompetitionPaper(TimeStampedModel):
     competition = models.ForeignKey(Competition, on_delete=models.CASCADE, related_name="papers")
     subject = models.ForeignKey(Subject, on_delete=models.PROTECT)
     title = models.CharField("titre", max_length=200)
-    file = models.FileField("document PDF", upload_to="competitions/%Y/", validators=[validate_upload(30)])
+    file = models.FileField("document PDF", upload_to="competitions/%Y/", blank=True, validators=[validate_upload(30)])
     correction = models.FileField(
         "corrigé PDF", upload_to="competition_corrections/%Y/", blank=True, validators=[validate_upload(30)]
     )
+    # Documents intégrés au site (static/papers/concours/...), servis directement par Vercel.
+    bundled_file = models.CharField("document intégré", max_length=255, blank=True)
+    bundled_correction = models.CharField("corrigé intégré", max_length=255, blank=True)
+    cover = models.CharField("couverture (chemin static)", max_length=255, blank=True)
+    order = models.PositiveSmallIntegerField("ordre", default=0)
     is_published = models.BooleanField("publié", default=False)
+
+    class Meta:
+        ordering = ["order", "id"]
 
     def __str__(self):
         return self.title
+
+    @property
+    def has_document(self):
+        return bool(self.file or self.bundled_file)
+
+    @property
+    def has_correction(self):
+        return bool(self.correction or self.bundled_correction)
