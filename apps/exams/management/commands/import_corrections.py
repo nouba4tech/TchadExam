@@ -3,6 +3,8 @@
 Les fichiers vivent dans corrections/ (exclu du dépôt public) avec la même
 arborescence que la banque : corrections/baccalaureat/mathematiques/2023/sujet_serie-d.md
 corrige static/papers/banque/baccalaureat/mathematiques/2023/sujet_serie-d.pdf.
+Les sujets hors banque se placent sous corrections/papers/ avec leur chemin
+complet : corrections/papers/downloads/x.md corrige static/papers/downloads/x.pdf.
 """
 
 from pathlib import Path
@@ -32,7 +34,11 @@ class Command(BaseCommand):
             relative = path.relative_to(root)
             if relative.parts[0].startswith("_"):
                 continue
-            bundled = f"{BANK_STATIC_PREFIX}/{relative.with_suffix('.pdf').as_posix()}"
+            if relative.parts[0] == "papers":
+                # Sujets hors banque : corrections/papers/downloads/x.md -> papers/downloads/x.pdf
+                bundled = relative.with_suffix(".pdf").as_posix()
+            else:
+                bundled = f"{BANK_STATIC_PREFIX}/{relative.with_suffix('.pdf').as_posix()}"
             text = path.read_text(encoding="utf-8").strip()
             papers = ExamPaper.objects.filter(bundled_file=bundled)
             if not papers.exists():

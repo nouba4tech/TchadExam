@@ -139,6 +139,17 @@ def test_import_corrections_command(tmp_path, papers):
     assert set(ExamPaper.objects.values_list("correction_text", "correction_is_premium")) == {("## Nouveau corrigé", True)}
 
 
+def test_import_corrections_for_paper_outside_bank(tmp_path, papers):
+    from django.core.management import call_command
+
+    target = tmp_path / "papers" / "downloads" / "y.md"
+    target.parent.mkdir(parents=True)
+    target.write_text("## Hors banque", encoding="utf-8")
+    ExamPaper.objects.filter(pk=papers[0].pk).update(bundled_file="papers/downloads/y.pdf")
+    call_command("import_corrections", dir=str(tmp_path))
+    assert ExamPaper.objects.get(pk=papers[0].pk).correction_text == "## Hors banque"
+
+
 def test_formulas_are_kept_for_katex(client, papers, staff):
     ExamPaper.objects.filter(pk=papers[0].pk).update(
         correction_text="Soit $f(x)=e^x$.\n\n$$\n\\int_1^e x\\,dx\n$$"
