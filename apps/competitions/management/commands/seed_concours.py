@@ -9,7 +9,7 @@ Idempotent : relancé à chaque déploiement.
 from django.core.management.base import BaseCommand
 
 from apps.catalog.models import Subject
-from apps.competitions import capesa, eamac
+from apps.competitions import capesa, eamac, tchad
 from apps.competitions.models import Competition, CompetitionPaper, Organization
 
 SUBJECTS = {
@@ -19,6 +19,33 @@ SUBJECTS = {
     "physique": ("sciences-physiques", "Sciences physiques"),
     "francais": ("francais", "Français"),
     "anglais": ("anglais", "Anglais"),
+    "svt": ("biologie-svt", "Biologie / SVT"),
+    "geographie": ("geographie", "Géographie"),
+}
+
+ONECS = ("ONECS - Office National des Examens et Concours du Supérieur", "")
+
+# Concours nationaux : sujets de tchad.py rattachés aux fiches existantes (ou créées si absentes).
+NATIONAL = {
+    "ens-ndjamena": ["École Normale Supérieure - N'Djamena"],
+    "ens-abeche": ["École Normale Supérieure - Abéché"],
+    "ens-bongor": ["École Normale Supérieure - Bongor"],
+    "enastic-ndjamena": ["ENASTIC - N'Djamena"],
+    "enastic-sarh-amdjarass": ["ENASTIC - Sarh", "ENASTIC - Amdjarass"],
+    "enstp": ["ENSTP - Travaux publics"],
+    "med-undj": ["Faculté de médecine - UNDJ"],
+    "med-unaba": ["Faculté de médecine - UNABA"],
+    "inspm": ["INSPM — Institut National Supérieur du Pétrole de Mao"],
+    "recueil": ["Concours du supérieur au Tchad — recueil de mathématiques"],
+}
+NEW_NATIONAL_DESCRIPTIONS = {
+    "INSPM — Institut National Supérieur du Pétrole de Mao": (
+        "Concours d'entrée en première année à l'Institut National Supérieur du Pétrole de Mao (INSPM)."
+    ),
+    "Concours du supérieur au Tchad — recueil de mathématiques": (
+        "Recueil des épreuves de mathématiques des concours d'entrée dans l'enseignement supérieur au Tchad "
+        "(ENS, ENASTIC, ENSTP, facultés de santé, INSPM)."
+    ),
 }
 
 CATALOGS = [
@@ -65,6 +92,24 @@ class Command(BaseCommand):
         for spec in CATALOGS:
             count = self.publish(spec)
             self.stdout.write(self.style.SUCCESS(f"{spec['title']} : {count} document(s) publiés."))
+        total = 0
+        for key, titles in NATIONAL.items():
+            for title in titles:
+                total += self.attach_national(title, tchad.documents(key))
+        self.stdout.write(self.style.SUCCESS(f"Concours nationaux : {total} sujet(s) publiés."))
+
+    def attach_national(self, title, docs):
+        competition = Competition.objects.filter(title=title).first()
+        if competition is None:
+            organization, _ = Organization.objects.get_or_create(name=ONECS[0])
+            competition = Competition.objects.create(
+                title=title, organization=organization, scope=Competition.Scope.NATIONAL,
+                description=NEW_NATIONAL_DESCRIPTIONS.get(title, ""), is_published=True,
+            )
+        elif not competition.is_published:
+            competition.is_published = True
+            competition.save(update_fields=["is_published"])
+        return self.save_papers(competition, docs)
 
     def subject(self, key):
         slug, name = SUBJECTS[key]
@@ -93,8 +138,11 @@ class Command(BaseCommand):
         competition.is_published = True
         competition.save()
 
+        return self.save_papers(competition, spec["module"].documents())
+
+    def save_papers(self, competition, docs):
         kept = []
-        for doc in spec["module"].documents():
+        for doc in docs:
             paper, _ = CompetitionPaper.objects.update_or_create(
                 competition=competition,
                 bundled_file=doc["file"],

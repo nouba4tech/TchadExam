@@ -13,7 +13,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE))
-from apps.competitions import capesa, eamac  # noqa: E402  (modules sans Django)
+from apps.competitions import capesa, eamac, tchad  # noqa: E402  (modules sans Django)
 
 OUT = BASE / "static" / "img" / "concours"
 EDGE = [
@@ -54,9 +54,13 @@ def main():
     if not edge:
         raise SystemExit("Microsoft Edge introuvable.")
     with tempfile.TemporaryDirectory() as tmp:
-        for doc in capesa.documents() + eamac.documents():
+        for doc in capesa.documents() + eamac.documents() + tchad.documents():
             page = Path(tmp) / "cover.html"
-            foot = "ASECNA · Niamey" if doc["cover"].startswith("img/concours/eamac") else "CAPESA · ENSEA · ENSAE · ISSEA · ENEAM"
+            foot = doc.get("foot") or (
+                "ASECNA · Niamey" if doc["cover"].startswith("img/concours/eamac") else "CAPESA · ENSEA · ENSAE · ISSEA · ENEAM"
+            )
+            if (OUT / doc["cover"].removeprefix("img/concours/")).exists() and "--tout" not in sys.argv:
+                continue
             page.write_text(cover_html(doc["short"], doc["label"], doc["main"], doc["icon"], foot), "utf-8")
             name = doc["cover"].removeprefix("img/concours/")
             target = OUT / name

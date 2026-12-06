@@ -5,7 +5,7 @@ from django.conf import settings
 from django.core.management import call_command
 from django.urls import reverse
 
-from apps.competitions import capesa, eamac
+from apps.competitions import capesa, eamac, tchad
 from apps.competitions.models import Competition, CompetitionPaper
 
 
@@ -46,6 +46,22 @@ def test_list_shows_international_first_with_document_count(client):
 
 def test_all_bundled_files_exist():
     root = Path(settings.BASE_DIR) / "static"
-    for doc in capesa.documents() + eamac.documents():
+    for doc in capesa.documents() + eamac.documents() + tchad.documents():
         for path in (doc["file"], doc["correction"], doc["cover"]):
             assert not path or (root / path).exists(), path
+
+
+@pytest.mark.django_db
+def test_national_papers_attached_to_existing_competitions(client):
+    from apps.catalog.models import Country, Level  # noqa: F401
+    from apps.competitions.models import Organization
+
+    org = Organization.objects.create(name="ONECS - Office National des Examens et Concours du Supérieur")
+    ens = Competition.objects.create(title="École Normale Supérieure - Bongor", organization=org, scope="national", is_published=True)
+    call_command("seed_concours")
+    call_command("seed_concours")
+    assert ens.papers.count() == len(tchad.documents("ens-bongor")) == 10
+    assert Competition.objects.get(title="ENASTIC - Sarh").papers.count() == 2
+    assert Competition.objects.get(title__startswith="INSPM").scope == "national"
+    page = client.get(reverse("competitions:detail", args=[ens.pk])).content.decode()
+    assert "img/concours/tchad/" in page and "session non datée" in page
